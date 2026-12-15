@@ -58,5 +58,5 @@
   <text x="1080" y="745" font-family="Inter Display" font-weight="900" font-size="190" fill="#ffd23f" stroke="#0b0a14" stroke-width="18" paint-order="stroke" letter-spacing="6">TOON</text>
   <text x="1720" y="745" font-family="Inter Display" font-weight="900" font-size="190" fill="#f4f1ff" stroke="#0b0a14" stroke-width="18" paint-order="stroke" letter-spacing="6" text-anchor="start"></text>
   <text x="1086" y="830" font-family="Inter Display" font-weight="800" font-size="74" fill="#e9e4ff" letter-spacing="22">EPISODES</text>
-  <text x="1088" y="900" font-family="Inter" font-weight="600" font-size="33" fill="#19d3c1" letter-spacing="1">Mystery-Storys in Folgen · jeden Tag ein neuer Teil</text>
+  <text x="1088" y="900" font-family="Inter" font-weight="600" font-size="33" fill="#19d3c1" letter-spacing="1">Mystery stories in episodes · a new part every day</text>
 </svg>
