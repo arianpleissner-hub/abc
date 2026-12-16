@@ -41,5 +41,12 @@
  },
  "known_issues": [
   "Missing-person flyer reads 'NAME: RACHEL' in small print; the character is Ruth."
- ]
+ ],
+ "buffer_assets_v2": {
+  "note": "re-rendered 2026-12-16 without part tag / Part 1B label; drafts updated",
+  "full": "6b2270fc1267ba0dff4489c9",
+  "short_a": "6b2270fcf9909e09197f9de0",
+  "short_b": "6b2270fcf9909e09197f9de1"
+ },
+ "scheduled_task": "trig_015e9ny6ojKWM1zfVxLDtthP (daily 8:47 Europe/Berlin, env abc)"
 }

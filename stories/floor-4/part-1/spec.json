@@ -1,6 +1,5 @@
 {
  "workdir": "<download folder for this part>",
- "tag": "FLOOR 4 · PART 1/4",
  "tts_python": "/opt/tts/bin/python",
  "tts_model_dir": "/opt/kokoro",
  "voice": "am_michael",
@@ -122,7 +121,6 @@
   }
  ],
  "split_after": 5,
- "short_b_label": "PART 1B",
  "endcard": {
   "logo": "branding/logo.png",
   "lines": [

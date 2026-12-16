@@ -19,7 +19,7 @@ Language: English · Format: 9:16 · Mix: short video clips (Vivix W1, image-to-
 
 **Audio:** calm, low, slightly husky male narrator (first person, Leo). Ambient: hum of fluorescent lights, elevator rumble, distant ticking. Use the soundtrack of the video clips only as quiet atmosphere under the voice-over.
 
-**Text overlays:** short, white, bold, bottom third; important words in amber. Part tag top left: "FLOOR 4 · PART 1/4".
+**Text overlays:** short, white, bold, bottom third; important words in amber. No part tag or story label in the video: the part number goes only in titles and captions; the end card says "Part X tomorrow".
 
 ---
 
@@ -265,5 +265,5 @@ Language: English · Format: 9:16 · Mix: short video clips (Vivix W1, image-to-
 - **Clips per part:** 5 video clips × 5 s (Vivix W1, image-to-video, 720p) + 11 images (start frames and stills). Each still gets a slow push-in, pan or tilt in the edit.
 - **Estimated credits per part** (prices as of 2026-12-15, may change): 5 clips × 25 = 125 · 11 images × ~9 (Seedream 5.5, 1K) = ~99 · voice-over: price still to be checked → **about 225 credits + voice-over**, instead of ~325+ for video only.
 - **Character consistency:** the first image of Leo, Ruth and the lobby becomes the reference image for all later images (image-to-image).
-- **Edit (done by Claude, ffmpeg):** assemble clips and stills, voice-over on top, clip sound as quiet atmosphere, burn in text overlays, part tag, export 1080×1920. Then cut at 0:33 for YouTube A/B; Short B starts with a 1-second "Part 1B" title.
+- **Edit (done by Claude, ffmpeg):** assemble clips and stills, voice-over on top, clip sound as quiet atmosphere, burn in text overlays (no part tag), export 1080×1920. Then cut at 0:33 for YouTube A/B; Short B starts straight into the scene, without a title.
 - **Posting times (start values, Europe/Berlin):** YouTube A 12:30 · YouTube B 16:30 · TikTok 18:00 (Sat 11:00) · Instagram Reel 19:30 (Sat 20:00). Adjusted after ~2 weeks of data.

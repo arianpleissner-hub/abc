@@ -6,7 +6,7 @@ Usage: python3 edit_part.py spec.json
 The spec (JSON) looks like this:
 {
   "workdir": "/path/to/part",            # images/clips are looked up here, output goes to workdir/out
-  "tag": "FLOOR 4 · PART 1/4",           # small label top left
+  "tag": "",                              # optional small label top left; leave out (videos show no part number)
   "tts_python": "/path/to/venv/bin/python",
   "tts_model_dir": "/path/to/kokoro",     # holds kokoro-v1.0.onnx and voices-v1.0.bin
   "voice": "am_michael", "speed": 0.95,
@@ -18,7 +18,7 @@ The spec (JSON) looks like this:
      "shots": [{"file": "s01.mp4", "move": "in", "overlay": "Text", "color": "amber"}]}
   ],
   "split_after": 5,                       # YouTube Short A = segments 1..5, Short B = the rest
-  "short_b_label": "PART 1B",
+  "short_b_label": "",                    # optional label at the start of Short B; leave out
   "endcard": {"logo": "/path/logo.png", "lines": ["Part 2 tomorrow", "Follow for more"], "duration": 2.5}
 }
 A shot whose file ends in .mp4 is a video clip (its sound is kept quietly as atmosphere);
@@ -90,14 +90,14 @@ def render_shot(spec, shot, dur, idx, tmp, tagfile):
     src = os.path.join(spec["workdir"], shot["file"])
     frames = round(dur * FPS)
     out_v, out_a = os.path.join(tmp, f"v{idx:03d}.mp4"), os.path.join(tmp, f"a{idx:03d}.wav")
-    overlays = [drawtext(tagfile, FONT_BOLD, 40, WHITE + "@0.85", "60", "120", 4)]
+    overlays = [drawtext(tagfile, FONT_BOLD, 40, WHITE + "@0.85", "60", "120", 4)] if tagfile else []
     if shot.get("overlay"):
         tf = textfile(tmp, f"o{idx:03d}.txt", shot["overlay"])
         col = AMBER if shot.get("color") == "amber" else WHITE
         start = shot.get("overlay_from", 0.3)
         overlays.append(drawtext(tf, FONT_BLACK, 76, col, "(w-text_w)/2", "h*0.70", 7,
                                  f":enable='gte(t,{start})'"))
-    post = ",".join(overlays)
+    post = ",".join(overlays) or "null"
     if src.endswith(".mp4"):
         vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,fps={FPS},"
               f"tpad=stop_mode=clone:stop_duration={dur},trim=duration={dur},{post},format=yuv420p")
@@ -152,7 +152,7 @@ def main():
     tmp, out = os.path.join(wd, "tmp"), os.path.join(wd, "out")
     os.makedirs(tmp, exist_ok=True)
     os.makedirs(out, exist_ok=True)
-    tagfile = textfile(tmp, "tag.txt", spec["tag"])
+    tagfile = textfile(tmp, "tag.txt", spec["tag"]) if spec.get("tag") else None
     pause = spec.get("pause", 0.8)
     lead = 0.25
 
@@ -219,10 +219,12 @@ def main():
          "-af", f"afade=t=out:st={split-0.3:.3f}:d=0.3",
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-c:a", "aac", "-b:a", "192k",
          "-movflags", "+faststart", a_out])
-    lab = textfile(tmp, "blabel.txt", spec.get("short_b_label", "PART B"))
-    run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{split:.3f}", "-i", full,
-         "-vf", drawtext(lab, FONT_BLACK, 64, AMBER, "(w-text_w)/2", "h*0.16", 7,
-                         ":enable='lt(t,2.2)'"),
+    vf = []
+    if spec.get("short_b_label"):
+        lab = textfile(tmp, "blabel.txt", spec["short_b_label"])
+        vf = ["-vf", drawtext(lab, FONT_BLACK, 64, AMBER, "(w-text_w)/2", "h*0.16", 7,
+                              ":enable='lt(t,2.2)'")]
+    run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{split:.3f}", "-i", full, *vf,
          "-af", "afade=t=in:st=0:d=0.2",
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-c:a", "aac", "-b:a", "192k",
          "-movflags", "+faststart", b_out])
