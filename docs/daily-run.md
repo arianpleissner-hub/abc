@@ -12,6 +12,7 @@ Since 2026-12-16 **three stories run in parallel**. Every day the task makes **o
   - Clips: Vivix W1 (`vivix-w1`) image2video, **1080p**, 9:16, 5 s (50 credits each). Use about **6 clips per part** (for the shots marked VIDEO); start frame = that shot's still.
   - Music: one OpenArt `text-to-music` track per story (75 s, mp3), made once when the story starts, saved as `music.mp3` in each part's download folder. Its URL is in the story's `characters.json` under `"music"`, so later parts download it again (no new credits).
   - Budget per part: about 12 stills + 6 clips ≈ 490 credits; 3 parts ≈ 1,500 credits per day.
+  - Decided 2026-12-16: keep all 3 stories at this full quality, even though the credits last only until about 2026-12-30. Do not cut clips to save credits unless the user says so.
 - **Character consistency:** for every image showing a recurring character, use image2image with that character's reference (`characters.json` of the story). When a new character appears, first make one full-body reference image (1.5K) and record its `resource:` id in `characters.json`.
 - **Voice-over:** free, local Kokoro TTS (`/opt/tts` python, `/opt/kokoro` model). Each story's style bible names the narrator voice and the other voices.
 - **Downloads:** results come from `cdn.openart.ai`; uploads go to `uploads.buffer.com`. Both are allowed in the "abc" environment.
