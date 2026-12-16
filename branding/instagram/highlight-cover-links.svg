@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="65%">
+      <stop offset="0" stop-color="#2a1660"/>
+      <stop offset="0.55" stop-color="#140b33"/>
+      <stop offset="1" stop-color="#06040f"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffd23f" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#ffd23f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="iris" cx="45%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#7ff5e6"/>
+      <stop offset="0.6" stop-color="#19b3a6"/>
+      <stop offset="1" stop-color="#0b5e5a"/>
+    </radialGradient>
+    <linearGradient id="hole" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe066"/>
+      <stop offset="1" stop-color="#ffb020"/>
+    </linearGradient>
+  <radialGradient id="sbg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#2a1660"/><stop offset="0.55" stop-color="#140b33"/><stop offset="1" stop-color="#05030c"/></radialGradient></defs>
+<rect width="1080" height="1920" fill="url(#sbg)"/>
+<circle cx="540" cy="960" r="330" fill="#1b0f45"/>
+<g transform="translate(540 960) rotate(-45)" fill="none" stroke-linecap="round">
+ <rect x="-230" y="-70" width="250" height="140" rx="70" stroke="#0b0a14" stroke-width="80"/>
+ <rect x="-20" y="-70" width="250" height="140" rx="70" stroke="#0b0a14" stroke-width="80"/>
+ <rect x="-230" y="-70" width="250" height="140" rx="70" stroke="#ffd23f" stroke-width="44"/>
+ <rect x="-20" y="-70" width="250" height="140" rx="70" stroke="#ffd23f" stroke-width="44"/>
+</g>
+</svg>

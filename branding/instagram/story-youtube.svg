@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="65%">
+      <stop offset="0" stop-color="#2a1660"/>
+      <stop offset="0.55" stop-color="#140b33"/>
+      <stop offset="1" stop-color="#06040f"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffd23f" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#ffd23f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="iris" cx="45%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#7ff5e6"/>
+      <stop offset="0.6" stop-color="#19b3a6"/>
+      <stop offset="1" stop-color="#0b5e5a"/>
+    </radialGradient>
+    <linearGradient id="hole" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe066"/>
+      <stop offset="1" stop-color="#ffb020"/>
+    </linearGradient>
+  <radialGradient id="sbg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#2a1660"/><stop offset="0.55" stop-color="#140b33"/><stop offset="1" stop-color="#05030c"/></radialGradient></defs>
+<rect width="1080" height="1920" fill="url(#sbg)"/><g fill="#fff"><circle cx="663" cy="308" r="4" opacity="0.7"/><circle cx="98" cy="148" r="2" opacity="0.5"/><circle cx="118" cy="1863" r="2.5" opacity="0.3"/><circle cx="176" cy="888" r="4" opacity="0.3"/><circle cx="492" cy="185" r="4" opacity="0.3"/><circle cx="253" cy="457" r="2" opacity="0.7"/><circle cx="812" cy="101" r="2.5" opacity="0.3"/><circle cx="272" cy="593" r="4" opacity="0.3"/><circle cx="241" cy="1169" r="3" opacity="0.7"/><circle cx="370" cy="211" r="2.5" opacity="0.5"/><circle cx="199" cy="1121" r="2" opacity="0.7"/><circle cx="122" cy="1267" r="2.5" opacity="0.5"/><circle cx="875" cy="1591" r="3" opacity="0.5"/><circle cx="928" cy="740" r="3" opacity="0.3"/><circle cx="368" cy="1431" r="2.5" opacity="0.3"/><circle cx="614" cy="1075" r="4" opacity="0.5"/><circle cx="919" cy="589" r="2" opacity="0.3"/><circle cx="1048" cy="856" r="2.5" opacity="0.5"/><circle cx="311" cy="1911" r="4" opacity="0.5"/><circle cx="80" cy="1368" r="2" opacity="0.7"/><circle cx="642" cy="696" r="3" opacity="0.7"/><circle cx="1017" cy="1187" r="4" opacity="0.3"/><circle cx="191" cy="552" r="4" opacity="0.7"/><circle cx="133" cy="124" r="3" opacity="0.7"/><circle cx="912" cy="582" r="4" opacity="0.7"/><circle cx="710" cy="46" r="4" opacity="0.5"/><circle cx="344" cy="1251" r="2" opacity="0.5"/><circle cx="120" cy="446" r="3" opacity="0.3"/><circle cx="507" cy="814" r="4" opacity="0.5"/><circle cx="165" cy="340" r="4" opacity="0.5"/><circle cx="569" cy="1809" r="2.5" opacity="0.5"/><circle cx="570" cy="1446" r="4" opacity="0.5"/><circle cx="779" cy="472" r="2.5" opacity="0.3"/><circle cx="360" cy="309" r="2.5" opacity="0.7"/><circle cx="477" cy="24" r="4" opacity="0.7"/><circle cx="373" cy="538" r="3" opacity="0.3"/><circle cx="298" cy="858" r="3" opacity="0.7"/><circle cx="652" cy="257" r="2" opacity="0.5"/><circle cx="803" cy="815" r="4" opacity="0.5"/><circle cx="212" cy="986" r="4" opacity="0.3"/><circle cx="390" cy="137" r="2.5" opacity="0.5"/><circle cx="332" cy="225" r="3" opacity="0.7"/><circle cx="107" cy="209" r="2" opacity="0.7"/><circle cx="309" cy="1098" r="2" opacity="0.5"/><circle cx="52" cy="144" r="2.5" opacity="0.7"/><circle cx="770" cy="304" r="3" opacity="0.5"/><circle cx="745" cy="971" r="2" opacity="0.3"/><circle cx="999" cy="954" r="4" opacity="0.5"/><circle cx="638" cy="175" r="2.5" opacity="0.3"/><circle cx="701" cy="1516" r="3" opacity="0.5"/><circle cx="330" cy="1057" r="2" opacity="0.3"/><circle cx="740" cy="300" r="2" opacity="0.7"/><circle cx="610" cy="1316" r="2" opacity="0.7"/><circle cx="534" cy="1061" r="3" opacity="0.3"/><circle cx="728" cy="1580" r="2.5" opacity="0.7"/><circle cx="1029" cy="675" r="2.5" opacity="0.7"/><circle cx="399" cy="1650" r="2.5" opacity="0.5"/><circle cx="464" cy="409" r="4" opacity="0.5"/><circle cx="59" cy="57" r="3" opacity="0.5"/><circle cx="530" cy="396" r="3" opacity="0.5"/><circle cx="715" cy="746" r="2" opacity="0.3"/><circle cx="209" cy="464" r="4" opacity="0.3"/><circle cx="691" cy="418" r="4" opacity="0.7"/><circle cx="3" cy="981" r="3" opacity="0.7"/><circle cx="173" cy="1709" r="2" opacity="0.5"/><circle cx="408" cy="979" r="2.5" opacity="0.5"/><circle cx="680" cy="177" r="4" opacity="0.5"/><circle cx="822" cy="1522" r="2" opacity="0.7"/><circle cx="325" cy="348" r="2.5" opacity="0.3"/><circle cx="309" cy="1209" r="4" opacity="0.7"/><circle cx="299" cy="1252" r="4" opacity="0.7"/><circle cx="717" cy="319" r="2.5" opacity="0.3"/><circle cx="29" cy="1637" r="2" opacity="0.7"/><circle cx="285" cy="888" r="2.5" opacity="0.3"/><circle cx="57" cy="515" r="2.5" opacity="0.5"/><circle cx="1026" cy="492" r="3" opacity="0.5"/><circle cx="858" cy="1708" r="2.5" opacity="0.3"/><circle cx="724" cy="1838" r="4" opacity="0.7"/><circle cx="1058" cy="861" r="2.5" opacity="0.7"/><circle cx="310" cy="1072" r="2" opacity="0.5"/><circle cx="375" cy="1246" r="2" opacity="0.3"/><circle cx="352" cy="289" r="4" opacity="0.7"/><circle cx="246" cy="1139" r="2" opacity="0.5"/><circle cx="1061" cy="1086" r="4" opacity="0.3"/><circle cx="116" cy="508" r="2.5" opacity="0.5"/><circle cx="86" cy="1581" r="2" opacity="0.7"/><circle cx="926" cy="1150" r="2" opacity="0.3"/><circle cx="907" cy="666" r="2.5" opacity="0.7"/><circle cx="567" cy="926" r="4" opacity="0.7"/><circle cx="507" cy="1431" r="3" opacity="0.7"/></g>
+<g transform="translate(540 520) scale(0.5) translate(-540 -520)">  <!-- keyhole: one shape, black outline + yellow rim + dark interior -->
+  <path d="M634.3 541.5 A170 170 0 1 0 445.7 541.5 L390 790 Q540 820 690 790 Z" fill="none" stroke="#0b0a14" stroke-width="110" stroke-linejoin="round"/>
+  <path d="M634.3 541.5 A170 170 0 1 0 445.7 541.5 L390 790 Q540 820 690 790 Z" fill="none" stroke="url(#hole)" stroke-width="70" stroke-linejoin="round"/>
+  <path d="M634.3 541.5 A170 170 0 1 0 445.7 541.5 L390 790 Q540 820 690 790 Z" fill="#0d0a1c"/>
+  <clipPath id="kh"><path d="M634.3 541.5 A170 170 0 1 0 445.7 541.5 L390 790 Q540 820 690 790 Z"/></clipPath>
+  <g clip-path="url(#kh)">
+    <g transform="translate(540 405)">
+      <path d="M-118 0 Q0 -100 118 0 Q0 100 -118 0 Z" fill="#f4f1ff" stroke="#0b0a14" stroke-width="10"/>
+      <circle cx="18" cy="2" r="52" fill="url(#iris)" stroke="#0b0a14" stroke-width="8"/>
+      <circle cx="22" cy="4" r="24" fill="#05040b"/>
+      <circle cx="4" cy="-16" r="11" fill="#ffffff"/>
+      <circle cx="40" cy="20" r="5" fill="#ffffff" opacity="0.8"/>
+      <path d="M-118 0 Q0 -100 118 0 Q0 -62 -118 0 Z" fill="#0b0a14" opacity="0.35"/>
+    </g>
+  </g>
+
+  <!-- cartoon highlight on rim -->
+  <path d="M420 285 Q462 228 530 214" fill="none" stroke="#fff6c8" stroke-width="16" stroke-linecap="round" opacity="0.85"/>
+</g>
+<text x="540" y="830" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="96" fill="#ffd23f" stroke="#0b0a14" stroke-width="12" paint-order="stroke">TOON EPISODES</text>
+<text x="540" y="990" text-anchor="middle" font-family="Inter Display" font-weight="800" font-size="72" fill="#f4f1ff">Watch every part on</text>
+<text x="540" y="1100" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="120" fill="#ff4b4b" stroke="#0b0a14" stroke-width="12" paint-order="stroke">YouTube</text>
+<text x="540" y="1175" text-anchor="middle" font-family="Inter" font-weight="600" font-size="44" fill="#19d3c1">Toon Episodes</text>
+<text x="540" y="1270" text-anchor="middle" font-family="Inter" font-weight="600" font-size="40" fill="#e9e4ff" opacity="0.85">New Shorts every day</text>
+<text x="540" y="1390" text-anchor="middle" font-family="Inter Display" font-weight="800" font-size="52" fill="#ffd23f">Tap the link below ↓</text>
+<rect x="290" y="1430" width="500" height="150" rx="30" fill="none" stroke="#ffd23f" stroke-width="4" stroke-dasharray="18 14" opacity="0.6"/>
+</svg>
