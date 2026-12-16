@@ -7,9 +7,9 @@ Language: English · Format: 9:16 · Mix: short video clips (Vivix W1, image-to-
 
 ## Style bible (goes into every image prompt)
 
-**Look:** 2D cartoon noir, clean bold outlines, flat shading with soft gradients, cinematic lighting, vertical 9:16 composition, deep indigo and teal shadows, warm amber light sources, light film grain. No text in the image.
+**Look (from Part 2 on, decided 2026-12-16):** cinematic stylized 3D animated feature film, premium studio quality, expressive realistic proportions, soft subsurface skin, detailed hair, shallow depth of field, anamorphic film look, vertical 9:16 composition, deep indigo and teal shadows, warm amber light sources, crisp, no text in the image. Clips: "Keep the cinematic 3D animated film style." Same look as Seen. Part 1 was 2D cartoon noir; do not reuse its images.
 
-**Leo** (main character): about 25, night courier, slim, messy dark hair, light stubble, olive-green rain jacket with reflective stripes, grey hoodie under it, worn messenger bag, small silver earring in left ear.
+**Leo** (main character, reference in characters.json): about 25, night courier, very handsome, slim athletic build, sharp jawline, warm hazel eyes, messy dark hair, light stubble, olive-green rain jacket with reflective stripes, grey hoodie under it, worn messenger bag, small silver earring in left ear.
 
 **Ruth**: about 30 but dressed like 1987, courier uniform in faded burgundy with a cap, short curly red hair, freckles, tired but kind eyes, an old brass name tag "RUTH".
 
@@ -19,7 +19,7 @@ Language: English · Format: 9:16 · Mix: short video clips (Vivix W1, image-to-
 
 **Audio:** calm, low, slightly husky male narrator (first person, Leo). Ambient: hum of fluorescent lights, elevator rumble, distant ticking. Use the soundtrack of the video clips only as quiet atmosphere under the voice-over.
 
-**Quality from Part 2 on (decided 2026-12-16):** stills at 1.5K, about 6 Vivix clips at 1080p per part (turn the best STILL shots into VIDEO), `captions`, `grade` and a music track, as in docs/daily-run.md. Prompts start with "High-quality 2D cartoon noir animation still".
+**Quality from Part 2 on (decided 2026-12-16):** stills at 1.5K, about 6 Vivix clips at 1080p per part (turn the best STILL shots into VIDEO), `captions`, `grade` and a music track, as in docs/daily-run.md. Every image prompt starts with "Cinematic stylized 3D animated feature film still" and uses Leo's reference image as a visual reference.
 
 **Text overlays:** short, white, bold, bottom third; important words in amber. No part tag or story label in the video: the part number goes only in titles and captions; the end card says "Part X tomorrow".
 

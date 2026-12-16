@@ -7,9 +7,9 @@ Language: English · Format: 9:16 · Runs in parallel with the other current sto
 
 ## Style bible (goes into every image prompt)
 
-**Look:** high-quality 2D cartoon noir animation still, clean bold outlines, flat shading with soft gradients, cinematic lighting, vertical 9:16 composition, deep indigo and teal shadows, red ON-AIR glow and warm amber lamp light, drifting sea fog, highly detailed, crisp, no text in the image.
+**Look (from Part 2 on, decided 2026-12-16):** cinematic stylized 3D animated feature film, premium studio quality, expressive realistic proportions, soft subsurface skin, detailed hair, shallow depth of field, anamorphic film look, vertical 9:16 composition, deep indigo and teal shadows, red ON-AIR glow and warm amber lamp light, drifting sea fog, crisp, no text in the image. Clips: "Keep the cinematic 3D animated film style." Same look as Seen. Part 1 was 2D; do not reuse its images. Every image prompt uses Mia's reference image as a visual reference.
 
-**Mia** (narrator, main character): 28, late-night radio host. Warm brown skin, curly black hair in a loose high bun, round tortoiseshell glasses, small gold hoop earrings, oversized mustard-yellow knitted cardigan over a black t-shirt, silver over-ear studio headphones. Voice: Kokoro `af_heart`.
+**Mia** (narrator, main character): 26, late-night radio host, strikingly beautiful. Warm brown skin, curly black hair in a loose high bun, round tortoiseshell glasses, small gold hoop earrings, oversized mustard-yellow knitted cardigan slipping off one shoulder over a black fitted top, silver over-ear studio headphones. Voice: Kokoro `af_heart`.
 
 **The Caller / Walter Price**: heard on the phone in Parts 1–2, seen from Part 3: about 65 but dressed like 1979, grey beard, thick-rimmed glasses, brown corduroy jacket over a turtleneck, old headphones with a coiled cable. Voice: Kokoro `bm_lewis`, speed 0.9.
 

@@ -50,8 +50,12 @@ Since 2026-12-16 **three stories run in parallel**. Every day the task makes **o
 
 When a slot's story has no parts left:
 
-- Write a new original story in the same spirit (4 parts, ~65 s each, every part ends on a cliffhanger). Keep the genre mix: slot A and B mystery / supernatural, slot C relationship drama (young adult audience, attractive characters, cinema look, non-explicit). A finished story's last part may set up the next one (Floor 4 → "Floor 13", Dead Air → "Line 4").
-- Save it as `stories/<slug>/script.md` in the same layout (style bible, characters, shot list per part with VIDEO/STILL, voice-over, posts for TikTok, Instagram and YouTube) and create `characters.json` with references, voices and the music URL.
+- **Genre (user's wish, 2026-12-16):** every new story is a love / relationship story for a young-adult audience: attractive characters, cinema look (the "Seen" style bible: cinematic stylized 3D animated feature film), non-explicit. A mystery or supernatural twist is welcome, but the core is always the relationship.
+- **Polarizing:** build every part around a moral dilemma viewers argue about (forgive or leave, tell the truth or keep the secret, best friend or partner). End each caption with a short question that makes people pick a side, e.g. "Team Ava or Team Noah? 👇" or "Would you forgive him? 👇". Never hateful, never about real people or groups.
+- **Connected universe:** all stories happen in the same world. Reuse places (Harrow Bay, KWLR 89.3 radio, the Halverson building, the city of Seen) and let characters cross over: a cameo of an earlier lead, a side character becomes the next lead, a radio call on Mia's show, a package delivered by Leo. Mention the link in the caption ("Mia from Dead Air is back 👀"). Keep a short list of who knows whom in `stories/universe.md` and update it with each new story.
+- Ideas queued: Leo (courier, Floor 4) x Mia (radio host, Dead Air) love story after both finish; Jade's own story after Seen.
+- 4 parts, ~65 s each, every part ends on a cliffhanger.
+- Save it as `stories/<slug>/script.md` in the same layout (style bible, characters, shot list per part with VIDEO/STILL, voice-over, posts for TikTok, Instagram and YouTube) and create `characters.json` with references (made in the 3D style), voices and the music URL.
 - Add the slug to `youtube_story_order`.
 
 ## If something fails

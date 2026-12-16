@@ -1,12 +1,14 @@
 {
  "Leo": {
-  "reference": "resource:jmgF89sDaUCQzfR8UbQt",
-  "description": "about 25, night courier, slim, messy dark hair, light stubble, olive-green rain jacket with reflective stripes, grey hoodie, worn brown messenger bag, small silver earring in left ear"
+  "reference": "resource:6denPAlhf6LAVmyBbZKF",
+  "description": "about 25, night courier, very handsome, slim athletic build, messy dark brown hair, light stubble, hazel eyes, olive-green rain jacket with reflective stripes, grey hoodie, worn brown leather messenger bag, small silver earring in left ear",
+  "reference_part1_2d": "resource:jmgF89sDaUCQzfR8UbQt"
  },
  "Ruth": {
   "reference": null,
   "description": "about 30 but dressed like 1987, faded burgundy courier uniform with cap, short curly red hair, freckles, tired kind eyes, old brass name tag RUTH. Make a full-body reference image before Part 2 and record its resource id here.",
   "voice": "bf_emma"
  },
- "music": "none yet - make one text-to-music track (dark cinematic mystery underscore, 75 s) before Part 2 and put its URL here"
+ "music": "none yet - make one text-to-music track (dark cinematic mystery underscore, 75 s) before Part 2 and put its URL here",
+ "style": "cinematic 3D (same as Seen) from Part 2 on; make missing references in this style"
 }
