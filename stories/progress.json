@@ -1,10 +1,106 @@
 {
- "current_story": "floor-4",
+ "slots": [
+  {
+   "slot": "A",
+   "story": "floor-4",
+   "next_part": 2
+  },
+  {
+   "slot": "B",
+   "story": "dead-air",
+   "next_part": 2
+  },
+  {
+   "slot": "C",
+   "story": "seen",
+   "next_part": 2
+  }
+ ],
  "stories": {
-  "floor-4": {"title": "Floor 4", "parts_total": 4, "parts_done": [1], "script": "stories/floor-4/script.md"}
+  "floor-4": {
+   "title": "Floor 4",
+   "parts_total": 4,
+   "parts_done": [
+    1
+   ],
+   "script": "stories/floor-4/script.md",
+   "genre": "mystery"
+  },
+  "dead-air": {
+   "title": "Dead Air",
+   "parts_total": 4,
+   "parts_done": [
+    1
+   ],
+   "script": "stories/dead-air/script.md",
+   "genre": "supernatural mystery"
+  },
+  "seen": {
+   "title": "Seen",
+   "parts_total": 4,
+   "parts_done": [
+    1
+   ],
+   "script": "stories/seen/script.md",
+   "genre": "relationship drama"
+  }
  },
- "next": {"story": "floor-4", "part": 2},
+ "youtube_story_order": [
+  "floor-4",
+  "dead-air",
+  "seen"
+ ],
+ "youtube_queue": [
+  {
+   "story": "dead-air",
+   "part": 1,
+   "buffer_asset": "6b22906b31d82408167144f1",
+   "title": "A dead phone line called my radio show at 2 AM | Dead Air (Part 1) #shorts",
+   "description": "The caller knew things nobody could know. Part 2 tomorrow.\n\nAnimated mystery series – made with AI tools (visuals and voice). The story is fictional.\n\n#mystery #scarystories #animation"
+  },
+  {
+   "story": "seen",
+   "part": 1,
+   "buffer_asset": "6b2291071caf2cada263b5c6",
+   "title": "I found my boyfriend's secret second phone | Seen (Part 1) #shorts",
+   "description": "One message changed everything. Part 2 tomorrow.\n\nAnimated drama series – made with AI tools (visuals and voice). The story is fictional.\n\n#storytime #relationships #drama"
+  }
+ ],
+ "youtube_posted": [
+  {
+   "story": "floor-4",
+   "part": 1,
+   "date": "2026-12-16",
+   "buffer_post": "6b226f7aee1fde97ca15bb66"
+  }
+ ],
  "log": [
-  {"date": "2026-12-16", "story": "floor-4", "part": 1, "status": "drafts in Buffer (test run)", "credits_used": 233}
+  {
+   "date": "2026-12-16",
+   "story": "floor-4",
+   "part": 1,
+   "status": "drafts in Buffer (test run)",
+   "credits_used": 233
+  },
+  {
+   "date": "2026-12-16",
+   "story": "floor-4",
+   "part": 1,
+   "status": "re-rendered without part label; scheduled YouTube 13:30, TikTok 18:00, Instagram 19:30 (approved by user)"
+  },
+  {
+   "date": "2026-12-16",
+   "story": "dead-air",
+   "part": 1,
+   "status": "scheduled TikTok 20:00, Instagram 21:00; YouTube queued",
+   "credits_used": "~530 (13 stills 1.5K, 6 clips 1080p, music)"
+  },
+  {
+   "date": "2026-12-16",
+   "story": "seen",
+   "part": 1,
+   "status": "TikTok 22:00, Instagram 22:30; YouTube queued",
+   "credits_used": "~550 (15 stills 1.5K, 6 clips 1080p, music)"
+  }
  ]
 }

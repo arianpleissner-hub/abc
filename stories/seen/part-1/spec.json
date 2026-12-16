@@ -1,0 +1,141 @@
+{
+ "workdir": "<download folder for this part>",
+ "tts_python": "/opt/tts/bin/python",
+ "tts_model_dir": "/opt/kokoro",
+ "voice": "af_bella",
+ "speed": 1.0,
+ "pause": 1.15,
+ "captions": true,
+ "grade": true,
+ "music": "music.mp3",
+ "music_volume": 0.16,
+ "segments": [
+  {
+   "vo": "My boyfriend has one habit I never questioned. Whenever his phone buzzes, he turns it face down.",
+   "shots": [
+    {
+     "file": "c01.mp4",
+     "overlay": "He always flips his phone.",
+     "color": "amber"
+    }
+   ]
+  },
+  {
+   "vo": "Two years together. Our anniversary dinner. Everything was perfect.",
+   "shots": [
+    {
+     "file": "c02.mp4",
+     "overlay": "2 years."
+    }
+   ]
+  },
+  {
+   "vo": "Until it buzzed three times. And he smiled at it. Not at me.",
+   "shots": [
+    {
+     "file": "s03.png",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "vo": "That night I woke up to a buzzing sound. But Noah's phone was on the nightstand. Charging.",
+   "shots": [
+    {
+     "file": "c04.mp4",
+     "overlay": "3:12 AM"
+    }
+   ]
+  },
+  {
+   "vo": "The sound was coming from his jacket.",
+   "shots": [
+    {
+     "file": "s05.png",
+     "move": "in"
+    }
+   ],
+   "tail": 0.4
+  },
+  {
+   "vo": "There was a second phone in the pocket. I had never seen it before.",
+   "shots": [
+    {
+     "file": "c06.mp4",
+     "overlay": "A second phone.",
+     "color": "amber"
+    }
+   ]
+  },
+  {
+   "vo": "One new message. From someone saved as J.",
+   "shots": [
+    {
+     "file": "s07.png",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "vo": "Does she know yet?",
+   "shots": [
+    {
+     "file": "s08.png",
+     "move": "in",
+     "overlay": "J: Does she know yet?",
+     "color": "amber"
+    }
+   ],
+   "speed": 0.85,
+   "tail": 0.6
+  },
+  {
+   "vo": "I looked at him sleeping. Then I typed back.",
+   "shots": [
+    {
+     "file": "c09.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Who is this?",
+   "shots": [
+    {
+     "file": "s10.png",
+     "move": "in",
+     "overlay": "Who is this?"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "vo": "Three dots. Then nothing. And then my own phone lit up.",
+   "shots": [
+    {
+     "file": "s11.png",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "vo": "It was my best friend. Jade. We need to talk. It's about Noah.",
+   "shots": [
+    {
+     "file": "c12.mp4",
+     "overlay": "Jade: We need to talk.",
+     "color": "amber",
+     "overlay_from": 1.2
+    }
+   ],
+   "tail": 2.2
+  }
+ ],
+ "endcard": {
+  "logo": "branding/logo.png",
+  "lines": [
+   "PART 2 TOMORROW",
+   "Follow so you don't miss it"
+  ],
+  "duration": 3.0
+ }
+}

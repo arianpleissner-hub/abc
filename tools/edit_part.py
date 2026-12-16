@@ -69,6 +69,23 @@ def drawtext(tf, font, size, color, x, y, border=6, extra=""):
             f"borderw={border}:bordercolor=0x0B0A14:x={x}:y={y}{extra}")
 
 
+def caption_chunks(text, max_words=3, max_chars=16):
+    """Split a voice-over line into short caption chunks (viral-style subtitles)."""
+    words = text.replace("...", "…").replace('"', "").split()
+    chunks, cur = [], []
+    for w in words:
+        if cur and (len(cur) >= max_words or len(" ".join(cur + [w])) > max_chars):
+            chunks.append(" ".join(cur))
+            cur = []
+        cur.append(w)
+        if w.endswith((".", "?", "!", ",", "…")):
+            chunks.append(" ".join(cur))
+            cur = []
+    if cur:
+        chunks.append(" ".join(cur))
+    return chunks
+
+
 def ken_burns(move, frames):
     n = max(frames - 1, 1)
     if move == "out":
@@ -95,11 +112,12 @@ def render_shot(spec, shot, dur, idx, tmp, tagfile):
         tf = textfile(tmp, f"o{idx:03d}.txt", shot["overlay"])
         col = AMBER if shot.get("color") == "amber" else WHITE
         start = shot.get("overlay_from", 0.3)
-        overlays.append(drawtext(tf, FONT_BLACK, 76, col, "(w-text_w)/2", "h*0.70", 7,
+        oy = "h*0.17" if spec.get("captions") else "h*0.70"
+        overlays.append(drawtext(tf, FONT_BLACK, 76, col, "(w-text_w)/2", oy, 7,
                                  f":enable='gte(t,{start})'"))
     post = ",".join(overlays) or "null"
     if src.endswith(".mp4"):
-        vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,fps={FPS},"
+        vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},setsar=1,fps={FPS},"
               f"tpad=stop_mode=clone:stop_duration={dur},trim=duration={dur},{post},format=yuv420p")
         run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-vf", vf, "-an", "-r", str(FPS),
              "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", out_v])
@@ -111,7 +129,7 @@ def render_shot(spec, shot, dur, idx, tmp, tagfile):
             run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i",
                  "anullsrc=r=48000:cl=stereo", "-t", str(dur), out_a])
     else:
-        vf = (f"scale={W*2}:{H*2}:force_original_aspect_ratio=increase,crop={W*2}:{H*2},"
+        vf = (f"scale={W*2}:{H*2}:force_original_aspect_ratio=increase:flags=lanczos,crop={W*2}:{H*2},"
               f"{ken_burns(shot.get('move', 'in'), frames)},setsar=1,{post},format=yuv420p")
         run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", src, "-vf", vf,
              "-frames:v", str(frames), "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast",
@@ -127,7 +145,9 @@ def render_endcard(spec, tmp, tagfile):
     out_v, out_a = os.path.join(tmp, "v999.mp4"), os.path.join(tmp, "a999.wav")
     y = 1200
     filt = (f"color=c=0x140B33:s={W}x{H}:d={dur}:r={FPS}[base];"
-            f"movie={ec['logo']},scale=520:-1[logo];[base][logo]overlay=(W-w)/2:520")
+            f"movie={ec['logo']},scale=520:520,format=rgba,"
+            "geq=r='r(X,Y)':g='g(X,Y)':b='b(X,Y)':a='255*clip((W/2-2-hypot(X-W/2,Y-H/2))/3,0,1)'[logo];"
+            "[base][logo]overlay=(W-w)/2:520")
     for i, line in enumerate(ec["lines"]):
         tf = textfile(tmp, f"e{i}.txt", line)
         col, size = (AMBER, 84) if i == 0 else (WHITE, 58)
@@ -157,6 +177,7 @@ def main():
     lead = 0.25
 
     vids, ambs, vo_parts, seg_ends, t = [], [], [], [], 0.0
+    caps = []
     idx = 0
     for si, seg in enumerate(spec["segments"]):
         vo = os.path.join(tmp, f"vo{si:02d}.wav")
@@ -174,6 +195,15 @@ def main():
              f"aresample=48000,pan=stereo|c0=c0|c1=c0,adelay={int(lead*1000)}|{int(lead*1000)},"
              f"apad=whole_dur={dur},atrim=duration={dur}", "-ar", "48000", padded])
         vo_parts.append(padded)
+        if spec.get("captions"):
+            chunks = caption_chunks(seg.get("caption", seg["vo"]))
+            vl = wav_len(vo)
+            total = sum(len(c) + 3 for c in chunks)
+            c0 = t + lead
+            for c in chunks:
+                cd = vl * (len(c) + 3) / total
+                caps.append((c0, c0 + cd, c, seg.get("voice") not in (None, spec.get("voice"))))
+                c0 += cd
         shots = seg["shots"]
         weights = [s.get("weight", 1.0) for s in shots]
         for shot, wgt in zip(shots, weights):
@@ -202,16 +232,44 @@ def main():
     concat(ambs, amb, tmp, "a.txt")
     concat(vo_parts, votrack, tmp, "o.txt")
 
+    if caps or spec.get("grade"):
+        vf = []
+        if spec.get("grade"):
+            vf.append("eq=contrast=1.06:saturation=1.10,unsharp=5:5:0.7:5:5:0.0,"
+                      "vignette=angle=PI/5")
+        for i, (a, b, c, other) in enumerate(caps):
+            tf = textfile(tmp, f"cap{i:03d}.txt", c.upper())
+            col = AMBER if other else WHITE
+            vf.append(drawtext(tf, FONT_BLACK, 70, col, "(w-text_w)/2", "h*0.74", 9,
+                               f":enable='between(t,{a:.3f},{b:.3f})'"))
+        graded = os.path.join(tmp, "video_final.mp4")
+        script = textfile(tmp, "final_vf.txt", ",".join(vf))
+        run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-filter_script:v", script,
+             "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-maxrate", "9M", "-bufsize", "18M",
+             "-pix_fmt", "yuv420p", graded])
+        video = graded
+
+    music = spec.get("music")
     full = os.path.join(out, "full.mp4")
+    if music:
+        run(["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", music, "-t", str(t),
+             "-af", f"aresample=48000,volume={spec.get('music_volume', 0.12)},"
+             f"afade=t=in:d=1.5,afade=t=out:st={max(t-2.5,0):.2f}:d=2.5", "-ac", "2",
+             os.path.join(tmp, "music.wav")])
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-i", votrack, "-i", amb,
          "-f", "lavfi", "-t", str(t), "-i", "anoisesrc=c=brown:r=48000:a=0.5",
+         *(["-i", os.path.join(tmp, "music.wav")] if music else []),
          "-filter_complex",
          "[1:a]volume=1.0[v];[2:a]volume=0.30[m];[3:a]lowpass=f=180,volume=0.06,"
-         "pan=stereo|c0=c0|c1=c0[d];[v][m][d]amix=inputs=3:normalize=0,"
+         "pan=stereo|c0=c0|c1=c0[d];" + ("[v][m][d][4:a]amix=inputs=4:normalize=0," if music else
+                                       "[v][m][d]amix=inputs=3:normalize=0,") +
          "alimiter=limit=0.95,loudnorm=I=-14:TP=-1.5:LRA=11[a]",
          "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
          "-ar", "48000", "-movflags", "+faststart", full])
 
+    if not spec.get("split_after"):
+        print(json.dumps({"full": full, "full_seconds": round(t, 2)}))
+        return
     split = seg_ends[spec["split_after"] - 1]
     a_out = os.path.join(out, "short_a.mp4")
     b_out = os.path.join(out, "short_b.mp4")

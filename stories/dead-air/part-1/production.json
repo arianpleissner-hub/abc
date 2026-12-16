@@ -1,0 +1,37 @@
+{
+ "part": 1,
+ "produced": "2026-12-16",
+ "openart": {
+  "mia_reference": "resource:rID8bNbuyftj92LZJdDB",
+  "stills": {
+   "s01": "Japsde5NRuxsNLHwQokI",
+   "s02": "hofEHR73RXJYrClLD8CR",
+   "s03": "jj5JTlaXbYGLTgwpl9dZ",
+   "s04": "a0DqKbox1yZW8xDQB7n6",
+   "s05": "MF2VO7KkPy3fhRIFOAKx",
+   "s06": "KOX2AkkLq6IggDiVpRtb",
+   "s07": "VbMnq4HzVrpWI36PXCEN",
+   "s08": "zjnA5bWiqLOZXqEBJkLq",
+   "s09": "pVVZVTszHPF5UrogSSW9",
+   "s10": "l5SvnwbYRZ4b8JKM9qWi",
+   "s11": "rgJ0dtxAUgPB0mnDblwg",
+   "s12": "c6BIeqjoPZCzRwnYXwTd"
+  },
+  "clips": {
+   "c01": "K5TmzreQ2iXUONTNIW0e",
+   "c03": "srsr4i6vq8SlnHUcbaip",
+   "c04": "b9DcyxRFHKZQM5Y0Iv57",
+   "c06": "vdlMsD6wRuwiLs3F29Re",
+   "c09": "BEf3dWLEhBg7878xKPwz",
+   "c12": "cOU4f3qUdC84GQOoBWzI"
+  },
+  "music": "wZrENGNYIJy3y1Hnh9Jb"
+ },
+ "video_seconds": 64.2,
+ "buffer": {
+  "asset": "6b22906b31d82408167144f1",
+  "tiktok": "6b22908914a35227cc71bb8d",
+  "instagram": "6b22908b8408ded525b5cd91",
+  "youtube": "queued"
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "workdir": "<download folder for this part>",
+ "tts_python": "/opt/tts/bin/python",
+ "tts_model_dir": "/opt/kokoro",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "pause": 1.0,
+ "captions": true,
+ "grade": true,
+ "music": "music.mp3",
+ "music_volume": 0.14,
+ "segments": [
+  {
+   "vo": "Our studio phone has four lines. Line three was disconnected before I was born.",
+   "shots": [
+    {
+     "file": "c01.mp4",
+     "overlay": "Line 3 was cut in 1979.",
+     "color": "amber"
+    }
+   ]
+  },
+  {
+   "vo": "I do the night show at K W L R. Two to six A M. Nobody ever calls. That's why I like it.",
+   "shots": [
+    {
+     "file": "s02.png",
+     "move": "up",
+     "overlay": "2:14 AM"
+    },
+    {
+     "file": "c03.mp4"
+    }
+   ],
+   "caption": "I do the night show at KWLR. Two to six AM. Nobody ever calls. That's why I like it."
+  },
+  {
+   "vo": "So at two fourteen, when line three started blinking... I almost didn't pick up.",
+   "shots": [
+    {
+     "file": "s04.png",
+     "move": "in"
+    }
+   ],
+   "caption": "So at 2:14, when line three started blinking... I almost didn't pick up."
+  },
+  {
+   "vo": "I picked up.",
+   "shots": [
+    {
+     "file": "c04.mp4"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "vo": "Evening, Mia. Would you play Harbor Lights? For an old friend.",
+   "shots": [
+    {
+     "file": "s05.png",
+     "move": "in",
+     "overlay": "“Play Harbor Lights.”"
+    }
+   ],
+   "voice": "bm_lewis",
+   "speed": 0.9
+  },
+  {
+   "vo": "I'd never heard of it. But deep in the archive, there was one tape with that name. From nineteen seventy-nine.",
+   "shots": [
+    {
+     "file": "c06.mp4",
+     "overlay": "1979",
+     "color": "amber",
+     "overlay_from": 2.5
+    }
+   ],
+   "caption": "I'd never heard of it. But deep in the archive, there was one tape with that name. From 1979."
+  },
+  {
+   "vo": "I put it on. Just static. And under the static... someone breathing.",
+   "shots": [
+    {
+     "file": "s07.png",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "vo": "Nice red mug, Mia.",
+   "shots": [
+    {
+     "file": "s08.png",
+     "move": "in",
+     "overlay": "“Nice red mug, Mia.”",
+     "color": "amber"
+    }
+   ],
+   "voice": "bm_lewis",
+   "speed": 0.85,
+   "tail": 0.5
+  },
+  {
+   "vo": "Nobody knows about my mug. The windows were black with fog.",
+   "shots": [
+    {
+     "file": "c09.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "You should really lock the back door.",
+   "shots": [
+    {
+     "file": "s10.png",
+     "move": "in",
+     "overlay": "“Lock the back door.”"
+    }
+   ],
+   "voice": "bm_lewis",
+   "speed": 0.85,
+   "tail": 0.4
+  },
+  {
+   "vo": "I always lock the back door. And I heard it creak open.",
+   "shots": [
+    {
+     "file": "s11.png",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "vo": "Don't turn around.",
+   "shots": [
+    {
+     "file": "c12.mp4",
+     "overlay": "“Don't turn around.”",
+     "color": "amber",
+     "overlay_from": 0.6
+    }
+   ],
+   "voice": "bm_lewis",
+   "speed": 0.75,
+   "tail": 1.8
+  }
+ ],
+ "endcard": {
+  "logo": "branding/logo.png",
+  "lines": [
+   "PART 2 TOMORROW",
+   "Follow so you don't miss it"
+  ],
+  "duration": 3.0
+ }
+}

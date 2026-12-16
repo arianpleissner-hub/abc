@@ -1,45 +1,61 @@
 # Toon Episodes – daily run
 
-This is the checklist for the scheduled task that makes one part every morning. Write in English for everything that gets published; write to the user in German.
+This is the checklist for the scheduled task that runs every morning. Write in English for everything that gets published; write to the user in German.
+
+Since 2026-12-16 **three stories run in parallel**. Every day the task makes **one new part of each running story** (3 videos per day). TikTok and Instagram get all three every day. YouTube allows only one post per day through Buffer, so YouTube gets one part per day from a queue, finishing one story before starting the next.
 
 ## Fixed facts
 
 - **OpenArt:** project "Personal Project" (`iNWxhQyKj6gU9n8D1ZBy`), folder "Toon Episodes" (`OdG3SWuM80CqCVY7t5QU`). Always pass both ids on every generate call. This is where the user chose to save; do not ask again.
-- **Models:** stills with Seedream 5.5 (`byte-plus-seedream-5-5`), 1K, 9:16 (about 9 credits each). Clips with Vivix W1 (`vivix-w1`) image2video, 720p, 9:16, 5 s (25 credits each). Budget per part: about 12 images + 4–5 clips ≈ 225–250 credits. Never generate a mode that is not affordable; stop and report instead.
-- **Character consistency:** for every image showing a recurring character, use image2image with that character's reference. Leo's reference is `resource:jmgF89sDaUCQzfR8UbQt`. When a new main character appears (Ruth, or the lead of a new story), first make one full-body reference image and record its resource id in the story's `characters.json`.
-- **Voice-over:** free, local Kokoro TTS. The environment's setup script installs it in `/opt/tts` (python) and `/opt/kokoro` (model). Narrator voice `am_michael`, speed 0.95. Other speakers may use another voice (e.g. `bf_emma` for Ruth).
+- **Quality standard (user asked for high quality on 2026-12-16):**
+  - Stills: Seedream 5.5 (`byte-plus-seedream-5-5`), **1.5K**, 9:16 (16 credits each). Write rich, specific prompts with the story's style bible.
+  - Clips: Vivix W1 (`vivix-w1`) image2video, **1080p**, 9:16, 5 s (50 credits each). Use about **6 clips per part** (for the shots marked VIDEO); start frame = that shot's still.
+  - Music: one OpenArt `text-to-music` track per story (75 s, mp3), made once when the story starts, saved as `music.mp3` in each part's download folder. Its URL is in the story's `characters.json` under `"music"`, so later parts download it again (no new credits).
+  - Budget per part: about 12 stills + 6 clips ≈ 490 credits; 3 parts ≈ 1,500 credits per day.
+- **Character consistency:** for every image showing a recurring character, use image2image with that character's reference (`characters.json` of the story). When a new character appears, first make one full-body reference image (1.5K) and record its `resource:` id in `characters.json`.
+- **Voice-over:** free, local Kokoro TTS (`/opt/tts` python, `/opt/kokoro` model). Each story's style bible names the narrator voice and the other voices.
 - **Downloads:** results come from `cdn.openart.ai`; uploads go to `uploads.buffer.com`. Both are allowed in the "abc" environment.
-- **Edit:** `python3 tools/edit_part.py <spec.json>` builds `full.mp4` (must be ≥ 60 s, aim 65–70 s). It also writes `short_a.mp4`/`short_b.mp4`; these are **not used** any more. See `stories/floor-4/part-1/spec.json` for a complete example. Check a contact sheet of frames before uploading. The video shows **no part number or story label** (leave `tag` and `short_b_label` out of the spec); the part number appears only in titles and captions, and the end card says "Part X tomorrow".
+- **Edit:** `python3 tools/edit_part.py <spec.json>` (run from the repository root) builds `out/full.mp4` in the spec's `workdir`. Spec keys: `captions: true` (voice-over subtitles in the lower third; punch overlays move to the top third), `grade: true` (contrast, sharpening, vignette, light grain), `music` (path) and `music_volume` (0.12–0.16), `pause` 1.0. Leave out `split_after`, `tag` and `short_b_label`. Each video must be **≥ 62 s** (aim 63–70 s); if shorter, raise `pause` or add `tail` to the last segment. Look at a contact sheet of frames before uploading. See `stories/dead-air/part-1/spec.json` and `stories/seen/part-1/spec.json` for complete examples.
+- **The video shows no part number or story label**; the part number appears only in titles and captions, and the end card says "PART X TOMORROW" (last part: "NEW STORY SOON").
 - **Buffer organization:** "My organization" (`6b215eeddb3b5220853b127f`). Channels:
-  - YouTube "Toon Episodes" `6b216228b77058c040d2fe35` – type short, categoryId "1", isAiGenerated true
+  - YouTube "Toon Episodes" `6b216228b77058c040d2fe35` – type short, categoryId "1", isAiGenerated true, privacy public
   - TikTok "toon_episodes" `6b2162deb77058c040d304d7` – isAiGenerated true
   - Instagram "toon.episodes" `6b225e98b77058c040e34d82` – type reel, shouldShareToFeed true, isAiGenerated true
-- **One video for all platforms:** YouTube, TikTok and Instagram all get the same `full.mp4`. Buffer allows only **1 YouTube post per day** on this channel (refused a second one on 2026-12-16), so there is no A/B split: one YouTube Short per day with the whole part (Shorts may be up to 3 min). Use the "YouTube A" title from the script with "(Part X)" instead of "(Part XA)", and a description that ends with "Part X+1 tomorrow." (or "Final part" for the last one).
-- **Posting times (Europe/Berlin):** YouTube 16:30 · TikTok 18:00 (Saturday 11:00) · Instagram 19:30 (Saturday 20:00).
-- **Posting-time review (once, on the run of 2026-12-30):** before scheduling, use Buffer `get_aggregated_post_metrics` / `list_posts` with metrics for the last ~2 weeks per channel. Compare views and engagement by weekday and posting hour, move the times above where posts did clearly better (keep changes small, at most ±2 h per step), write the new times here, and tell the user in the summary what changed and why.
-- **No drafts:** the user decided on 2026-12-16 to skip the approval week. Schedule every post directly (`mode: customScheduled`, `schedulingType: automatic`, no `saveToDraft`) for today at the times above; nobody approves them by hand.
+- **Posting times (Europe/Berlin), by slot** (slots are listed in `stories/progress.json`):
+
+  | Slot | TikTok | Instagram |
+  |---|---|---|
+  | A | 18:00 | 19:30 |
+  | B | 20:00 | 21:00 |
+  | C | 22:00 | 22:30 |
+
+  YouTube: one post at **16:30**.
+- **YouTube queue:** `stories/progress.json` → `youtube_queue` holds every finished part not yet on YouTube, with its Buffer video asset id, title and description. Each day post exactly **one** entry: the lowest part of the story that comes first in `youtube_story_order` (so one story is finished on YouTube before the next one starts). Move it to `youtube_posted`. Add today's new parts to the queue first. Buffer asset ids stay valid, so no re-upload is needed.
+- **Posting-time review (once, on the run of 2026-12-30):** before scheduling, use Buffer `get_aggregated_post_metrics` / `list_posts` with metrics for the last ~2 weeks per channel. Compare views and engagement by weekday, posting hour and story, move the times above where posts did clearly better (keep changes small, at most ±2 h per step), write the new times here, and tell the user in the summary what changed and why.
+- **No drafts:** the user decided on 2026-12-16 to skip approvals. Schedule every post directly (`mode: customScheduled`, `schedulingType: automatic`, no `saveToDraft`) for today at the times above.
 - **Captions:** titles, captions and hashtags are in each story's `script.md`. New stories need the same: a hook title, a short caption with "Part X of N", 3–5 hashtags incl. `#toonepisodes`, and an AI note ("AI-assisted animation" / "made with AI tools").
 
 ## Steps
 
-1. `git fetch origin claude/tender-lovelace-hsat3q && git checkout claude/tender-lovelace-hsat3q` (all scripts, tools and records live on this branch).
-2. Find the next part: read `stories/progress.json`. If the current story is finished, write the next story first (see "New story").
-3. Write the part's `spec.json` from the shot list and voice-over in the story's `script.md`.
-4. Generate the stills (one `openart_generate_image_batch`) and then the clips (one `openart_generate_video_batch`). Poll with `openart_creation_get` until all are COMPLETED. Download them with curl into a fresh scratch folder named after the part.
-5. Run the editor, look at a contact sheet of frames, fix obvious problems (wrong character, unreadable text) by regenerating only that image.
-6. Upload `full.mp4` once with Buffer `upload_asset` (file + PUT with curl), then create the three posts (YouTube, TikTok, Instagram) with that same asset for **today** at the times above.
-7. Save `stories/<story>/part-N/spec.json` and `production.json` (OpenArt ids, credits used, Buffer post ids, known issues), update `stories/progress.json`, commit and push to `claude/tender-lovelace-hsat3q`.
-8. Finish with a short German summary for the user: which part, the three post times, credits used and left, anything that went wrong.
+1. `git fetch origin claude/tender-lovelace-hsat3q && git checkout claude/tender-lovelace-hsat3q`.
+2. Read `stories/progress.json`. Check the OpenArt balance (`openart_account_get`). If it is below ~1,600 credits, make only as many parts as the balance covers (slot A first) and tell the user.
+3. For each slot (A, B, C): find the story's next part. If its story is finished, write a new story first (see "New story") and put it in that slot.
+4. For each part: write `spec.json` from the script; generate the stills (one `openart_generate_image_batch` per part), then the clips (one `openart_generate_video_batch`); poll with `openart_creation_get` until COMPLETED; download with curl into a fresh scratch folder per part, together with the story's `music.mp3`. Submit all batches first, then poll, so the three parts are made in parallel.
+5. Run the editor for each part, look at a contact sheet, regenerate only broken images (wrong character, garbled text, extra limbs).
+6. Upload each `full.mp4` once with Buffer `upload_asset` (file + PUT with curl). Create TikTok and Instagram posts for each part at its slot's times. Add each part to `youtube_queue`, then post today's one YouTube entry (see "YouTube queue").
+7. Save `stories/<story>/part-N/spec.json` and `production.json` (OpenArt ids, credits used, Buffer post and asset ids, known issues), update `stories/progress.json`, commit and push to `claude/tender-lovelace-hsat3q`.
+8. Finish with a short German summary for the user: which parts, post times, which part went to YouTube, credits used and left (and roughly how many days they last), anything that went wrong.
 
 ## New story
 
-When `progress.json` says the current story has no parts left:
+When a slot's story has no parts left:
 
-- Write a new original mystery story in the same style (3–4 parts, ~65–70 s each, each part ends on a cliffhanger). The previous story's last part sets up the next one (Floor 4 ends on a new elevator button "13", so the next story is "Floor 13").
-- Keep the style bible from `stories/floor-4/script.md` (2D cartoon noir, indigo/teal/amber). New characters get a description and a reference image.
-- Save it as `stories/<slug>/script.md` in the same layout as Floor 4, with the posts section for all three posts (YouTube, TikTok, Instagram).
+- Write a new original story in the same spirit (4 parts, ~65 s each, every part ends on a cliffhanger). Keep the genre mix: slot A and B mystery / supernatural, slot C relationship drama (young adult audience, attractive characters, cinema look, non-explicit). A finished story's last part may set up the next one (Floor 4 → "Floor 13", Dead Air → "Line 4").
+- Save it as `stories/<slug>/script.md` in the same layout (style bible, characters, shot list per part with VIDEO/STILL, voice-over, posts for TikTok, Instagram and YouTube) and create `characters.json` with references, voices and the music URL.
+- Add the slug to `youtube_story_order`.
 
 ## If something fails
 
-- Not enough OpenArt credits, a channel disconnected in Buffer, or a blocked host: do not post half a part. Make nothing more, and report in German what is missing and what the user must do.
+- Not enough OpenArt credits, a channel disconnected in Buffer, or a blocked host: never post half a part. Post the parts that are complete, make nothing more, and report in German what is missing and what the user must do.
 - If a generation fails once, retry it once; then use a still with a camera move instead of the clip.
+- Buffer refuses a post: report the exact message; do not retry the same post more than once.

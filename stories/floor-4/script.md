@@ -19,6 +19,8 @@ Language: English · Format: 9:16 · Mix: short video clips (Vivix W1, image-to-
 
 **Audio:** calm, low, slightly husky male narrator (first person, Leo). Ambient: hum of fluorescent lights, elevator rumble, distant ticking. Use the soundtrack of the video clips only as quiet atmosphere under the voice-over.
 
+**Quality from Part 2 on (decided 2026-12-16):** stills at 1.5K, about 6 Vivix clips at 1080p per part (turn the best STILL shots into VIDEO), `captions`, `grade` and a music track, as in docs/daily-run.md. Prompts start with "High-quality 2D cartoon noir animation still".
+
 **Text overlays:** short, white, bold, bottom third; important words in amber. No part tag or story label in the video: the part number goes only in titles and captions; the end card says "Part X tomorrow".
 
 ---

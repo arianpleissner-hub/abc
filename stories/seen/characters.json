@@ -1,0 +1,20 @@
+{
+ "Ava": {
+  "reference": "resource:ql0kCIg1l8L0iyYg2elm",
+  "voice": "af_bella"
+ },
+ "Noah": {
+  "reference": "resource:Tn1pclGZkH50Fnmg4lHk",
+  "voice": "am_liam"
+ },
+ "Jade": {
+  "reference": "resource:9mZUUfUv611DfgDQ4gBB",
+  "voice": "af_nicole"
+ },
+ "Julia": {
+  "reference": null,
+  "voice": "bf_isabella",
+  "description": "26, elegant, long dark-red wavy hair, green eyes, camel trench coat, pearl earrings, gold wedding ring. Make a reference before Part 3."
+ },
+ "music": "https://cdn.openart.ai/openart-ai/production/2026-12/create-audio/nbTsJ6lRG1lK0ClBJ4du/audio_1797426370152_88d2cedd_1797426370166_7598ae83.mp3"
+}
