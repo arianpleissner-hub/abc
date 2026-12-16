@@ -16,7 +16,7 @@ This is the checklist for the scheduled task that makes one part every morning. 
   - Instagram "toon.episodes" `6b225e98b77058c040e34d82` – type reel, shouldShareToFeed true, isAiGenerated true
 - **One video for all platforms:** YouTube, TikTok and Instagram all get the same `full.mp4`. Buffer allows only **1 YouTube post per day** on this channel (refused a second one on 2026-12-16), so there is no A/B split: one YouTube Short per day with the whole part (Shorts may be up to 3 min). Use the "YouTube A" title from the script with "(Part X)" instead of "(Part XA)", and a description that ends with "Part X+1 tomorrow." (or "Final part" for the last one).
 - **Posting times (Europe/Berlin):** YouTube 16:30 · TikTok 18:00 (Saturday 11:00) · Instagram 19:30 (Saturday 20:00).
-- **Draft period:** until and including **2026-12-22**, create every post with `saveToDraft: true` (with the planned `dueAt`), so the user approves it. From **2026-12-23** on, schedule directly (`mode: customScheduled`, `schedulingType: automatic`, no draft).
+- **No drafts:** the user decided on 2026-12-16 to skip the approval week. Schedule every post directly (`mode: customScheduled`, `schedulingType: automatic`, no `saveToDraft`) for today at the times above; nobody approves them by hand.
 - **Captions:** titles, captions and hashtags are in each story's `script.md`. New stories need the same: a hook title, a short caption with "Part X of N", 3–5 hashtags incl. `#toonepisodes`, and an AI note ("AI-assisted animation" / "made with AI tools").
 
 ## Steps
@@ -28,7 +28,7 @@ This is the checklist for the scheduled task that makes one part every morning. 
 5. Run the editor, look at a contact sheet of frames, fix obvious problems (wrong character, unreadable text) by regenerating only that image.
 6. Upload `full.mp4` once with Buffer `upload_asset` (file + PUT with curl), then create the three posts (YouTube, TikTok, Instagram) with that same asset for **today** at the times above.
 7. Save `stories/<story>/part-N/spec.json` and `production.json` (OpenArt ids, credits used, Buffer post ids, known issues), update `stories/progress.json`, commit and push to `claude/tender-lovelace-hsat3q`.
-8. Finish with a short German summary for the user: which part, the three post times, draft or scheduled, credits used and left, anything that went wrong.
+8. Finish with a short German summary for the user: which part, the three post times, credits used and left, anything that went wrong.
 
 ## New story
 
