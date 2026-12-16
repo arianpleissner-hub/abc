@@ -1,0 +1,10 @@
+{
+ "current_story": "floor-4",
+ "stories": {
+  "floor-4": {"title": "Floor 4", "parts_total": 4, "parts_done": [1], "script": "stories/floor-4/script.md"}
+ },
+ "next": {"story": "floor-4", "part": 2},
+ "log": [
+  {"date": "2026-12-16", "story": "floor-4", "part": 1, "status": "drafts in Buffer (test run)", "credits_used": 233}
+ ]
+}
