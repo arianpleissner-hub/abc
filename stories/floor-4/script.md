@@ -266,4 +266,5 @@ Language: English · Format: 9:16 · Mix: short video clips (Vivix W1, image-to-
 - **Estimated credits per part** (prices as of 2026-12-15, may change): 5 clips × 25 = 125 · 11 images × ~9 (Seedream 5.5, 1K) = ~99 · voice-over: price still to be checked → **about 225 credits + voice-over**, instead of ~325+ for video only.
 - **Character consistency:** the first image of Leo, Ruth and the lobby becomes the reference image for all later images (image-to-image).
 - **Edit (done by Claude, ffmpeg):** assemble clips and stills, voice-over on top, clip sound as quiet atmosphere, burn in text overlays (no part tag), export 1080×1920. Then cut at 0:33 for YouTube A/B; Short B starts straight into the scene, without a title.
-- **Posting times (start values, Europe/Berlin):** YouTube A 12:30 · YouTube B 16:30 · TikTok 18:00 (Sat 11:00) · Instagram Reel 19:30 (Sat 20:00). Adjusted after ~2 weeks of data.
+- **Change 2026-12-16:** Buffer allows only 1 YouTube post per day, so YouTube gets the whole part as one Short (no A/B split). Use the "YouTube A" title with "(Part X)" and the A/B descriptions only as wording ideas.
+- **Posting times (start values, Europe/Berlin):** YouTube 16:30 · TikTok 18:00 (Sat 11:00) · Instagram Reel 19:30 (Sat 20:00). Adjusted after ~2 weeks of data.
