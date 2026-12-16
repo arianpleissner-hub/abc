@@ -1,0 +1,134 @@
+{
+ "workdir": "<download folder for this part>",
+ "tag": "FLOOR 4 · PART 1/4",
+ "tts_python": "/opt/tts/bin/python",
+ "tts_model_dir": "/opt/kokoro",
+ "voice": "am_michael",
+ "speed": 0.95,
+ "pause": 0.8,
+ "segments": [
+  {
+   "vo": "The Halverson has eight floors. Everyone in this city knows the elevator skips the fourth.",
+   "shots": [
+    {
+     "file": "c01.mp4",
+     "overlay": "There is no 4th floor.",
+     "color": "amber"
+    }
+   ]
+  },
+  {
+   "vo": "So when I got a delivery at 3:41 in the morning, addressed to Apartment 4B... I figured it was a typo.",
+   "shots": [
+    {
+     "file": "s02.png",
+     "move": "up",
+     "overlay": "3:41 AM"
+    },
+    {
+     "file": "s03.png",
+     "move": "in",
+     "overlay": "Apt 4B",
+     "color": "amber"
+    }
+   ]
+  },
+  {
+   "vo": "The lobby was empty. Just the lights, buzzing like they were trying to warn me.",
+   "shots": [
+    {
+     "file": "c04.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "There was a flyer on the mail board. A courier. Like me. Missing since 1987.",
+   "shots": [
+    {
+     "file": "s05.png",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "vo": "I decided to leave the package at the front desk. Then I heard the elevator... ding.",
+   "shots": [
+    {
+     "file": "c06.mp4",
+     "overlay": "...wait.",
+     "color": "amber",
+     "overlay_from": 4.6
+    }
+   ]
+  },
+  {
+   "vo": "There was a button between three and five. It hadn't been there a second ago.",
+   "shots": [
+    {
+     "file": "s07.png",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "vo": "I should have walked away. I pressed it.",
+   "shots": [
+    {
+     "file": "s08.png",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "vo": "The elevator went up. Then it went somewhere else.",
+   "shots": [
+    {
+     "file": "c09.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "The doors opened on a hallway I had never seen. Every single door said 4B.",
+   "shots": [
+    {
+     "file": "s10.png",
+     "move": "in",
+     "overlay": "Every door. 4B.",
+     "color": "amber",
+     "overlay_from": 2.5
+    }
+   ]
+  },
+  {
+   "vo": "And from the dark at the end of it, someone said my name.",
+   "shots": [
+    {
+     "file": "s11.png",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "vo": "You're late, Leo.",
+   "voice": "bf_emma",
+   "speed": 0.85,
+   "tail": 1.8,
+   "shots": [
+    {
+     "file": "c12.mp4",
+     "overlay": "“You're late, Leo.”"
+    }
+   ]
+  }
+ ],
+ "split_after": 5,
+ "short_b_label": "PART 1B",
+ "endcard": {
+  "logo": "branding/logo.png",
+  "lines": [
+   "PART 2 TOMORROW",
+   "Follow so you don't miss it"
+  ],
+  "duration": 3.0
+ }
+}

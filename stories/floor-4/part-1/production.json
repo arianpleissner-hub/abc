@@ -1,0 +1,45 @@
+{
+ "part": "Floor 4 – Part 1",
+ "produced": "2026-12-16",
+ "openart": {
+  "project": "Personal Project (iNWxhQyKj6gU9n8D1ZBy)",
+  "folder": "Toon Episodes (OdG3SWuM80CqCVY7t5QU)",
+  "leo_reference": "resource:jmgF89sDaUCQzfR8UbQt",
+  "stills": {
+   "s01": "69aH9IX3lOBbTkQD4LIv",
+   "s02": "TTgNfgQiF3jNa4XQaSej",
+   "s03": "T0BV0mDQ2ZZi1JOCXgev",
+   "s04": "YgMR03gIkgNr3XG1MDHs",
+   "s05": "zOBkevFEaLY3ziZ9wRyP",
+   "s06": "9mCsFKEEvsbqAeHu1XKH",
+   "s07": "8UlWONqAY4eg80MJ6J4i",
+   "s08": "FVQuNqbT5gCdeYog6CMB",
+   "s09": "lE2ZpAx4xiD0yehnrOpt",
+   "s10": "cDq30qQv4saJmJ5UoyLl",
+   "s11": "Kf9badwc4jle7teqPkyY"
+  },
+  "clips": {
+   "c01": "dV6L6eyZTbgM2tDGfoil",
+   "c04": "PaOdfJoOB99SDIsfO3B7",
+   "c06": "AoW3LB6vZIHmcBMLEOXx",
+   "c09": "Pu7wvjSrC32SImHHN6pP",
+   "c12": "CbhRI8RQugADs6bAR4j6"
+  },
+  "credits_used": "about 233 (12 images x 9 at 1K + 5 clips x 25 at 720p/5s)"
+ },
+ "edit": {
+  "full_seconds": 67.9,
+  "short_a_seconds": 36.4,
+  "short_b_seconds": 31.6,
+  "voice": "am_michael (Kokoro), line 11 bf_emma"
+ },
+ "buffer_drafts": {
+  "youtube_A_12_30": "6b226f7aee1fde97ca15bb66",
+  "youtube_B_16_30": "6b226f8872fba15f742db03f",
+  "tiktok_18_00": "6b226f8f72fba15f742db37d",
+  "instagram_19_30": "6b226f9752fdc184d009af18"
+ },
+ "known_issues": [
+  "Missing-person flyer reads 'NAME: RACHEL' in small print; the character is Ruth."
+ ]
+}
