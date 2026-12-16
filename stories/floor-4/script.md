@@ -75,6 +75,8 @@ Language: English · Format: 9:16 · Mix: short video clips (Vivix W1, image-to-
 - Caption: `Floor 4 doesn't exist. So why did it just light up? 👁️ Part 1/4 – follow for Part 2 tomorrow. #mystery #scarystories #storytime #animation #toonepisodes`
 - AI label: on (TikTok "AI-generated content")
 
+**Instagram Reel** (whole part): `Every elevator in the city skips Floor 4. At 3:41 AM, this one didn't. 👁️\n\nPart 1 of 4 – follow @toon.episodes so you don't miss Part 2 tomorrow.\n\nAI-assisted animation.\n\n#mystery #scarystories #storytime #animation #toonepisodes` · AI label on · Share to feed: on
+
 **YouTube Short A** (0:00–0:33)
 - Title: `The elevator skips Floor 4. Tonight it stopped there. | Floor 4 (Part 1A) #shorts`
 - Description: `A 3 AM delivery to an apartment that can't exist. Part 1B is up next. Animated mystery series – made with AI tools. #mystery #scarystories #animation`
@@ -138,6 +140,8 @@ Language: English · Format: 9:16 · Mix: short video clips (Vivix W1, image-to-
 
 **TikTok:** `There's a note on Floor 4. It's in my handwriting. ✍️ Part 2/4 – Part 3 tomorrow. #mystery #scarystories #storytime #animation #toonepisodes`
 
+**Instagram Reel:** `There's a note on Floor 4. The handwriting is mine. ✍️\n\nPart 2 of 4 – Part 3 drops tomorrow. Follow @toon.episodes.\n\nAI-assisted animation.\n\n#mystery #scarystories #storytime #animation #toonepisodes` · AI label on
+
 **YouTube Short A:** Title `Floor 4 had a note for me. In MY handwriting. | Floor 4 (Part 2A) #shorts`
 **YouTube Short B:** Title `She's been missing since 1987. She was waiting for me. | Floor 4 (Part 2B) #shorts`
 (Descriptions as in Part 1 with a matching first line, AI label on.)
@@ -193,6 +197,8 @@ Language: English · Format: 9:16 · Mix: short video clips (Vivix W1, image-to-
 
 **TikTok:** `The package started knocking. From the inside. 📦 Part 3/4 – the ending drops tomorrow. #mystery #scarystories #storytime #animation #toonepisodes`
 
+**Instagram Reel:** `The package started knocking. From the inside. 📦\n\nPart 3 of 4 – the ending is tomorrow. Follow @toon.episodes.\n\nAI-assisted animation.\n\n#mystery #scarystories #storytime #animation #toonepisodes` · AI label on
+
 **YouTube Short A:** Title `Floor 4 loops forever. There's only one way out. | Floor 4 (Part 3A) #shorts`
 **YouTube Short B:** Title `I opened the package. I shouldn't have. | Floor 4 (Part 3B) #shorts`
 
@@ -247,6 +253,8 @@ Language: English · Format: 9:16 · Mix: short video clips (Vivix W1, image-to-
 
 **TikTok:** `Only one of us could leave Floor 4. 🚪 Final part – and a new story starts next. #mystery #scarystories #storytime #animation #toonepisodes`
 
+**Instagram Reel:** `Two people. One way out. 🚪\n\nThe final part of Floor 4 – and the next story is already waiting. Follow @toon.episodes.\n\nAI-assisted animation.\n\n#mystery #scarystories #storytime #animation #toonepisodes` · AI label on
+
 **YouTube Short A:** Title `Room for one. Two of us. | Floor 4 (Part 4A) #shorts`
 **YouTube Short B:** Title `She stayed so I could leave. Then Floor 13 appeared. | Floor 4 (Part 4B) #shorts`
 
@@ -258,4 +266,4 @@ Language: English · Format: 9:16 · Mix: short video clips (Vivix W1, image-to-
 - **Estimated credits per part** (prices as of 2026-12-15, may change): 5 clips × 25 = 125 · 11 images × ~9 (Seedream 5.5, 1K) = ~99 · voice-over: price still to be checked → **about 225 credits + voice-over**, instead of ~325+ for video only.
 - **Character consistency:** the first image of Leo, Ruth and the lobby becomes the reference image for all later images (image-to-image).
 - **Edit (done by Claude, ffmpeg):** assemble clips and stills, voice-over on top, clip sound as quiet atmosphere, burn in text overlays, part tag, export 1080×1920. Then cut at 0:33 for YouTube A/B; Short B starts with a 1-second "Part 1B" title.
-- **Posting times (start values, Europe/Berlin):** YouTube A 12:30 · YouTube B 16:30 · TikTok 18:00 (Sat 11:00). Adjusted after ~2 weeks of data.
+- **Posting times (start values, Europe/Berlin):** YouTube A 12:30 · YouTube B 16:30 · TikTok 18:00 (Sat 11:00) · Instagram Reel 19:30 (Sat 20:00). Adjusted after ~2 weeks of data.
