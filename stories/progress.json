@@ -3,17 +3,17 @@
   {
    "slot": "A",
    "story": "floor-4",
-   "next_part": 2
+   "next_part": 3
   },
   {
    "slot": "B",
    "story": "dead-air",
-   "next_part": 2
+   "next_part": 3
   },
   {
    "slot": "C",
    "story": "seen",
-   "next_part": 2
+   "next_part": 3
   }
  ],
  "stories": {
@@ -21,7 +21,8 @@
    "title": "Floor 4",
    "parts_total": 4,
    "parts_done": [
-    1
+    1,
+    2
    ],
    "script": "stories/floor-4/script.md",
    "genre": "mystery"
@@ -30,7 +31,8 @@
    "title": "Dead Air",
    "parts_total": 4,
    "parts_done": [
-    1
+    1,
+    2
    ],
    "script": "stories/dead-air/script.md",
    "genre": "supernatural mystery"
@@ -39,7 +41,8 @@
    "title": "Seen",
    "parts_total": 4,
    "parts_done": [
-    1
+    1,
+    2
    ],
    "script": "stories/seen/script.md",
    "genre": "relationship drama"
@@ -59,11 +62,25 @@
    "description": "The caller knew things nobody could know. Part 2 tomorrow.\n\nAnimated mystery series – made with AI tools (visuals and voice). The story is fictional.\n\n#mystery #scarystories #animation"
   },
   {
+   "story": "dead-air",
+   "part": 2,
+   "buffer_asset": "6b2398b0a4a1a0822c686fca",
+   "title": "The radio played my voice before I spoke | Dead Air (Part 2) #shorts",
+   "description": "Every line lit up at once. Then the radio started talking in my voice. Part 3 tomorrow.\n\nAnimated mystery series – made with AI tools (visuals and voice). The story is fictional.\n\n#mystery #scarystories #animation"
+  },
+  {
    "story": "seen",
    "part": 1,
    "buffer_asset": "6b2291071caf2cada263b5c6",
    "title": "I found my boyfriend's secret second phone | Seen (Part 1) #shorts",
    "description": "One message changed everything. Part 2 tomorrow.\n\nAnimated drama series – made with AI tools (visuals and voice). The story is fictional.\n\n#storytime #relationships #drama"
+  },
+  {
+   "story": "seen",
+   "part": 2,
+   "buffer_asset": "6b2398b0a4a1a0822c686fcb",
+   "title": "My boyfriend walked in with ANOTHER girl | Seen (Part 2) #shorts",
+   "description": "I confronted my best friend. Then he walked in with someone else. Part 3 tomorrow.\n\nAnimated drama series – made with AI tools (visuals and voice). The story is fictional.\n\n#storytime #relationships #drama"
   }
  ],
  "youtube_posted": [
@@ -72,6 +89,12 @@
    "part": 1,
    "date": "2026-12-16",
    "buffer_post": "6b226f7aee1fde97ca15bb66"
+  },
+  {
+   "story": "floor-4",
+   "part": 2,
+   "date": "2026-12-17",
+   "buffer_post": "6b2398d601a298dd32a7fb20"
   }
  ],
  "log": [
@@ -101,6 +124,10 @@
    "part": 1,
    "status": "TikTok 22:00, Instagram 22:30; YouTube queued",
    "credits_used": "~550 (15 stills 1.5K, 6 clips 1080p, music)"
+  },
+  {
+   "date": "2026-12-17",
+   "note": "Daily run made and scheduled Part 2 of all three stories (TikTok/Instagram assets: floor-4 6b2398b0161fdbf878363a10, dead-air 6b2398b0a4a1a0822c686fca, seen 6b2398b0a4a1a0822c686fcb; YouTube Floor 4 P2 post 6b2398d601a298dd32a7fb20). Its push was refused (repository not attached to the run), so its part-2 spec/production files are missing; progress filled in by hand from Buffer."
   }
  ]
 }

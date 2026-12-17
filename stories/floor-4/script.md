@@ -270,3 +270,27 @@ Language: English · Format: 9:16 · Mix: short video clips (Vivix W1, image-to-
 - **Edit (done by Claude, ffmpeg):** assemble clips and stills, voice-over on top, clip sound as quiet atmosphere, burn in text overlays (no part tag), export 1080×1920. Then cut at 0:33 for YouTube A/B; Short B starts straight into the scene, without a title.
 - **Change 2026-12-16:** Buffer allows only 1 YouTube post per day, so YouTube gets the whole part as one Short (no A/B split). Use the "YouTube A" title with "(Part X)" and the A/B descriptions only as wording ideas.
 - **Posting times (start values, Europe/Berlin):** YouTube 16:30 · TikTok 18:00 (Sat 11:00) · Instagram Reel 19:30 (Sat 20:00). Adjusted after ~2 weeks of data.
+
+---
+
+## Upgrade for Parts 3–4 (2026-12-17) – wins over the sections above where they differ
+
+Follow `docs/writing-guide.md`. Ignore the old "Production notes" on clip counts, 720p and A/B splits.
+
+**Motion:** every shot is VIDEO except the inserts listed below. Clip length = the shot's voice-over length (5–9 s). Each clip prompt describes a real action, e.g. "Ruth turns from the stacked packages toward Leo, her cap shadows her eyes, she takes a hesitant step closer, slow dolly-in, flickering amber hallway light". Inserts that stay STILL: Part 3 shot 10 (elevator button in the box) and shot 11 (the photo); Part 4 shot 10 (the FOUND flyer).
+
+**Love thread (the user wants love stories):** Leo and Ruth fall for each other a little. Not stated, shown: looks, a hand that stays a second too long, a laugh in a dark place. It makes the Part 4 goodbye hurt and gives the comments a fight: should he have stayed?
+
+### Part 3
+- **New line 0 (cold open, over shot 6):** "The package knocked. From the inside." Overlay: **knock… knock…** (shot 6 then repeats later in order).
+- Remove the "Last time…" recap line; the cold open replaces it.
+- After line "Then who's it for?", new beat over a new VIDEO shot (Ruth fixes Leo's collar, both freeze, she steps back, embarrassed): "She fixed my collar like she'd done it a hundred times. Then she remembered she'd only known me for an hour."
+- **TikTok:** `The package started knocking. From the inside. 📦 Would you open it? 👇 Part 3/4 #mystery #storytime #animation #toonepisodes`
+- **Instagram:** first line `The package started knocking. From the inside. 📦 Open it or run? 👇`
+
+### Part 4
+- **New line 0 (cold open, over shot 6):** "Room for one. And I didn't want to leave her." Overlay: **ONLY ONE CAN GO.**
+- Line at shot 8 becomes: "'Deliver it for me,' she said. And then, quieter: 'Come back and find me.' The doors closed on her smile."
+- Last line becomes: "I should have gone home. But the panel had a new button. Thirteen. And somewhere up there, Ruth was waiting."
+- **TikTok:** `Only one of us could leave Floor 4. She chose me. 🚪 Should he have stayed with her? 👇 Final part. #mystery #storytime #lovestory #animation #toonepisodes`
+- **Instagram:** first line `Two people. One way out. She pushed me in. 🚪 Would you have gone? 👇`

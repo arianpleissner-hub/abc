@@ -21,7 +21,8 @@ The spec (JSON) looks like this:
   "short_b_label": "",                    # optional label at the start of Short B; leave out
   "endcard": {"logo": "/path/logo.png", "lines": ["Part 2 tomorrow", "Follow for more"], "duration": 2.5}
 }
-A shot whose file ends in .mp4 is a video clip (its sound is kept quietly as atmosphere);
+A shot whose file ends in .mp4 is a video clip (its sound is kept quietly as atmosphere; a clip up to
+20 % shorter than its shot is slowed down to fit, so make clips as long as their voice-over line);
 anything else is a still that gets a slow camera move ("in", "out", "up", "down", "left", "right").
 """
 import json, os, subprocess, sys, wave
@@ -49,6 +50,15 @@ def run(cmd):
 def wav_len(path):
     with wave.open(path) as w:
         return w.getnframes() / w.getframerate()
+
+
+def media_seconds(path):
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
+                       capture_output=True, text=True)
+    try:
+        return float(r.stdout.strip())
+    except ValueError:
+        return 0.0
 
 
 def has_audio(path):
@@ -117,7 +127,12 @@ def render_shot(spec, shot, dur, idx, tmp, tagfile):
                                  f":enable='gte(t,{start})'"))
     post = ",".join(overlays) or "null"
     if src.endswith(".mp4"):
-        vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},setsar=1,fps={FPS},"
+        # A clip a little shorter than its shot is slowed down (up to 20 %) instead of
+        # ending on a frozen frame; only what is still missing after that is frozen.
+        clip_len = media_seconds(src)
+        slow = min(dur / clip_len, 1.2) if 0 < clip_len < dur else 1.0
+        speed = f"setpts={slow:.4f}*PTS," if slow > 1.0 else ""
+        vf = (f"{speed}scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},setsar=1,fps={FPS},"
               f"tpad=stop_mode=clone:stop_duration={dur},trim=duration={dur},{post},format=yuv420p")
         run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-vf", vf, "-an", "-r", str(FPS),
              "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", out_v])

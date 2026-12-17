@@ -200,3 +200,26 @@ Before this part: make a full-body reference image of Walter Price and record it
 **YouTube Short**: title `I signed off the cursed radio station | Dead Air (Final Part) #shorts` · description ends `Follow for the next story.`
 
 End card for Part 4: lines `New story soon` / `Follow so you don't miss it`. The next story after Dead Air can be "Line 4".
+
+---
+
+## Upgrade for Parts 3–4 (2026-12-17) – wins over the sections above where they differ
+
+Follow `docs/writing-guide.md`.
+
+**Motion:** every shot is VIDEO except the inserts listed below. Clip length = the shot's voice-over length (5–8 s). Each clip prompt describes a real action, e.g. "Walter leans toward the microphone, fog drifts through the booth, the ON AIR sign flickers, Mia flinches back from the glass, slow push-in". Inserts that stay STILL: Part 3 shot 5 (clock) and shot 9 (dial); Part 4 shot 7 (clock).
+
+**Love thread (the user wants love stories):** "Harbor Lights" was the song Walter played for his wife June every night in 1979, the night he vanished. He never got to say goodbye. This turns the ghost into a love story and sets up the ending.
+
+### Part 3
+- **New line 0 (cold open, over shot 2):** "There was a man in the booth. He's been dead since 1979." Overlay: **HE WAS IN THE BOOTH.**
+- After line 4, new Walter line: "**Walter:** I played Harbor Lights for my wife every night. June. The night I disappeared, I never finished the song."
+- **TikTok:** `A DJ who vanished in 1979 just asked me to take his shift. Forever. 🎙️ Would you put the headphones on? 👇 Part 3/4 #mystery #storytime #animation #toonepisodes`
+- **Instagram:** first line `He's been on air for 47 years. Tonight he picked his replacement. 🎙️ Would you take the shift? 👇`
+
+### Part 4
+- **New line 0 (cold open, over shot 3):** "I played his love song backwards. The whole station screamed." Overlay: **BACKWARDS.**
+- After line 5, new beat (VIDEO: an old woman in a dark kitchen in Harrow Bay, radio on, puts her hand on her heart): "Somewhere in Harrow Bay, an old woman turned up her radio. June. She'd been listening every night for forty-seven years."
+- Line 6 becomes: "Walter walked out into the fog. Younger with every step. Like he finally knew where he was going."
+- **TikTok:** `I signed off the station that never sleeps. Then line 4 rang. ☎️ Did she do the right thing? 👇 Final part. #mystery #storytime #lovestory #animation #toonepisodes`
+- **Instagram:** first line `I finally signed off. Somewhere, his wife was still listening. ☎️ Did this make you cry or creep you out? 👇`

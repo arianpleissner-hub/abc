@@ -201,3 +201,27 @@ Before this part: make a full-body reference image of Julia and record it in `ch
 **YouTube Short**: title `He proposed. I brought his wife. | Seen (Final Part) #shorts` · description ends `Follow for the next story.`
 
 End card for Part 4: `New story soon` / `Follow so you don't miss it`.
+
+---
+
+## Upgrade for Parts 3–4 (2026-12-17) – wins over the sections above where they differ
+
+Follow `docs/writing-guide.md`. Changes:
+
+**Motion:** every shot is VIDEO except the inserts listed below. Clip length = the shot's voice-over length (5–8 s). Each clip prompt describes a real action (who moves, how, what the camera does), e.g. "Julia slowly extends her hand, the ring catches the light, Ava's eyes drop to it, slight handheld push-in". Inserts that stay STILL: Part 3 shot 8 (the jewellery-store photo); Part 4 shot 2 (phone screen) and shot 12's final "Seen" screen can be a 2 s still after the clip.
+
+### Part 3 – cold open and lines
+- **New line 0 (cold open, ≤ 2.5 s, over shot 1):** "Two years. And I just met his wife." Overlay: **HIS WIFE.**
+- Line 3 becomes: "Two years of good-morning texts. And every one of them went out next to a wedding ring."
+- Line 10, Noah, add: "**Noah:** I was going to leave her, Ava. I swear. I picked you." (gives the comments something to fight about).
+- New last line after 12: "And Noah looked at me. Like I was supposed to choose him anyway."
+- **TikTok:** `"I'm Julia. His wife." 💍 Two years and I never knew. Would you ever forgive this? 👇 Part 3/4 #storytime #relationships #cheating #drama #toonepisodes`
+- **Instagram:** first line `"I'm Julia. His wife." 💍 Would you forgive him if he really meant to leave her? 👇` then the usual follow line, AI note and hashtags.
+
+### Part 4 – cold open and lines
+- **New line 0 (cold open, over shot 3):** "He planned a proposal. I brought his wife." Overlay: **I BROUGHT HIS WIFE.**
+- After line 6, new line: "**Noah:** Ava. Look at me. It was always you." Ava's answer, line 6b: "Then you should have told her that. Two years ago."
+- Ending stays. Last overlay: **Seen. ✓✓**
+- **TikTok:** `He proposed. I brought his wife. 💍🍷 Team Ava or Team Julia – who won tonight? 👇 Final part. #storytime #relationships #cheating #drama #toonepisodes`
+- **Instagram:** first line `He proposed. I brought his wife. 💍🍷 Was leaving him on "Seen" too harsh? 👇`
+- End card: `New love story soon` / `Follow so you don't miss it`. Jade gets her own story next (see `stories/universe.md`).
