@@ -14,6 +14,16 @@
    "slot": "C",
    "story": "seen",
    "next_part": 3
+  },
+  {
+   "slot": "D",
+   "story": "spoiled",
+   "next_part": 1
+  },
+  {
+   "slot": "E",
+   "story": "the-nine",
+   "next_part": 1
   }
  ],
  "stories": {
@@ -46,12 +56,28 @@
    ],
    "script": "stories/seen/script.md",
    "genre": "relationship drama"
+  },
+  "spoiled": {
+   "title": "Spoiled",
+   "parts_total": 4,
+   "parts_done": [],
+   "script": "stories/spoiled/script.md",
+   "genre": "fruit relationship drama"
+  },
+  "the-nine": {
+   "title": "The Nine",
+   "parts_total": 4,
+   "parts_done": [],
+   "script": "stories/the-nine/script.md",
+   "genre": "banknote family drama"
   }
  },
  "youtube_story_order": [
   "floor-4",
   "dead-air",
-  "seen"
+  "seen",
+  "spoiled",
+  "the-nine"
  ],
  "youtube_queue": [
   {

@@ -1,0 +1,29 @@
+{
+ "style": "glossy 3D fruit characters, see script.md",
+ "Berry": {
+  "reference": "resource:2h6cY204Jct3vJYNxQhm",
+  "voice": "af_sarah"
+ },
+ "Benji": {
+  "reference": "resource:YfdFSRbGCBILMP8XZhPO",
+  "voice": "am_adam"
+ },
+ "Kai": {
+  "reference": "resource:GQ3KcHNDqjTgXqPSev6v",
+  "voice": "am_fenrir"
+ },
+ "Cherie": {
+  "reference": "resource:lwVZBhlrf2zcr3Sw2OKu",
+  "voice": "af_nova"
+ },
+ "Lola": {
+  "reference": null,
+  "voice": "af_river",
+  "description": "lemon girl, chic, tiny black beret, jeweller's loupe on a chain. Make before Part 2."
+ },
+ "Mango": {
+  "reference": null,
+  "description": "mango guy, orange-red gradient, cream knit sweater, soft smile. Part 4 only."
+ },
+ "music": "https://cdn.openart.ai/openart-ai/production/2026-12/create-audio/nbTsJ6lRG1lK0ClBJ4du/audio_1797499079769_523a03da_1797499079783_f96599a5.mp3"
+}

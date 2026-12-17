@@ -1,0 +1,130 @@
+{
+ "workdir": "<download folder for this part>",
+ "tts_python": "/opt/tts/bin/python",
+ "tts_model_dir": "/opt/kokoro",
+ "voice": "am_echo",
+ "speed": 1.0,
+ "pause": 1.2,
+ "captions": true,
+ "grade": true,
+ "music": "music.mp3",
+ "music_volume": 0.16,
+ "segments": [
+  {
+   "vo": "Five plus five is TEN, Helga! TEN!",
+   "voice": "am_onyx",
+   "shots": [
+    {
+     "file": "c01.mp4",
+     "overlay": "5 + 5 = 9?!",
+     "color": "amber",
+     "overlay_from": 0.2
+    }
+   ]
+  },
+  {
+   "vo": "Okay. Let me rewind. This was my eighteenth birthday. Mum made my favourite cake. Dad was actually smiling.",
+   "shots": [
+    {
+     "file": "c02.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "My whole life, I'd been small change. Tonight, I'd finally find out what I'm worth.",
+   "shots": [
+    {
+     "file": "c03.mp4",
+     "overlay": "Make a wish.",
+     "overlay_from": 1.5
+    }
+   ]
+  },
+  {
+   "vo": "Because in our family, every note gets its value at midnight on its eighteenth birthday.",
+   "shots": [
+    {
+     "file": "c04.mp4",
+     "overlay": "Midnight.",
+     "color": "amber",
+     "overlay_from": 0.5
+    }
+   ]
+  },
+  {
+   "vo": "And then it happened. I felt myself unfold. Crisp. New. Shiny.",
+   "shots": [
+    {
+     "file": "c05.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "My parents leaned in. So proud. And then, very confused.",
+   "shots": [
+    {
+     "file": "c06.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "I was a nine.",
+   "shots": [
+    {
+     "file": "s07.png",
+     "overlay": "9 €",
+     "color": "amber",
+     "overlay_from": 0.3,
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "vo": "There is no nine euro note. There has never been a nine euro note.",
+   "voice": "am_onyx",
+   "shots": [
+    {
+     "file": "c08.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "And then Dad did the math. Out loud. Five. Plus five.",
+   "shots": [
+    {
+     "file": "c09.mp4",
+     "overlay": "5 + 5 = 10",
+     "overlay_from": 0.8
+    }
+   ]
+  },
+  {
+   "vo": "Mum didn't say a single word. She just stared at the window.",
+   "shots": [
+    {
+     "file": "c10.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "And right across the street, our neighbour Rudi raised his glass. Rudi is a four.",
+   "shots": [
+    {
+     "file": "c11.mp4",
+     "overlay": "5 + 4 = 9",
+     "color": "amber",
+     "overlay_from": 2.5
+    }
+   ],
+   "tail": 2.0
+  }
+ ],
+ "endcard": {
+  "logo": "branding/logo.png",
+  "lines": [
+   "PART 2 TOMORROW",
+   "Follow so you don't miss it"
+  ],
+  "duration": 3.0
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "style": "3D characters with folded banknote heads, see script.md",
+ "Frank": {
+  "reference": "resource:oOB07vYd9Tpcs8nrLEd6",
+  "voice": "am_onyx"
+ },
+ "Helga": {
+  "reference": "resource:WLRtAZaXtmGEyTPernjE",
+  "voice": "af_kore"
+ },
+ "Max": {
+  "reference": "resource:QNGXAosI9rKDPjAmjNSO",
+  "voice": "am_echo",
+  "note": "reference shows his 9 note head; before the birthday describe a small crumpled plain grey note"
+ },
+ "Rudi": {
+  "reference": "resource:QfzKqAKcNHVXTgTgqrBj",
+  "voice": "am_eric"
+ },
+ "Lena": {
+  "reference": null,
+  "voice": "af_jessica",
+  "description": "20-euro-style blue note head girl, freckles, bakery apron. Make before Part 3."
+ },
+ "music": "PENDING \u2013 set by the 2026-12-17 session"
+}
