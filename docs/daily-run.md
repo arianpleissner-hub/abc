@@ -34,6 +34,7 @@ Since 2026-12-17 **five stories run in parallel** (slots A–E; D = fruit drama,
   | E | 14:00 | 15:00 |
 
   **TikTok for slots D and E (fruit and banknote series) uses `schedulingType: "notification"`** (user's wish 2026-12-17): Buffer reminds the user on their phone at that time, and they publish in the TikTok app and add the TikTok sound "SOM Original – ALLEX23" there (Buffer can't attach TikTok sounds). All other posts stay `automatic`. Mention in the summary that those two TikToks wait for the user.
+  **These reminder TikToks get a voice-only video** (user's wish 2026-12-17: no music and no clip sound under it, they add the sound themselves): put `"voice_only_version": true` in the spec; `tools/edit_part.py` then also writes `out/voice_only.mp4`. Upload it as its own Buffer asset and attach it to the TikTok reminder post only. Instagram and YouTube keep `out/full.mp4` with music.
 
   YouTube: one post at **16:30**.
 - **YouTube queue:** `stories/progress.json` → `youtube_queue` holds every finished part not yet on YouTube, with its Buffer video asset id, title and description. Each day post exactly **one** entry: the lowest part of the story that comes first in `youtube_story_order` (so one story is finished on YouTube before the next one starts). Move it to `youtube_posted`. Add today's new parts to the queue first. Buffer asset ids stay valid, so no re-upload is needed.

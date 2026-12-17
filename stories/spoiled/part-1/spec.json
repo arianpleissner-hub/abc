@@ -135,5 +135,6 @@
    "Follow so you don't miss it"
   ],
   "duration": 3.0
- }
+ },
+ "voice_only_version": true
 }

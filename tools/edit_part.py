@@ -284,8 +284,17 @@ def main():
          "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
          "-ar", "48000", "-movflags", "+faststart", full])
 
+    # Voice-only copy for TikTok reminder posts: the user adds a TikTok sound in the app.
+    voice_only = None
+    if spec.get("voice_only_version"):
+        voice_only = os.path.join(out, "voice_only.mp4")
+        run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-i", votrack,
+             "-filter_complex", "[1:a]alimiter=limit=0.95,loudnorm=I=-14:TP=-1.5:LRA=11[a]",
+             "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+             "-ar", "48000", "-movflags", "+faststart", voice_only])
+
     if not spec.get("split_after"):
-        print(json.dumps({"full": full, "full_seconds": round(t, 2)}))
+        print(json.dumps({"full": full, "voice_only": voice_only, "full_seconds": round(t, 2)}))
         return
     split = seg_ends[spec["split_after"] - 1]
     a_out = os.path.join(out, "short_a.mp4")
