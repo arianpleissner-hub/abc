@@ -23,24 +23,14 @@ Since 2026-12-17 **five stories run in parallel** (slots A–E; D = fruit drama,
   - TikTok "toon_episodes" `6b23f24fb77058c040fbab52` – isAiGenerated true
   - Instagram "toon.episodes" `6b225e98b77058c040e34d82` – type reel, shouldShareToFeed true, isAiGenerated true
   - Channel ids change when a channel is reconnected (TikTok was reconnected on 2026-12-17 and its scheduled posts were lost). Run list_channels at the start of every run and use the ids it returns; if one differs from this list, use the new one, update this file, and check that yesterday's scheduled posts still exist.
-- **Posting times (Europe/Berlin), by slot** (slots are listed in `stories/progress.json`):
-
-  | Slot | TikTok | Instagram |
-  |---|---|---|
-  | A | 18:00 | 19:30 |
-  | B | 20:00 | 21:00 |
-  | C | 22:00 | 22:30 |
-  | D | 16:00 | 17:00 |
-  | E | 14:00 | 15:00 |
-
-  **TikTok for slots D and E (fruit and banknote series) uses `schedulingType: "notification"`** (user's wish 2026-12-17): Buffer reminds the user on their phone at that time, and they publish in the TikTok app and add the TikTok sound "SOM Original – ALLEX23" there (Buffer can't attach TikTok sounds). All other posts stay `automatic`. Mention in the summary that those two TikToks wait for the user.
-  **These reminder TikToks get a voice-only video** (user's wish 2026-12-17: no music and no clip sound under it, they add the sound themselves): put `"voice_only_version": true` in the spec; `tools/edit_part.py` then also writes `out/voice_only.mp4`. Upload it as its own Buffer asset and attach it to the TikTok reminder post only. Instagram and YouTube keep `out/full.mp4` with music.
-
-  YouTube: one post at **16:30**.
+- **Posting time (Europe/Berlin): everything at 18:00** (user's wish 2026-12-17: all videos come out at the same time). Every part of every slot goes out at **18:00** on TikTok and Instagram, and the day's single YouTube post also goes out at 18:00.
+- **Sound per platform** (user's wish 2026-12-17):
+  - **YouTube and Instagram** get `out/full.mp4` with the story's own AI-generated music (never a copyrighted song) and posting is `automatic`.
+  - **TikTok (all slots A–E)** gets a **voice-only video** and a **reminder**: put `"voice_only_version": true` in every spec, so `tools/edit_part.py` also writes `out/voice_only.mp4` (voice-over only, no music, no clip sound). Upload it as its own Buffer asset and schedule the TikTok post with `schedulingType: "notification"` at 18:00. Buffer reminds the user on their phone, and they publish in the TikTok app and add a TikTok sound there (for the fruit and banknote series "SOM Original – ALLEX23"; for the others a fitting trending sound of their choice). Buffer can't attach TikTok sounds. Mention in the summary that the TikToks wait for the user.
 - **YouTube queue:** `stories/progress.json` → `youtube_queue` holds every finished part not yet on YouTube, with its Buffer video asset id, title and description. Each day post exactly **one** entry: the lowest part of the story that comes first in `youtube_story_order` (so one story is finished on YouTube before the next one starts). Move it to `youtube_posted`. Add today's new parts to the queue first. Buffer asset ids stay valid, so no re-upload is needed.
-- **Posting-time review (once, on the run of 2026-12-30):** before scheduling, use Buffer `get_aggregated_post_metrics` / `list_posts` with metrics for the last ~2 weeks per channel. Compare views and engagement by weekday, posting hour and story, move the times above where posts did clearly better (keep changes small, at most ±2 h per step), write the new times here, and tell the user in the summary what changed and why.
-- **Buffer limit: 10 scheduled posts at a time** (free plan, `get_account` → `limits.scheduledPosts`). 5 parts = 10 TikTok/Instagram posts + 1 YouTube = 11. Until the user upgrades Buffer: schedule in order of time; when Buffer refuses one for the limit, publish that post right away instead (`mode: shareNow`, Instagram first, never the D/E TikToks) and say so in the summary. If `limits.scheduledPosts` is higher, ignore this.
-- **No drafts:** the user decided on 2026-12-16 to skip approvals. Schedule every post directly (`mode: customScheduled`, `schedulingType: automatic`, no `saveToDraft`) for today at the times above.
+- **Posting-time review (once, on the run of 2026-12-30):** before scheduling, use Buffer `get_aggregated_post_metrics` / `list_posts` with metrics for the last ~2 weeks per channel. Compare views and engagement by weekday, posting hour and story, move the 18:00 time where posts did clearly better (one shared time per platform) (keep changes small, at most ±2 h per step), write the new times here, and tell the user in the summary what changed and why.
+- **Buffer limit: 10 scheduled posts at a time** (free plan, `get_account` → `limits.scheduledPosts`). 5 parts = 10 TikTok/Instagram posts + 1 YouTube = 11. Until the user upgrades Buffer: schedule in order of time; when Buffer refuses one for the limit, publish that post right away instead (`mode: shareNow`, Instagram first, never a TikTok reminder) and say so in the summary. If `limits.scheduledPosts` is higher, ignore this.
+- **No drafts:** the user decided on 2026-12-16 to skip approvals. Schedule every post directly (`mode: customScheduled`, no `saveToDraft`) for today at 18:00: `automatic` for YouTube and Instagram, `notification` for TikTok.
 - **Captions:** titles, captions and hashtags are in each story's `script.md`. New stories need the same: a hook title, a short caption with "Part X of N", 3–5 hashtags incl. `#toonepisodes`, and an AI note ("AI-assisted animation" / "made with AI tools").
 
 ## Steps
