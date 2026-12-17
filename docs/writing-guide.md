@@ -20,6 +20,8 @@ Sources: virlo.ai/blog/storytime-ideas-for-tiktok · news.designrush.com/tiktok-
 6. **Hard cliffhanger** on the last line; the end card says when the next part comes.
 7. **Before producing a part, re-read it as a viewer** and fix the weakest two lines. Check: does second 1 make me stay? Would I comment?
 
+**Since 2026-12-17 the videos carry no on-screen text** (no subtitles, overlays or end-card lines): the hook, turns and cliffhanger must work through voice-over and picture alone. Overlay columns in older scripts are ignored by the editor.
+
 ## Caption rules
 
 - Line 1: the hook in one sentence, plus 1–2 emojis.

@@ -183,6 +183,16 @@ def concat(files, out, tmp, name):
 
 def main():
     spec = json.load(open(sys.argv[1]))
+    # The user asked on 2026-12-17 for videos with no on-screen text at all (voice-over only):
+    # captions, overlays, tag and end-card lines are dropped unless the spec sets "text": true.
+    if not spec.get("text", False):
+        spec["captions"] = False
+        spec["tag"] = ""
+        for seg in spec["segments"]:
+            for shot in seg.get("shots", []):
+                shot.pop("overlay", None)
+        if spec.get("endcard"):
+            spec["endcard"]["lines"] = []
     wd = spec["workdir"]
     tmp, out = os.path.join(wd, "tmp"), os.path.join(wd, "out")
     os.makedirs(tmp, exist_ok=True)
