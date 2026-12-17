@@ -20,8 +20,9 @@ Since 2026-12-17 **five stories run in parallel** (slots A–E; D = fruit drama,
 - **The video shows no part number or story label**; the part number appears only in titles and captions, and the end card says "PART X TOMORROW" (last part: "NEW STORY SOON").
 - **Buffer organization:** "My organization" (`6b215eeddb3b5220853b127f`). Channels:
   - YouTube "Toon Episodes" `6b216228b77058c040d2fe35` – type short, categoryId "1", isAiGenerated true, privacy public
-  - TikTok "toon_episodes" `6b2162deb77058c040d304d7` – isAiGenerated true
+  - TikTok "toon_episodes" `6b23f24fb77058c040fbab52` – isAiGenerated true
   - Instagram "toon.episodes" `6b225e98b77058c040e34d82` – type reel, shouldShareToFeed true, isAiGenerated true
+  - Channel ids change when a channel is reconnected (TikTok was reconnected on 2026-12-17 and its scheduled posts were lost). Run list_channels at the start of every run and use the ids it returns; if one differs from this list, use the new one, update this file, and check that yesterday's scheduled posts still exist.
 - **Posting times (Europe/Berlin), by slot** (slots are listed in `stories/progress.json`):
 
   | Slot | TikTok | Instagram |
