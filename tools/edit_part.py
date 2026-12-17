@@ -265,6 +265,8 @@ def main():
         video = graded
 
     music = spec.get("music")
+    if music and not os.path.isabs(music):
+        music = os.path.join(wd, music)  # relative music paths live in the workdir
     full = os.path.join(out, "full.mp4")
     if music:
         run(["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", music, "-t", str(t),

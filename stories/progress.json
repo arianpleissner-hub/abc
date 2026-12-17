@@ -18,12 +18,12 @@
   {
    "slot": "D",
    "story": "spoiled",
-   "next_part": 1
+   "next_part": 2
   },
   {
    "slot": "E",
    "story": "the-nine",
-   "next_part": 1
+   "next_part": 2
   }
  ],
  "stories": {
@@ -60,14 +60,18 @@
   "spoiled": {
    "title": "Spoiled",
    "parts_total": 4,
-   "parts_done": [],
+   "parts_done": [
+    1
+   ],
    "script": "stories/spoiled/script.md",
    "genre": "fruit relationship drama"
   },
   "the-nine": {
    "title": "The Nine",
    "parts_total": 4,
-   "parts_done": [],
+   "parts_done": [
+    1
+   ],
    "script": "stories/the-nine/script.md",
    "genre": "banknote family drama"
   }
@@ -107,6 +111,20 @@
    "buffer_asset": "6b2398b0a4a1a0822c686fcb",
    "title": "My boyfriend walked in with ANOTHER girl | Seen (Part 2) #shorts",
    "description": "I confronted my best friend. Then he walked in with someone else. Part 3 tomorrow.\n\nAnimated drama series – made with AI tools (visuals and voice). The story is fictional.\n\n#storytime #relationships #drama"
+  },
+  {
+   "story": "spoiled",
+   "part": 1,
+   "buffer_asset": "6b23ae3dcfdd108a861c9a29",
+   "title": "He forgot our anniversary. The new guy didn't. | Spoiled (Part 1) #shorts",
+   "description": "A strawberry, a banana and a kiwi who knows too much. Part 2 tomorrow.\n\nAnimated fruit drama – made with AI tools (visuals and voice). The story is fictional.\n\n#storytime #fruitdrama #drama"
+  },
+  {
+   "story": "the-nine",
+   "part": 1,
+   "buffer_asset": "6b23b04df7936dec9307e5cd",
+   "title": "Mum is a 5. Dad is a 5. I'm a 9. | The Nine (Part 1) #shorts",
+   "description": "Do the math. Part 2 tomorrow.\n\nAnimated family drama – made with AI tools (visuals and voice). The story is fictional; there is no 9 euro note (yet).\n\n#storytime #familydrama #animation"
   }
  ],
  "youtube_posted": [
@@ -154,6 +172,20 @@
   {
    "date": "2026-12-17",
    "note": "Daily run made and scheduled Part 2 of all three stories (TikTok/Instagram assets: floor-4 6b2398b0161fdbf878363a10, dead-air 6b2398b0a4a1a0822c686fca, seen 6b2398b0a4a1a0822c686fcb; YouTube Floor 4 P2 post 6b2398d601a298dd32a7fb20). Its push was refused (repository not attached to the run), so its part-2 spec/production files are missing; progress filled in by hand from Buffer."
+  },
+  {
+   "date": "2026-12-17",
+   "story": "spoiled",
+   "part": 1,
+   "status": "TikTok 16:00 (notification, user adds sound 'SOM Original – ALLEX23'), Instagram 17:00; YouTube queued",
+   "credits_used": "~860 (12 stills 1.5K, 11 clips 1080p, music)"
+  },
+  {
+   "date": "2026-12-17",
+   "story": "the-nine",
+   "part": 1,
+   "status": "TikTok 14:00 (notification, user adds sound), Instagram 15:00; YouTube queued",
+   "credits_used": "~830 (4 refs + 11 stills 1.5K, 10 clips 1080p, music)"
   }
  ]
 }
