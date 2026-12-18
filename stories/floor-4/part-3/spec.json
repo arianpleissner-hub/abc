@@ -1,0 +1,140 @@
+{
+ "workdir": "<download folder for this part>",
+ "tts_python": "/opt/tts/bin/python",
+ "tts_model_dir": "/opt/kokoro",
+ "voice": "am_michael",
+ "speed": 0.95,
+ "pause": 1.0,
+ "captions": true,
+ "grade": true,
+ "music": "music.mp3",
+ "music_volume": 0.16,
+ "voice_only_version": true,
+ "segments": [
+  {
+   "vo": "The package knocked. From the inside.",
+   "shots": [
+    {
+     "file": "c01.mp4",
+     "overlay": "knock… knock…",
+     "color": "amber"
+    }
+   ]
+  },
+  {
+   "vo": "An hour earlier, the missing woman from the flyer opened a door and let me in. Her name was Ruth. Every package in her room said 4B.",
+   "shots": [
+    {
+     "file": "c02.mp4"
+    },
+    {
+     "file": "c03.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "One night, she said. Since 1987.",
+   "shots": [
+    {
+     "file": "c04.mp4",
+     "overlay": "RUTH · 1987"
+    }
+   ]
+  },
+  {
+   "vo": "It loops. There's only one way out. You deliver the package to the person it's really for.",
+   "shots": [
+    {
+     "file": "c05.mp4",
+     "overlay": "It loops.",
+     "color": "amber"
+    }
+   ],
+   "voice": "bf_emma"
+  },
+  {
+   "vo": "\"Then who's it for?\" She didn't answer. She just looked at me a second too long.",
+   "shots": [
+    {
+     "file": "c06.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "She fixed my collar like she'd done it a hundred times. Then she remembered she'd known me for an hour.",
+   "shots": [
+    {
+     "file": "c07.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Then it knocked again. Harder.",
+   "shots": [
+    {
+     "file": "c08.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Mine never did that. Not once.",
+   "shots": [
+    {
+     "file": "c09.mp4"
+    }
+   ],
+   "voice": "bf_emma"
+  },
+  {
+   "vo": "Leo. Please. Don't.",
+   "shots": [
+    {
+     "file": "c10.mp4"
+    }
+   ],
+   "voice": "bf_emma"
+  },
+  {
+   "vo": "The note said don't open it. I'd stopped trusting notes. Even my own.",
+   "shots": [
+    {
+     "file": "c11.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Inside was a single elevator button. Number four.",
+   "shots": [
+    {
+     "file": "s12.png",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "vo": "And under it, a photo of me. In this hallway. Alone.",
+   "shots": [
+    {
+     "file": "s13.png",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "vo": "The date on the back was tomorrow.",
+   "shots": [
+    {
+     "file": "c14.mp4",
+     "overlay": "Dated: tomorrow.",
+     "color": "amber"
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "endcard": {
+  "logo": "branding/logo.png",
+  "lines": [],
+  "duration": 2.5
+ }
+}

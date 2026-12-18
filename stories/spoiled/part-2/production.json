@@ -1,0 +1,233 @@
+{
+ "date": "2026-12-18",
+ "story": "spoiled",
+ "part": 2,
+ "title": "The Lemon",
+ "models": {
+  "stills": "byte-plus-seedream-5-5 1.5K 9:16 image2image",
+  "clips": "vivix-w1 image2video 1080p 9:16"
+ },
+ "references_made": {
+  "Lola": {
+   "historyId": "B2av7NX3AHMdMz9ayReu",
+   "resource": "resource:vSiMTH39wHc9pJv90RR0"
+  },
+  "Lola_rejected_first_try": {
+   "historyId": "j3t0BWWvZqBGIB4bjSJw",
+   "resource": "resource:UxgsiDUGwJUVtYyOrOzz",
+   "why": "humanoid body, not the one-fruit body style of the other references"
+  }
+ },
+ "shots": [
+  {
+   "shot": 1,
+   "still": {
+    "historyId": "BrKF5Axo1DNVFa9b9PEw",
+    "resource": "resource:lv8hSd6dxvrT0f7pkxkU"
+   },
+   "clip": {
+    "historyId": "ESGDkVqUIdRKKTC9MPTC",
+    "resource": "resource:CrR1ASwwx77PnzUTimLT",
+    "seconds": 5,
+    "model": "vivix-w1 1080p"
+   }
+  },
+  {
+   "shot": 2,
+   "still": {
+    "historyId": "7XMLSMeic3F9HXdH0OJe",
+    "resource": "resource:1syQmK2Bqr2bb2kkvfs0"
+   },
+   "clip": {
+    "historyId": "bjBH7Q1zOXHVN1Nxxpo3",
+    "resource": "resource:RYMhKB1rl9EE2S0G2eEA",
+    "seconds": 6,
+    "model": "vivix-w1 1080p"
+   }
+  },
+  {
+   "shot": 3,
+   "still": {
+    "historyId": "DORCLVd72gfZq03rWUya",
+    "resource": "resource:0S3wRmNwjeatgg1WBblW"
+   },
+   "clip": {
+    "historyId": "Jx6m9XpJLUOA60HCVw4u",
+    "resource": "resource:9t9D6QXMu9UQmNHzsGML",
+    "seconds": 5,
+    "model": "vivix-w1 1080p"
+   }
+  },
+  {
+   "shot": 4,
+   "still": {
+    "historyId": "WPq6x6NCgY02201TfbsO",
+    "resource": "resource:lGZYGS1yhOTSZZtge7VN"
+   },
+   "clip": {
+    "historyId": "gsqhWGXTVuNZTgjP9qkb",
+    "resource": "resource:iBIa4vDpuiUH4I3iTv14",
+    "seconds": 7,
+    "model": "vivix-w1 1080p"
+   }
+  },
+  {
+   "shot": 5,
+   "still": {
+    "historyId": "eUewz8yh4T0sc87xzyeX",
+    "resource": "resource:soNNRhSslspqFDtcg2Zt"
+   },
+   "clip": {
+    "historyId": "bdZ4i0IVE200UuP6BHo6",
+    "resource": "resource:JzqUoBBIHjVVjzkyIrgd",
+    "seconds": 5,
+    "model": "vivix-w1 1080p"
+   }
+  },
+  {
+   "shot": 6,
+   "still": {
+    "historyId": "eunOMZEoy0Zq2T9q8a6X",
+    "resource": "resource:ZrJxMvBVsqtT8DObflZ0"
+   },
+   "clip": null,
+   "note": "insert (phone photo), still with push-in"
+  },
+  {
+   "shot": 7,
+   "still": {
+    "historyId": "8SEZequYSypgQSL1Avg9",
+    "resource": "resource:9dVvJ38dKB90kQDcHyyW"
+   },
+   "clip": {
+    "historyId": "tg31P51I7CBMkLjtkhHY",
+    "resource": "resource:M3XDJcbKJUH9Dpk2Smlp",
+    "seconds": 6,
+    "model": "vivix-w1 1080p"
+   }
+  },
+  {
+   "shot": 8,
+   "still": {
+    "historyId": "CEhVWbxSeqsZA022FViD",
+    "resource": "resource:slxFVT4kWxbcOu1gCCxV"
+   },
+   "clip": {
+    "historyId": "lba7Z7t20vAsEUuYIcyr",
+    "resource": "resource:PMMZZZqvalu3VG8qMTMx",
+    "seconds": 6,
+    "model": "vivix-w1 1080p"
+   }
+  },
+  {
+   "shot": 9,
+   "still": {
+    "historyId": "o4hGyaucNUpN7sGx5jmw",
+    "resource": "resource:gHkLTrTD6JCbxv3sU1or"
+   },
+   "clip": {
+    "historyId": "cSh0beTEkQKuYQuRZx1s",
+    "resource": "resource:9T7RP3mdaqEy6gomX6jX",
+    "seconds": 6,
+    "model": "vivix-w1 1080p"
+   }
+  },
+  {
+   "shot": 10,
+   "still": {
+    "historyId": "BTFlrmrrtx8C7ZVO2zmR",
+    "resource": "resource:UjrwVME2GQZqv5UN6jq4"
+   },
+   "clip": {
+    "historyId": "h3Ut3En48ZxhOWxRk559",
+    "resource": "resource:eEn1NKnecr6ktH0nb9Gi",
+    "seconds": 5,
+    "model": "vivix-w1 1080p"
+   }
+  },
+  {
+   "shot": 11,
+   "still": {
+    "historyId": "RLkn1VRzlqqao4hiwGFp",
+    "resource": "resource:PMlOyal8CN5RylyxZxD0"
+   },
+   "clip": {
+    "historyId": "C8voEkjq9t1KHpCXcGBC",
+    "resource": "resource:Dm9qPi43DtoGbLiWfQuw",
+    "seconds": 5,
+    "model": "vivix-w1 1080p"
+   }
+  },
+  {
+   "shot": 12,
+   "still": {
+    "historyId": "PjejlWw73wV2cRxzoOcv",
+    "resource": "resource:XzsDcsb7nMjmvqzAVnLO"
+   },
+   "clip": {
+    "historyId": "SteTRYt2mu10tgcO4Tqd",
+    "resource": "resource:z0GKNMMi4dc46DnogMKM",
+    "seconds": 5,
+    "model": "vivix-w1 1080p"
+   }
+  },
+  {
+   "shot": 13,
+   "still": {
+    "historyId": "xNkuDzyMDBi2Shnmqgnb",
+    "resource": "resource:c9OYAGSOHYScYYvQutsg"
+   },
+   "clip": {
+    "historyId": "Fy0jYOP9jMx0a0e0oYka",
+    "resource": "resource:KokFYO6GZf6RWkvhtHH9",
+    "seconds": 6,
+    "model": "vivix-w1 1080p"
+   }
+  },
+  {
+   "shot": 14,
+   "still": {
+    "historyId": "PWNf6O0Hjcthh9w8X5m1",
+    "resource": "resource:HWBD7uVcErPvMnjqEk0h"
+   },
+   "clip": {
+    "historyId": "qMPZmetV5lN6Xwoe4gMN",
+    "resource": "resource:w2AQFbEpBnPG1ahNIYah",
+    "seconds": 5,
+    "model": "vivix-w1 1080p"
+   }
+  }
+ ],
+ "regenerated": [
+  {
+   "shot": 3,
+   "old_historyId": "bffFf1p5k3tY9qD23Lv4",
+   "why": "garbled lettering on a cereal box"
+  },
+  {
+   "shot": 4,
+   "old_historyId": "yGC9nRKdc51Iaa7GNgJ1",
+   "why": "garbled lettering on a cereal box"
+  }
+ ],
+ "credits_estimate": {
+  "stills": 288,
+  "clips": 720,
+  "total": 1008,
+  "note": "18 images (2 Lola refs, 14 stills, 2 re-dos) x16; 72 clip seconds x10"
+ },
+ "output": {
+  "full_seconds": 68.4,
+  "voice_only_seconds": 68.4
+ },
+ "script_changes": "Two weakest lines fixed: 'I asked him once. Just once.' -> 'Next morning, I asked him one simple question. Where were you last night?'; 'And then the light went on.' -> 'Then the light snapped on. Benji. In the doorway. Hiding something behind his back.' Added dialogue: Cherie 'Lola. The lemon from behind the toaster. Everybody's talking, babe.' and Kai 'Here. Lemons are sour, Berry. You're not.'",
+ "known_issues": [
+  "Shot 3: Benji holds his cap in his hand in the start frame and puts it on during the clip (fine).",
+  "Shot 12: the near-kiss start frame shows noses/lips touching lightly; non-explicit."
+ ],
+ "buffer_asset": "6b24f08e524da9ec0b8ba444",
+ "tiktok_post": "6b24f0a453ff05cb29121c9b (reminder 18:00, voice-only)",
+ "instagram_post": "6b24f0a787fe2d6a447aa2c7",
+ "youtube": "queued",
+ "tiktok_voice_only_asset": "6b24f08f5d71b0e2a8f76016"
+}

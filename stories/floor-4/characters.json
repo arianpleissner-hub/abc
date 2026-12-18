@@ -5,10 +5,10 @@
   "reference_part1_2d": "resource:jmgF89sDaUCQzfR8UbQt"
  },
  "Ruth": {
-  "reference": null,
-  "description": "about 30 but dressed like 1987, faded burgundy courier uniform with cap, short curly red hair, freckles, tired kind eyes, old brass name tag RUTH. Make a full-body reference image before Part 2 and record its resource id here.",
+  "reference": "resource:hHC3Vza8IhesmVPdxaYs",
+  "description": "about 30 but dressed like 1987, faded burgundy courier uniform with cap, short curly red hair, freckles, tired kind eyes, old brass name tag RUTH.",
   "voice": "bf_emma"
  },
- "music": "none yet - make one text-to-music track (dark cinematic mystery underscore, 75 s) before Part 2 and put its URL here",
+ "music": "https://cdn.openart.ai/openart-ai/production/2026-12/create-audio/nbTsJ6lRG1lK0ClBJ4du/audio_1797493839022_0c840f60_1797493839198_6fa17ade.mp3",
  "style": "cinematic 3D (same as Seen) from Part 2 on; make missing references in this style"
 }

@@ -1,0 +1,146 @@
+{
+ "part": "Floor 4 – Part 3 \"What's In The Box\"",
+ "date": "2026-12-18",
+ "openart": {
+  "project": "Personal Project (iNWxhQyKj6gU9n8D1ZBy)",
+  "folder": "Toon Episodes (OdG3SWuM80CqCVY7t5QU)",
+  "models": "stills byte-plus-seedream-5-5 image2image 1.5K 9:16; clips vivix-w1 image2video 1080p 9:16",
+  "references_used": {
+   "Leo": "resource:6denPAlhf6LAVmyBbZKF",
+   "Ruth": "resource:hHC3Vza8IhesmVPdxaYs"
+  },
+  "references_made": [],
+  "shots": {
+   "s01": {
+    "still_historyId": "rTh8K1A2IBeZYeKUPQQY",
+    "still_resource": "resource:9xCOZuLrhhkkqhAwFR1j",
+    "clip_historyId": "wpJHEpMIbO4v4qEOmbQO",
+    "clip_resource": "resource:uhYMBsn99V2VT9aA6YDN",
+    "clip_seconds": 5
+   },
+   "s02": {
+    "still_historyId": "gtImn040mqVsqfO4bmjm",
+    "still_resource": "resource:xSvhGvlpdUga3nIQoXZe",
+    "clip_historyId": "JG6E0mRR7Sim6hp0QxNd",
+    "clip_resource": "resource:l7ppzN2ggcqH4YNZvlhs",
+    "clip_seconds": 5
+   },
+   "s03": {
+    "still_historyId": "8hO9p0TEySbzwExOAuRK",
+    "still_resource": "resource:DzGLp5jxc7HtGW23uOhR",
+    "clip_historyId": "Ywx35pOGziN3F548wBns",
+    "clip_resource": "resource:BiJ4ZrA8qkTYmy9cIncj",
+    "clip_seconds": 5
+   },
+   "s04": {
+    "still_historyId": "wRbdHdpgD4B14ODb3G4s",
+    "still_resource": "resource:FZQon6PEDw84QcMuMaCm",
+    "clip_historyId": "2WW61IZEV8R0QvgW4vc9",
+    "clip_resource": "resource:L8Q4gfbgXa1axWkewBle",
+    "clip_seconds": 5
+   },
+   "s05": {
+    "still_historyId": "XTbIuXvVIc76FL4XJmyG",
+    "still_resource": "resource:NI1IKf95hodjQZdT6qca",
+    "clip_historyId": "0XvodjiATX2mLkpnEy7E",
+    "clip_resource": "resource:aHyMYWDXH37n0kbLomUA",
+    "clip_seconds": 7
+   },
+   "s06": {
+    "still_historyId": "CadQKpSX25SIikDujKUK",
+    "still_resource": "resource:kf4IJG5N7kth2NoisPBm",
+    "clip_historyId": "cPNUwDa55sGcQdgBdUbp",
+    "clip_resource": "resource:Lq4hSUwG6kiImsdu5h92",
+    "clip_seconds": 7
+   },
+   "s07": {
+    "still_historyId": "wx3pXwFMCf6XC1i41IlA",
+    "still_resource": "resource:0Yi43yg5u4XmFkz4HzwL",
+    "clip_historyId": "3muvhM7q5w5tIGnp96I8",
+    "clip_resource": "resource:xRGCFfgbM0sGt57n4B5j",
+    "clip_seconds": 8
+   },
+   "s08": {
+    "still_historyId": "X0KnyeWoFAqubMfkgEvp",
+    "still_resource": "resource:LpDGtgfLoewVthZ7973D",
+    "clip_historyId": "zJXhtYayfNta9ERpFM7w",
+    "clip_resource": "resource:WSvugVxOzjjtwWiWOP44",
+    "clip_seconds": 5
+   },
+   "s09": {
+    "still_historyId": "Zyn6gpgg449RuCK5mhNS",
+    "still_resource": "resource:LVUciLttDjvIDYeQzjT3",
+    "clip_historyId": "z68fJsVQMEm5E6OKyX6Q",
+    "clip_resource": "resource:JFJtk4YuNPEv0XklVQ1M",
+    "clip_seconds": 5
+   },
+   "s10": {
+    "still_historyId": "XmiXk8veGCTXUqmrP2Ir",
+    "still_resource": "resource:i8qxG7VWeyB3QQAfbHl6",
+    "clip_historyId": "wW3H2Q5920eFCpDQaOw5",
+    "clip_resource": "resource:qQ3i4HEQT6WZ7W4fj8ag",
+    "clip_seconds": 5
+   },
+   "s11": {
+    "still_historyId": "s7NEXQS0XxLbjuqhMbfp",
+    "still_resource": "resource:x0OHQ7nNZcmwWQPb3suT",
+    "clip_historyId": "FlFDtxF8oTV8Xxzckrn6",
+    "clip_resource": "resource:YdGpMRbxQJlJsMSKaepH",
+    "clip_seconds": 7
+   },
+   "s12": {
+    "still_historyId": "BJNs8MWKZiahdnj6hsG9",
+    "still_resource": "resource:wVdwPCUotXY7PcumzGmM",
+    "used_as": "still (insert)"
+   },
+   "s13": {
+    "still_historyId": "ckdZYK9uNeuXLDXkxb0I",
+    "still_resource": "resource:71JuylWhhDlJbC5CyXbh",
+    "used_as": "still (insert)"
+   },
+   "s14": {
+    "still_historyId": "zE0xFxBhoxxxegcrjNrz",
+    "still_resource": "resource:PbJfINvV4nHbyxgW29c1",
+    "clip_historyId": "mw3GpMO1RJPrDO2ZMMZg",
+    "clip_resource": "resource:0vO2XZYC3yK8pxyGGnz7",
+    "clip_seconds": 5
+   }
+  }
+ },
+ "credits_used": {
+  "stills": "14 x 16 = 224",
+  "clips": "69 s x 10 = 690",
+  "total_estimate": 914
+ },
+ "counts": {
+  "stills_generated": 14,
+  "clips": 12,
+  "stills_in_edit": 2
+ },
+ "edit": {
+  "voice": "am_michael (narrator Leo, speed 0.95); Ruth bf_emma (3 lines)",
+  "music": "characters.json music URL, volume 0.16",
+  "full_seconds": 70.8,
+  "voice_only_seconds": 70.8,
+  "files": "out/full.mp4 (40.4 MB), out/voice_only.mp4 (39.9 MB)"
+ },
+ "script_changes": [
+  "Upgrade applied: cold open 'The package knocked. From the inside.' over a new knock shot; 'Last time' recap removed; collar beat added (shot 7).",
+  "Weak line 1 fixed: recap replaced by 'An hour earlier, the missing woman from the flyer opened a door and let me in...' (merged with 'Her name was Ruth' line).",
+  "Weak line 2 fixed: 'Then who's it for? I asked. She didn't answer.' -> adds 'She just looked at me a second too long.' (love thread).",
+  "Ruth gets 3 spoken lines: the loop rule, 'Mine never did that. Not once.', and new 'Leo. Please. Don't.' (her hand on his wrist).",
+  "Last two lines tightened for length; 'Dated tomorrow' remains the final cliffhanger line."
+ ],
+ "known_issues": [
+  "c14: when Leo turns the photo over, the back shows another faded picture instead of a blank back with a date (voice-over carries the date).",
+  "c03: the orbit move pushes Ruth out of frame in the last second.",
+  "s12 shows the numeral 4 on the button (intended, part of the design)."
+ ],
+ "buffer": {
+  "buffer_asset": "6b24ef8eeb332c57fdb4ac86",
+  "tiktok_voice_only_asset": "6b24ef8f5d71b0e2a8f75f48",
+  "instagram_post": "6b24efa9b91efb231724bf79",
+  "tiktok_post": "6b24efa993eccca857c2e98c (reminder 18:00, voice-only)",
+  "youtube": "6b24efa94242b7afb63af6e1 (2026-12-18 18:00)"
+ }
+}

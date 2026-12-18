@@ -1,0 +1,138 @@
+{
+ "workdir": "<download folder for this part>",
+ "tts_python": "/opt/tts/bin/python",
+ "tts_model_dir": "/opt/kokoro",
+ "voice": "af_sarah",
+ "speed": 1.0,
+ "pause": 1.0,
+ "captions": true,
+ "grade": true,
+ "music": "music.mp3",
+ "music_volume": 0.16,
+ "segments": [
+  {
+   "vo": "Midnight. The Fridge. And my boyfriend was holding hands with a lemon.",
+   "shots": [
+    {
+     "file": "c01.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Next morning, I asked him one simple question. Where were you last night?",
+   "shots": [
+    {
+     "file": "c02.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "With the bunch, babe. Why?",
+   "voice": "am_adam",
+   "shots": [
+    {
+     "file": "c03.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "He answered way too fast. Grabbed his cap. Gone. Then Cherie burst through the door.",
+   "shots": [
+    {
+     "file": "c04.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Babe. Sit down. You are not going to like this.",
+   "voice": "af_nova",
+   "shots": [
+    {
+     "file": "c05.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "A photo. Benji. The Fridge. Midnight. Holding hands with Lola.",
+   "shots": [
+    {
+     "file": "s06.png",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "vo": "Lola. The lemon from behind the toaster. Everybody's talking, babe.",
+   "voice": "af_nova",
+   "shots": [
+    {
+     "file": "c07.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "One whole year. And he traded me for a lemon. I didn't cry. Okay, I cried.",
+   "shots": [
+    {
+     "file": "c08.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "That night, Kai found me on the Windowsill. He didn't ask a single question.",
+   "shots": [
+    {
+     "file": "c09.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Here. Lemons are sour, Berry. You're not.",
+   "voice": "am_fenrir",
+   "shots": [
+    {
+     "file": "c10.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "And for one stupid minute, I forgot I even had a boyfriend.",
+   "shots": [
+    {
+     "file": "c11.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "He leaned in. Closer. And I didn't stop him.",
+   "shots": [
+    {
+     "file": "c12.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Then the light snapped on. Benji. In the doorway. Hiding something behind his back.",
+   "shots": [
+    {
+     "file": "c13.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Wow. Him? Really, Berry?",
+   "voice": "am_adam",
+   "shots": [
+    {
+     "file": "c14.mp4"
+    }
+   ]
+  }
+ ],
+ "endcard": {
+  "logo": "branding/logo.png",
+  "lines": [],
+  "duration": 3.0
+ },
+ "voice_only_version": true
+}

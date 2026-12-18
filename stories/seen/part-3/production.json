@@ -1,0 +1,185 @@
+{
+ "part": 3,
+ "title": "Julia",
+ "date": "2026-12-18",
+ "produced": "2026-12-18",
+ "openart": {
+  "project": "iNWxhQyKj6gU9n8D1ZBy",
+  "folder": "OdG3SWuM80CqCVY7t5QU",
+  "references_used": {
+   "Ava": "ql0kCIg1l8L0iyYg2elm",
+   "Noah": "Tn1pclGZkH50Fnmg4lHk",
+   "Jade": "9mZUUfUv611DfgDQ4gBB",
+   "Julia": "ChBG3kV5VltkWaSIqIP5"
+  },
+  "references_made": {},
+  "stills": {
+   "s00": {
+    "historyId": "qfadLBw5yL9o6Ju4bRYM",
+    "resource": "PhF9YUeUP6lmP0aspnsa"
+   },
+   "s01": {
+    "historyId": "sEan25wnE09u5bw43sIz",
+    "resource": "KNAyqIsX4xwLKjZBW9V5"
+   },
+   "s02": {
+    "historyId": "vrhqGyUvocLyZYssYMuz",
+    "resource": "zj2ohzIwXzDj7Qpoqa2b"
+   },
+   "s03": {
+    "historyId": "TuG2lfatUFgUiPFpKWHw",
+    "resource": "EEnDF6BP3zYnjBNIPuXx"
+   },
+   "s04": {
+    "historyId": "JwE4HJSGF5a6swc4k0xt",
+    "resource": "1cG5m5HB9GttiM5xfOr1"
+   },
+   "s05": {
+    "historyId": "DpH58B2KvYepdn0gjMXj",
+    "resource": "U6wmj6lAs7mGfuaJAf5w"
+   },
+   "s06": {
+    "historyId": "pGvmv6h12yP8bHiXeVGb",
+    "resource": "6HBPg2ipT9wzrRTASOEs",
+    "replaces": {
+     "historyId": "RrLfzqwbicoyXESG34mU",
+     "resource": "d6AoewaBWkVcK4lWIZz5",
+     "reason": "composition came out rotated 90 degrees"
+    }
+   },
+   "s07": {
+    "historyId": "cKrqNd4RcOcsTa5p0dJl",
+    "resource": "f5Bnglbi12pSqntvIN7t"
+   },
+   "s08": {
+    "historyId": "3JWY0RPIE651XJgeX2hD",
+    "resource": "vozxCWoIKqY469WzIjaK"
+   },
+   "s09": {
+    "historyId": "S6R8tGLz4PpWKkGoTTas",
+    "resource": "XzLqjxzro0dJW3DxdDps"
+   },
+   "s10": {
+    "historyId": "nfCJZ0ODttafhbjWCaMm",
+    "resource": "hP4vo9XNTXNyoEzUD993"
+   },
+   "s11": {
+    "historyId": "l0LaW19A8rbGMyDGfx0S",
+    "resource": "0td6mDdpbfD8Afz2t65I"
+   },
+   "s12": {
+    "historyId": "jD3T7sZMLx7iSxKN1HcC",
+    "resource": "JLtGYcGj82C5XBPbhbXL"
+   },
+   "s13": {
+    "historyId": "pbCZl6pkHjovROKM7p2k",
+    "resource": "XMils37I9X62HsKWUM8I"
+   }
+  },
+  "clips": {
+   "c00": {
+    "historyId": "hPyuzQn5hyRXRVdflb0X",
+    "resource": "jCVpMHMsod9vxUJFId0P",
+    "duration": 5,
+    "startFrame": "PhF9YUeUP6lmP0aspnsa"
+   },
+   "c01": {
+    "historyId": "CbyI5geg8XjA7abifoPZ",
+    "resource": "Er0XKiWBoHeJDywxJ1mK",
+    "duration": 5,
+    "startFrame": "KNAyqIsX4xwLKjZBW9V5"
+   },
+   "c02": {
+    "historyId": "EDM7RVQVjtWVY2t5BpkJ",
+    "resource": "H9eRzm4gmN7Uns6LowwY",
+    "duration": 5,
+    "startFrame": "zj2ohzIwXzDj7Qpoqa2b"
+   },
+   "c03": {
+    "historyId": "tR8l7agqylmLfhdhubid",
+    "resource": "UHziwUQAXg4gQZfpXyIP",
+    "duration": 7,
+    "startFrame": "EEnDF6BP3zYnjBNIPuXx"
+   },
+   "c04": {
+    "historyId": "loKfNgu88vbLGBXpEsrD",
+    "resource": "XuyvQtsnMVtuba3wJ9fK",
+    "duration": 5,
+    "startFrame": "1cG5m5HB9GttiM5xfOr1"
+   },
+   "c05": {
+    "historyId": "P1YXSOvIMesDNQcPeCzy",
+    "resource": "u3qkQXcp3Lx2YRz0ouap",
+    "duration": 5,
+    "startFrame": "U6wmj6lAs7mGfuaJAf5w"
+   },
+   "c06": {
+    "historyId": "0cikcug2yIWkQgbuMX37",
+    "resource": "65yoXoq5Xfm1sGPrnLBl",
+    "duration": 5,
+    "startFrame": "6HBPg2ipT9wzrRTASOEs"
+   },
+   "c07": {
+    "historyId": "HsL1TRX4QkLbLVND4cU9",
+    "resource": "YsEI67GmTvTuUsxHlC8a",
+    "duration": 7,
+    "startFrame": "f5Bnglbi12pSqntvIN7t"
+   },
+   "c09": {
+    "historyId": "CvLxl4z99pGKxZ8L4fMo",
+    "resource": "KtHK5AWZYUCm55rIg25F",
+    "duration": 8,
+    "startFrame": "XzLqjxzro0dJW3DxdDps"
+   },
+   "c10": {
+    "historyId": "5tvFvf8ogbCKzwr09n2n",
+    "resource": "QpEYA3Kz9wTWcDQwlPGC",
+    "duration": 5,
+    "startFrame": "hP4vo9XNTXNyoEzUD993"
+   },
+   "c11": {
+    "historyId": "Qnw2UsBj1lj4Agc7lgiW",
+    "resource": "bOVVg4GkAvPIQHFVkG7o",
+    "duration": 6,
+    "startFrame": "0td6mDdpbfD8Afz2t65I"
+   },
+   "c12": {
+    "historyId": "YqIycuPCnfJoh8lm4R4a",
+    "resource": "2kJTiwo27P0Vft9CEmMR",
+    "duration": 5,
+    "startFrame": "JLtGYcGj82C5XBPbhbXL"
+   },
+   "c13": {
+    "historyId": "zC9dY70GRKL3KZ9RoCDy",
+    "resource": "ouFN1jXh2uiU11mBWoC5",
+    "duration": 7,
+    "startFrame": "XMils37I9X62HsKWUM8I"
+   }
+  },
+  "music": "reused from characters.json (no new credits)"
+ },
+ "shots": "14 shots: 13 Vivix W1 1080p clips (75 s) + 1 still insert (s08, jewellery-store photo on the phone)",
+ "credits_used": {
+  "stills": "15 x 16 = 240 (14 + 1 regenerated)",
+  "clips": "75 s x 10 = 750",
+  "total": 990
+ },
+ "video_seconds": 69.9,
+ "script_changes": [
+  "Upgrade section applied: cold open 'Two years. And I just met his wife.', new line 3, Noah 'I picked you.', new last line.",
+  "Weakest lines rewritten: Julia line 6 'Ava? You're Ava?' -> 'Ava? He told me Ava was a girl from work.' (adds a new lie/turn); line 8 'And then I understood the photo...' -> 'And suddenly the photo made sense. Noah and Jade. At a jewellery store. Picking out a ring.'",
+  "Line 5 tightened to 'Jade went white. She didn't know either.'; Ava's 'She took off her ring.' dropped (the clip shows it), Julia: 'Then I guess we're both leaving.'"
+ ],
+ "known_issues": [
+  "Ava is seated in c04/s04 but standing in neighbouring shots (minor continuity).",
+  "End of c00: Julia's hand touches Ava's cheek instead of a handshake (plays as a gesture, not broken).",
+  "Part 2 was produced in parallel today; Ava's outfit here (cream cable-knit sweater) may differ from Part 2."
+ ],
+ "buffer": {
+  "buffer_asset": "6b24eef6c5158afeb4f2467d",
+  "tiktok_voice_only_asset": "6b24eef62d8efe94b5d81080",
+  "instagram_post": "6b24ef0cb91efb23172466da",
+  "tiktok_post": "6b24ef0d53ff05cb2911a0c7 (reminder 18:00, voice-only)",
+  "youtube": "queued"
+ }
+}

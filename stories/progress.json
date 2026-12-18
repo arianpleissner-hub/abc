@@ -3,27 +3,27 @@
   {
    "slot": "A",
    "story": "floor-4",
-   "next_part": 3
+   "next_part": 4
   },
   {
    "slot": "B",
    "story": "dead-air",
-   "next_part": 3
+   "next_part": 4
   },
   {
    "slot": "C",
    "story": "seen",
-   "next_part": 3
+   "next_part": 4
   },
   {
    "slot": "D",
    "story": "spoiled",
-   "next_part": 2
+   "next_part": 3
   },
   {
    "slot": "E",
    "story": "the-nine",
-   "next_part": 2
+   "next_part": 3
   }
  ],
  "stories": {
@@ -32,7 +32,8 @@
    "parts_total": 4,
    "parts_done": [
     1,
-    2
+    2,
+    3
    ],
    "script": "stories/floor-4/script.md",
    "genre": "mystery"
@@ -42,7 +43,8 @@
    "parts_total": 4,
    "parts_done": [
     1,
-    2
+    2,
+    3
    ],
    "script": "stories/dead-air/script.md",
    "genre": "supernatural mystery"
@@ -52,7 +54,8 @@
    "parts_total": 4,
    "parts_done": [
     1,
-    2
+    2,
+    3
    ],
    "script": "stories/seen/script.md",
    "genre": "relationship drama"
@@ -61,7 +64,8 @@
    "title": "Spoiled",
    "parts_total": 4,
    "parts_done": [
-    1
+    1,
+    2
    ],
    "script": "stories/spoiled/script.md",
    "genre": "fruit relationship drama"
@@ -70,7 +74,8 @@
    "title": "The Nine",
    "parts_total": 4,
    "parts_done": [
-    1
+    1,
+    2
    ],
    "script": "stories/the-nine/script.md",
    "genre": "banknote family drama"
@@ -99,6 +104,13 @@
    "description": "Every line lit up at once. Then the radio started talking in my voice. Part 3 tomorrow.\n\nAnimated mystery series – made with AI tools (visuals and voice). The story is fictional.\n\n#mystery #scarystories #animation"
   },
   {
+   "story": "dead-air",
+   "part": 3,
+   "buffer_asset": "6b24ee456101bd9cd0151370",
+   "title": "A missing DJ from 1979 was waiting for me | Dead Air (Part 3) #shorts",
+   "description": "He's been on air for 47 years, and every night he played one song for his wife June. Would you take his shift? Part 4 tomorrow.\n\nAnimated mystery series – made with AI tools (visuals and voice). The story is fictional.\n\n#mystery #scarystories #lovestory #animation"
+  },
+  {
    "story": "seen",
    "part": 1,
    "buffer_asset": "6b2291071caf2cada263b5c6",
@@ -113,6 +125,13 @@
    "description": "I confronted my best friend. Then he walked in with someone else. Part 3 tomorrow.\n\nAnimated drama series – made with AI tools (visuals and voice). The story is fictional.\n\n#storytime #relationships #drama"
   },
   {
+   "story": "seen",
+   "part": 3,
+   "buffer_asset": "6b24eef6c5158afeb4f2467d",
+   "title": "\"I'm his wife.\" – I had no idea | Seen (Part 3) #shorts",
+   "description": "Two years together. Then a stranger held out her hand: \"I'm Julia. His wife.\" Would you forgive him? Part 4 tomorrow.\n\nAnimated drama series – made with AI tools (visuals and voice). The story is fictional.\n\n#storytime #relationships #drama #lovestory"
+  },
+  {
    "story": "spoiled",
    "part": 1,
    "buffer_asset": "6b23ae3dcfdd108a861c9a29",
@@ -120,11 +139,25 @@
    "description": "A strawberry, a banana and a kiwi who knows too much. Part 2 tomorrow.\n\nAnimated fruit drama – made with AI tools (visuals and voice). The story is fictional.\n\n#storytime #fruitdrama #drama"
   },
   {
+   "story": "spoiled",
+   "part": 2,
+   "buffer_asset": "6b24f08e524da9ec0b8ba444",
+   "title": "He caught me with the kiwi. But where was HE? | Spoiled (Part 2) #shorts",
+   "description": "A lemon at the Fridge, a kiwi on the Windowsill, and a banana with a secret in his pocket. Part 3 tomorrow.\n\nAnimated fruit drama – made with AI tools (visuals and voice). The story is fictional.\n\n#storytime #fruitdrama #drama"
+  },
+  {
    "story": "the-nine",
    "part": 1,
    "buffer_asset": "6b23b04df7936dec9307e5cd",
    "title": "Mum is a 5. Dad is a 5. I'm a 9. | The Nine (Part 1) #shorts",
    "description": "Do the math. Part 2 tomorrow.\n\nAnimated family drama – made with AI tools (visuals and voice). The story is fictional; there is no 9 euro note (yet).\n\n#storytime #familydrama #animation"
+  },
+  {
+   "story": "the-nine",
+   "part": 2,
+   "buffer_asset": "6b24eed92d8efe94b5d8105e",
+   "title": "My real dad is the neighbour | The Nine (Part 2) #shorts",
+   "description": "Mum finally confessed. Five plus four is nine. Should Dad forgive her? Part 3 tomorrow.\n\nAnimated family drama – made with AI tools (visuals and voice). The story is fictional; there is no 9 euro note (yet).\n\n#storytime #familydrama #animation"
   }
  ],
  "youtube_posted": [
@@ -139,6 +172,12 @@
    "part": 2,
    "date": "2026-12-17",
    "buffer_post": "6b2398d601a298dd32a7fb20"
+  },
+  {
+   "story": "floor-4",
+   "part": 3,
+   "date": "2026-12-18",
+   "buffer_post": "6b24efa94242b7afb63af6e1"
   }
  ],
  "log": [
@@ -190,6 +229,10 @@
   {
    "date": "2026-12-17",
    "note": "TikTok channel was reconnected in Buffer (new id 6b23f24fb77058c040fbab52); today's TikToks were lost and re-scheduled. The user posted Spoiled P1 and The Nine P1 on TikTok by hand from the reminders (sound added in the app); the duplicate 23:00 reminder for The Nine was deleted."
+  },
+  {
+   "date": "2026-12-18",
+   "note": "Daily run made Floor 4 P3, Dead Air P3, Seen P3, Spoiled P2, The Nine P2 (5 parts, ~4,976 credits; 13,601 left). All IG + TikTok (voice-only reminders) at 18:00; YouTube Floor 4 P3 at 18:00. Buffer accepted 11 scheduled posts (limit 10 was not enforced). New references: Walter (dead-air), Lola (spoiled); Ruth, Julia and Floor 4 music recovered from OpenArt. tools/edit_part.py: voice-over cache now keyed by line text."
   }
  ]
 }

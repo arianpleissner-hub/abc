@@ -5,9 +5,10 @@
   "reference_part1_2d": "resource:rID8bNbuyftj92LZJdDB"
  },
  "Walter": {
-  "reference": null,
+  "reference": "resource:qsAeCXGfUIFri3KlV5Lb",
   "voice": "bm_lewis",
-  "description": "about 65 dressed like 1979, grey beard, thick-rimmed glasses, brown corduroy jacket over a turtleneck, old headphones with coiled cable. Make a reference before Part 3."
+  "description": "about 65 dressed like 1979, grey beard, thick-rimmed glasses, brown corduroy jacket over a turtleneck, old headphones with coiled cable.",
+  "reference_history_id": "mi2TwLegarshEv8FtJhf"
  },
  "music": "https://cdn.openart.ai/openart-ai/production/2026-12/create-audio/nbTsJ6lRG1lK0ClBJ4du/audio_1797426245394_fc38016d_1797426245410_b6a40e9e.mp3",
  "style": "cinematic 3D (same as Seen) from Part 2 on; make missing references in this style"

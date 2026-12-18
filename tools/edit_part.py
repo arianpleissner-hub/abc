@@ -206,6 +206,12 @@ def main():
     idx = 0
     for si, seg in enumerate(spec["segments"]):
         vo = os.path.join(tmp, f"vo{si:02d}.wav")
+        # the cache is keyed by line, voice and speed, so an edited line is spoken again
+        key = "\n".join([seg["vo"], seg.get("voice", spec.get("voice", "am_michael")),
+                         str(seg.get("speed", spec.get("speed", 0.95)))])
+        keyfile = vo + ".key"
+        if os.path.exists(vo) and (not os.path.exists(keyfile) or open(keyfile).read() != key):
+            os.remove(vo)
         if not os.path.exists(vo):
             r = subprocess.run([spec["tts_python"], "-I", "-c", TTS, spec["tts_model_dir"],
                                 seg.get("voice", spec.get("voice", "am_michael")),
@@ -213,6 +219,8 @@ def main():
                                 seg["vo"], vo], capture_output=True, text=True)
             if r.returncode != 0:
                 sys.exit("TTS failed: " + r.stderr[-2000:])
+            with open(keyfile, "w") as f:
+                f.write(key)
         dur = lead + wav_len(vo) + pause + seg.get("tail", 0.0)
         # voice-over track for this segment: lead silence + line, padded to the segment length
         padded = os.path.join(tmp, f"vop{si:02d}.wav")

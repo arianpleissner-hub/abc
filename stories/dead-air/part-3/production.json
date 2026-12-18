@@ -1,0 +1,164 @@
+{
+ "part": 3,
+ "title": "Walter",
+ "produced": "2026-12-18",
+ "references_made": {
+  "Walter": {
+   "resource": "resource:qsAeCXGfUIFri3KlV5Lb",
+   "historyId": "mi2TwLegarshEv8FtJhf",
+   "model": "byte-plus-seedream-5-5 text2image 1.5K 9:16"
+  }
+ },
+ "openart": {
+  "stills": {
+   "s01": {
+    "historyId": "WIIkJ3f314d5awtgheGy",
+    "resource": "NFuGxN3J74e3X1qLnRCb"
+   },
+   "s02": {
+    "historyId": "PMGHWYAlpIGGHITyOZFp",
+    "resource": "XBTuSDqOQiHvDmL1UHZ3"
+   },
+   "s03": {
+    "historyId": "4Z43gafUhzLFwogFViQM",
+    "resource": "izVnCbPJtnO2ZlDdwGjW"
+   },
+   "s04": {
+    "historyId": "2TrOt5gs6apdNUB7t0eY",
+    "resource": "z3CBmOHCSnhqKuua41yA"
+   },
+   "s05": {
+    "historyId": "jIHvLiyU5i6eCyeJs5h5",
+    "resource": "1FVESzhfLZEotE0Se3Iy"
+   },
+   "s06": {
+    "historyId": "MeEcT1CBiB0RndSCkMPu",
+    "resource": "OTC6kVN2AEXapFQMJJJN"
+   },
+   "s07": {
+    "historyId": "CvwFxx17siH7aoqoK16z",
+    "resource": "Z0YEDHBWx39SiID9kLiI"
+   },
+   "s08": {
+    "historyId": "UAt6NovZYFi7L08VYvD3",
+    "resource": "994v5Pu1pGAGNvngiErq"
+   },
+   "s09": {
+    "historyId": "PKOtUTf6Mr7H6KGvnDNc",
+    "resource": "W5zTSoOx4GkgRZKax7cb"
+   },
+   "s10": {
+    "historyId": "U2FCxBp015a44llDSbBa",
+    "resource": "jKPYH1MXV2DBuYqtqP1Q"
+   },
+   "s11": {
+    "historyId": "QWMbrhxxkSWIywclwdsu",
+    "resource": "Z5NBZOu5h4sc9ZLxHc8o"
+   },
+   "s12": {
+    "historyId": "GTpfPNuZs2q83ekdRRXZ",
+    "resource": "xD4ujxlRUnftFz1gGth6"
+   },
+   "s13": {
+    "historyId": "ckL24iFANsDe1mDBvcHX",
+    "resource": "PElCsaMYjgTogxJZ61C5"
+   },
+   "s14": {
+    "historyId": "BycFDJLR4nJk2WCttC59",
+    "resource": "n6qYDsESE6QHtETu82Pb"
+   }
+  },
+  "clips": {
+   "c01": {
+    "historyId": "gKxCcpgsolcz1r8eu1IP",
+    "resource": "wqL3LntCHTAJIjy7QLiX",
+    "seconds": 5
+   },
+   "c02": {
+    "historyId": "VQT1GAr7aojyde7m9mvF",
+    "resource": "T1sgCEeDarAODFXgjfIy",
+    "seconds": 5
+   },
+   "c03": {
+    "historyId": "y6ukRwwll4ujdHJ2H55q",
+    "resource": "3MiwjHLD5FNhzVsWC36Q",
+    "seconds": 8
+   },
+   "c04": {
+    "historyId": "OSInpeAuMuQ1jA4vnbVx",
+    "resource": "SgddfF2iJyslMLFzM6p6",
+    "seconds": 5
+   },
+   "c05": {
+    "historyId": "x64dzfn6eN9knkVEuyHH",
+    "resource": "0ionq4V4pAhxZDYFD2dY",
+    "seconds": 8
+   },
+   "c07": {
+    "historyId": "r4YWM7dnRzcjMAOAzH4T",
+    "resource": "7MJW9LpYDzvfnMKZv22o",
+    "seconds": 5
+   },
+   "c08": {
+    "historyId": "e8ylijxeyiiDUwJ0xRIL",
+    "resource": "zAPg1qm0eN30xdQvhZE0",
+    "seconds": 6
+   },
+   "c09": {
+    "historyId": "Ixi01A9PUX0ck4svuVMT",
+    "resource": "LwGrEexMVsTxs6PyTqaj",
+    "seconds": 5
+   },
+   "c11": {
+    "historyId": "ylXQQYAIx4cmFSXoi26P",
+    "resource": "nJ9Ay2mmGspuuvjFvebH",
+    "seconds": 5
+   },
+   "c12": {
+    "historyId": "wZGtIPbcvMGsJAbkl9iY",
+    "resource": "oMC3UFUhA1v3OUqBiELA",
+    "seconds": 5
+   },
+   "c13": {
+    "historyId": "71oCxHLccQ804Cv8UC7g",
+    "resource": "OoMip8Voi1Wv7Re0BLDa",
+    "seconds": 5
+   },
+   "c14": {
+    "historyId": "2eSzO0jTa39F6QxsqMrA",
+    "resource": "OfSiHDCPtpQCPxb3HBj7",
+    "seconds": 5
+   }
+  },
+  "music": "reused story track (characters.json music URL)"
+ },
+ "shots": {
+  "clips": 12,
+  "stills_in_edit": 2,
+  "stills_generated": 14
+ },
+ "credits_used": {
+  "stills": 240,
+  "clips": 670,
+  "total": 910,
+  "note": "estimate: 16 per still incl. Walter reference, 10 per clip second"
+ },
+ "video_seconds": 77.4,
+ "script_changes": [
+  "Applied Upgrade section: cold open 'There was a man in the booth. He's been dead since 1979.' and Walter's June / Harbor Lights love line.",
+  "Weak line fix 1: 'There was a man in the guest booth...' + 'Brown jacket. Old headphones. Like a photo from 1979.' (repeated the cold open, pure description) -> 'That booth had been empty a second ago. Brown jacket. Old headphones. The face someone scratched out of our staff photo.' (ties to Part 2's scratched-out photo).",
+  "Weak line fix 2: 'My hand was already reaching.' -> 'I told my hand to stop. It didn't listen.' and Walter's 'Forever.' as its own final line."
+ ],
+ "known_issues": [
+  "Runtime 77.4 s, above the 63-70 s aim (14 lines with pause 1.0); still fine for all platforms.",
+  "Correct in-world signage 'KWLR 89.3' is visible in a few shots (s01/c01 console, s02, s08/c08, s14/c14); not garbled.",
+  "Clock insert (s06) shows roughly 2:17 rather than exactly 2:14; dial insert (s10) needle is mid-scale, not at zero."
+ ],
+ "buffer": {
+  "buffer_asset": "6b24ee456101bd9cd0151370",
+  "tiktok_voice_only_asset": "6b24ee45c5158afeb4f245c9",
+  "instagram_post": "6b24ee5c081fd37b14b266fe",
+  "tiktok_post": "6b24ee5d081fd37b14b26710 (reminder 18:00, voice-only)",
+  "youtube": "queued"
+ }
+}

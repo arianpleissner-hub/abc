@@ -1,0 +1,135 @@
+{
+ "date": "2026-12-18",
+ "stills": {
+  "s01": {
+   "historyId": "kAzDQKI8Qeo2X15HxaFn",
+   "resource": "resource:Qldcji1kkwZ05tS5I2kb"
+  },
+  "s02": {
+   "historyId": "JgTz2SlbbL9bGi8skKj4",
+   "resource": "resource:4TkBt6Wmj9wM5oeVOELK"
+  },
+  "s03": {
+   "historyId": "svoeZZtxhVAJRBCxTwHa",
+   "resource": "resource:38d1u8wATmK9yP9roUXX"
+  },
+  "s04": {
+   "historyId": "UPlx7osJTJdQH3oH3Irf",
+   "resource": "resource:eIUunNXOh3trhGLVcUCa"
+  },
+  "s05": {
+   "historyId": "gtCcBToeR9i1JW9OGxNt",
+   "resource": "resource:Z5odlpkRq6Tt2XPAgeMV"
+  },
+  "s06": {
+   "historyId": "5aLUUeHIvI2pGafril7T",
+   "resource": "resource:B3kiKCcfg4A55zV1YK3R"
+  },
+  "s07": {
+   "historyId": "9MemBCuiPwAskBS5jD28",
+   "resource": "resource:GVabckghfprUsxW9sUwL"
+  },
+  "s08": {
+   "historyId": "8MmW70gPgPyeGRCuGtc1",
+   "resource": "resource:C143Vd4eDv3TZMDTsl7f"
+  },
+  "s09": {
+   "historyId": "DelZm2iHwOXZ9ME3iSPJ",
+   "resource": "resource:BfDyA1aIJGLtH9ykpsTP"
+  },
+  "s10": {
+   "historyId": "GuUwgVIARzFfs9uBn6BN",
+   "resource": "resource:HtBjTgDkj3AeS5GmHVLn"
+  },
+  "s11": {
+   "historyId": "iH3b7F9Ip5ydduhYgsdN",
+   "resource": "resource:qAKB18kxzKG2DrAaUnIc"
+  }
+ },
+ "clips": {
+  "c01": {
+   "historyId": "9Zq2L3gNgIzZPaWKn8oA",
+   "resource": "resource:MxzGkd4Hw1kmEjC4cIS2",
+   "duration": 5
+  },
+  "c02": {
+   "historyId": "YExN3KnnhS9i0N4gXTgz",
+   "resource": "resource:yY4XTrSeNIPucIl45ldP",
+   "duration": 9
+  },
+  "c03": {
+   "historyId": "qPzWbYo4YLH6bpJQfv28",
+   "resource": "resource:p4JuKDjklGIF2R9g5wKG",
+   "duration": 8
+  },
+  "c04 (v1, unused)": {
+   "historyId": "E5j87cSs6zZwyJIDEeyr",
+   "resource": "resource:78a3w2qglAca23q1G8ct",
+   "duration": 8
+  },
+  "c04 (v2 retry, unused)": {
+   "historyId": "mBvSVYCyPInf9R8UDOWH",
+   "resource": "resource:y2yxpPgOTxXTfOtl6daf",
+   "duration": 8
+  },
+  "c05": {
+   "historyId": "nY2EmZIxDRRCN1lzPa9z",
+   "resource": "resource:icbaRrPIhru0KCGikOPm",
+   "duration": 7
+  },
+  "c06": {
+   "historyId": "7TRBsA0AlRDbosl9Pp1Q",
+   "resource": "resource:kGFzpS5oljxVc1noYu1K",
+   "duration": 6
+  },
+  "c07": {
+   "historyId": "CkRCElhSdHU8ozEq2mCB",
+   "resource": "resource:3wBYo0irgVZzgQugnQIq",
+   "duration": 5
+  },
+  "c08": {
+   "historyId": "4sGT4bCGHq6h0ZAYNnVG",
+   "resource": "resource:eNisOpt1fnRRXYnysRZf",
+   "duration": 6
+  },
+  "c09": {
+   "historyId": "uRzcmA4R5v4TaM9bnFTK",
+   "resource": "resource:3VGbTilr9K3IhHCPnLFS",
+   "duration": 7
+  },
+  "c10": {
+   "historyId": "IWm1IX9BOE4ob5QCao0X",
+   "resource": "resource:Mz0UyZyTK9wuVTsW9GXn",
+   "duration": 7
+  },
+  "c11": {
+   "historyId": "RcgnQy7ympcp0sKvagu8",
+   "resource": "resource:3p67dIxIQrKWcewOaVEY",
+   "duration": 5
+  }
+ },
+ "edit": "11 shots: 10 Vivix clips (c01-c03, c05-c11) + 1 still with push-in (s04, flashback)",
+ "references_made": [],
+ "music": "characters.json music URL (re-downloaded, no new credits)",
+ "credits_used": {
+  "stills": 176,
+  "clip_seconds": 81,
+  "clips": 810,
+  "total": 986,
+  "note": "estimate: 16 per still, 10 per clip second; includes one c04 retry"
+ },
+ "durations": {
+  "full_mp4": 68.6,
+  "voice_only_mp4": 68.6
+ },
+ "known_issues": [
+  "Shot 4 (2008 flashback dance): both Vivix clips turned Rudi's 4 head into a 5 after ~2 s (plot-breaking), so the still s04 with a slow push-in is used instead.",
+  "Some heads show small 'EURO' style lettering as part of the banknote design (e.g. Helga in shot 3, Rudi's side in shot 7); no other text.",
+  "Flashback is warm golden rather than strong sepia."
+ ],
+ "buffer_asset": "6b24eed92d8efe94b5d8105e",
+ "tiktok_post": "6b24eeef87fe2d6a447a0678 (reminder 18:00, voice-only)",
+ "instagram_post": "6b24eeef93eccca857c29738",
+ "youtube": "queued",
+ "tiktok_voice_only_asset": "6b24eed9eb332c57fdb4abc8"
+}

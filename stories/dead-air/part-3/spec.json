@@ -1,0 +1,145 @@
+{
+ "workdir": "<download folder for this part>",
+ "tts_python": "/opt/tts/bin/python",
+ "tts_model_dir": "/opt/kokoro",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "pause": 1.0,
+ "captions": true,
+ "grade": true,
+ "music": "music.mp3",
+ "music_volume": 0.16,
+ "segments": [
+  {
+   "vo": "There was a man in the booth. He's been dead since 1979.",
+   "shots": [
+    {
+     "file": "c01.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "The tape spun faster. The lights went low. Fog crept in under the door.",
+   "shots": [
+    {
+     "file": "c02.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "That booth had been empty a second ago. Brown jacket. Old headphones. The face someone scratched out of our staff photo.",
+   "shots": [
+    {
+     "file": "c03.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Hello, Mia. I've been on air for forty-seven years.",
+   "voice": "bm_lewis",
+   "speed": 0.9,
+   "shots": [
+    {
+     "file": "c04.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "I played Harbor Lights for my wife every night. June. The night I disappeared, I never finished the song.",
+   "voice": "bm_lewis",
+   "speed": 0.9,
+   "shots": [
+    {
+     "file": "c05.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "The clock had stopped. 2:14. The same minute line three rang.",
+   "shots": [
+    {
+     "file": "s06.png",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "vo": "Outside, the lighthouse went dark. The whole town disappeared in fog.",
+   "shots": [
+    {
+     "file": "c07.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "The station can't go silent. It never could. Someone has to keep talking.",
+   "voice": "bm_lewis",
+   "speed": 0.9,
+   "shots": [
+    {
+     "file": "c08.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "He put his headphones down in front of me. And the cable crawled toward my hand.",
+   "shots": [
+    {
+     "file": "c09.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "The dial slid down to zero. A frequency that doesn't exist.",
+   "shots": [
+    {
+     "file": "s10.png",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "vo": "The door locked itself. The ON AIR light burned red.",
+   "shots": [
+    {
+     "file": "c11.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Your shift, Mia.",
+   "voice": "bm_lewis",
+   "speed": 0.9,
+   "shots": [
+    {
+     "file": "c12.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "I told my hand to stop. It didn't listen.",
+   "shots": [
+    {
+     "file": "c13.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Forever.",
+   "voice": "bm_lewis",
+   "speed": 0.9,
+   "shots": [
+    {
+     "file": "c14.mp4"
+    }
+   ],
+   "tail": 2.0
+  }
+ ],
+ "endcard": {
+  "logo": "branding/logo.png",
+  "lines": [],
+  "duration": 3.0
+ },
+ "voice_only_version": true
+}
