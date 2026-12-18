@@ -1,0 +1,22 @@
+{
+ "style": "cinematic stylized 3D animated feature film, see script.md",
+ "Zoe": {
+  "reference": "resource:hmWCaYMC6cQvVA1AnfwV",
+  "voice": "af_bella",
+  "note": "reference image is square"
+ },
+ "Eli": {
+  "reference": "resource:1jaMmW4j54WGfEKELDfo",
+  "voice": "am_liam"
+ },
+ "Priya": {
+  "reference": "resource:amTpvM6m6K4UdxAmPB2n",
+  "voice": "af_nicole"
+ },
+ "Walt": {
+  "reference": "resource:VpjxK49sknnEE2LJvNOb",
+  "voice": null
+ },
+ "music": "https://cdn.openart.ai/openart-ai/production/2026-12/create-audio/nbTsJ6lRG1lK0ClBJ4du/audio_1797611221284_1b6e3928_1797611221308_05073823.mp3",
+ "music_note": "60 s OpenArt text-to-music track (made 2026-12-18); the editor loops it to the video length"
+}

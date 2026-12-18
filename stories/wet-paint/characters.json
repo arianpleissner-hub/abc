@@ -1,0 +1,25 @@
+{
+ "style": "cinematic stylized 3D animated feature film, see script.md",
+ "Pip": {
+  "reference": "resource:0kkjpd2xn6ZhTrplAVJq",
+  "voice": "af_sky"
+ },
+ "Theo": {
+  "reference": "resource:RHnGfMu6go7sfudmLuEh",
+  "voice": "am_puck"
+ },
+ "Victor": {
+  "reference": "resource:9uEu793bWobs3jsJfSK7",
+  "voice": "bm_george"
+ },
+ "Celeste": {
+  "reference": "resource:tPoWFAZWm1N3nZhmWKzi",
+  "voice": "af_aoede"
+ },
+ "Okafor": {
+  "reference": "resource:ynOTa68Bz41DqVpdFm6F",
+  "voice": "bm_daniel"
+ },
+ "music": "https://cdn.openart.ai/openart-ai/production/2026-12/create-audio/nbTsJ6lRG1lK0ClBJ4du/audio_1797611227435_58414567_1797611227476_7c540af1.mp3",
+ "music_note": "60 s OpenArt text-to-music track (made 2026-12-18); the editor loops it to the video length"
+}

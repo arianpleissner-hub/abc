@@ -304,15 +304,39 @@ def main():
 
     # Voice-only copy for TikTok reminder posts: the user adds a TikTok sound in the app.
     voice_only = None
+    # TikTok cover (user's wish 2026-12-18): "cover": {"title": "Floor 4", "part": 2, "image": "s01.png"}
+    # writes out/cover.jpg ("PART N" on a picture of the part). The voice-only TikTok video gets this
+    # cover as its last 0.5 s, so the user can pick it as the cover in the TikTok app.
+    cover = None
+    if spec.get("cover"):
+        c = spec["cover"]
+        src = c.get("image", "s01.png")
+        src = src if os.path.isabs(src) else os.path.join(wd, src)
+        cover = os.path.join(out, "cover.jpg")
+        run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "make_cover.py"),
+             src, cover, "--title", str(c["title"]), "--part", str(c["part"]), "--at", str(c.get("at", 3.0))])
     if spec.get("voice_only_version"):
         voice_only = os.path.join(out, "voice_only.mp4")
-        run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-i", votrack,
-             "-filter_complex", "[1:a]alimiter=limit=0.95,loudnorm=I=-14:TP=-1.5:LRA=11[a]",
-             "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
-             "-ar", "48000", "-movflags", "+faststart", voice_only])
+        if cover:
+            run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-i", votrack,
+                 "-loop", "1", "-framerate", str(FPS), "-t", "0.5", "-i", cover,
+                 "-f", "lavfi", "-t", "0.5", "-i", "anullsrc=r=48000:cl=stereo",
+                 "-filter_complex",
+                 f"[2:v]scale={W}:{H},setsar=1,format=yuv420p,fps={FPS}[cv];[0:v]setsar=1,format=yuv420p[mv];"
+                 "[1:a]aresample=48000,aformat=channel_layouts=stereo[va];"
+                 "[mv][va][cv][3:a]concat=n=2:v=1:a=1[v][a0];"
+                 "[a0]alimiter=limit=0.95,loudnorm=I=-14:TP=-1.5:LRA=11[a]",
+                 "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "19",
+                 "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
+                 "-ar", "48000", "-movflags", "+faststart", voice_only])
+        else:
+            run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-i", votrack,
+                 "-filter_complex", "[1:a]alimiter=limit=0.95,loudnorm=I=-14:TP=-1.5:LRA=11[a]",
+                 "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+                 "-ar", "48000", "-movflags", "+faststart", voice_only])
 
     if not spec.get("split_after"):
-        print(json.dumps({"full": full, "voice_only": voice_only, "full_seconds": round(t, 2)}))
+        print(json.dumps({"full": full, "voice_only": voice_only, "cover": cover, "full_seconds": round(t, 2)}))
         return
     split = seg_ends[spec["split_after"] - 1]
     a_out = os.path.join(out, "short_a.mp4")

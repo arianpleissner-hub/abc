@@ -1,0 +1,21 @@
+{
+ "style": "photorealistic cinematic film look, see script.md",
+ "Erik": {
+  "reference": "resource:A5lE6uUqROeRkacVrbzO",
+  "voice": "am_michael"
+ },
+ "Sofia": {
+  "reference": "resource:VLrwhpHcT6c06oqmLbl6",
+  "voice": "af_heart"
+ },
+ "Layla": {
+  "reference": "resource:W3sPC58F1Bcs2bnQQK6F",
+  "voice": "af_nova"
+ },
+ "Jonas": {
+  "reference": "resource:o03xfRLThP5nTP6zzUqM",
+  "voice": "am_fenrir"
+ },
+ "music": "https://cdn.openart.ai/openart-ai/production/2026-12/create-audio/nbTsJ6lRG1lK0ClBJ4du/audio_1797611214019_0cbffa49_1797611214138_3f4827d7.mp3",
+ "music_note": "60 s OpenArt text-to-music track (made 2026-12-18); the editor loops it to the video length"
+}

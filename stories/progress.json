@@ -3,27 +3,37 @@
   {
    "slot": "A",
    "story": "floor-4",
-   "next_part": 4
+   "next_part": 4,
+   "next_story": "plus-one",
+   "next_story_starts": "2026-12-20"
   },
   {
    "slot": "B",
    "story": "dead-air",
-   "next_part": 4
+   "next_part": 4,
+   "next_story": "plain-hoodie",
+   "next_story_starts": "2026-12-20"
   },
   {
    "slot": "C",
    "story": "seen",
-   "next_part": 4
+   "next_part": 4,
+   "next_story": "wet-paint",
+   "next_story_starts": "2026-12-20"
   },
   {
    "slot": "D",
    "story": "spoiled",
-   "next_part": 4
+   "next_part": 4,
+   "next_story": "crowned",
+   "next_story_starts": "2026-12-20"
   },
   {
    "slot": "E",
    "story": "the-nine",
-   "next_part": 4
+   "next_part": 4,
+   "next_story": "worth-a-million",
+   "next_story_starts": "2026-12-20"
   }
  ],
  "stories": {
@@ -81,6 +91,46 @@
    ],
    "script": "stories/the-nine/script.md",
    "genre": "banknote family drama"
+  },
+  "plus-one": {
+   "title": "Plus One",
+   "parts_total": 4,
+   "parts_done": [],
+   "script": "stories/plus-one/script.md",
+   "genre": "photoreal relationship drama",
+   "reference_video": "user upload 2026-12-18"
+  },
+  "plain-hoodie": {
+   "title": "Plain Hoodie",
+   "parts_total": 4,
+   "parts_done": [],
+   "script": "stories/plain-hoodie/script.md",
+   "genre": "love story",
+   "reference_video": "user upload 2026-12-18"
+  },
+  "wet-paint": {
+   "title": "Wet Paint",
+   "parts_total": 4,
+   "parts_done": [],
+   "script": "stories/wet-paint/script.md",
+   "genre": "family / love story",
+   "reference_video": "user upload 2026-12-18"
+  },
+  "crowned": {
+   "title": "Crowned",
+   "parts_total": 4,
+   "parts_done": [],
+   "script": "stories/crowned/script.md",
+   "genre": "underdog love story",
+   "reference_video": "user upload 2026-12-18"
+  },
+  "worth-a-million": {
+   "title": "Worth A Million",
+   "parts_total": 4,
+   "parts_done": [],
+   "script": "stories/worth-a-million/script.md",
+   "genre": "underdog success story",
+   "reference_video": "user upload 2026-12-18"
   }
  },
  "youtube_story_order": [
@@ -88,7 +138,12 @@
   "dead-air",
   "seen",
   "spoiled",
-  "the-nine"
+  "the-nine",
+  "plus-one",
+  "plain-hoodie",
+  "wet-paint",
+  "crowned",
+  "worth-a-million"
  ],
  "youtube_queue": [
   {
@@ -250,6 +305,7 @@
    "date": "2026-12-18",
    "note": "Daily run made Floor 4 P3, Dead Air P3, Seen P3, Spoiled P2, The Nine P2 (5 parts, ~4,976 credits; 13,601 left). All IG + TikTok (voice-only reminders) at 18:00; YouTube Floor 4 P3 at 18:00. Buffer accepted 11 scheduled posts (limit 10 was not enforced). New references: Walter (dead-air), Lola (spoiled); Ruth, Julia and Floor 4 music recovered from OpenArt. tools/edit_part.py: voice-over cache now keyed by line text."
   },
-  "2026-12-18 afternoon: user asked to bring all stories to the same part, so Spoiled P3 and The Nine P3 were made extra and posted at ~17:05 (TikTok reminder with voice-only video, Instagram automatic with music). Both added to the YouTube queue. Tomorrow's run makes Part 4 (finale) of all five stories."
+  "2026-12-18 afternoon: user asked to bring all stories to the same part, so Spoiled P3 and The Nine P3 were made extra and posted at ~17:05 (TikTok reminder with voice-only video, Instagram automatic with music). Both added to the YouTube queue. Tomorrow's run makes Part 4 (finale) of all five stories.",
+  "2026-12-18 evening: the user sent 5 reference videos for the next stories. Written: plus-one (A), plain-hoodie (B), wet-paint (C), crowned (D), worth-a-million (E), each 4 parts, all start Sunday 2026-12-20 after the Part 4 finales on 2026-12-19. 24 character references (16 credits each) and 5 music tracks (80 each) made, ~780 credits; ids in each characters.json. TikTok covers with 'PART N' added (covers/, tools/make_cover.py)."
  ]
 }

@@ -1,0 +1,33 @@
+{
+ "style": "cinematic stylized 3D animated feature film, see script.md",
+ "Finn": {
+  "reference": "resource:wwI42Byo6pDQ95rYVIO3",
+  "voice": "am_adam"
+ },
+ "Cole": {
+  "reference": "resource:EWZ0M2tVJtU6iXNSbmLF",
+  "voice": "bm_lewis"
+ },
+ "Marta": {
+  "reference": "resource:GkI0j55culaFqK36RHyI",
+  "voice": "af_kore"
+ },
+ "Mrs. Hale": {
+  "reference": "resource:DHthzzWOz19LCBHJHTc8",
+  "voice": "bf_isabella"
+ },
+ "Ivy": {
+  "reference": "resource:cANS3iFEvE5DBWYWDQ01",
+  "voice": "af_sky"
+ },
+ "Richard": {
+  "reference": "resource:juI5CeaxVuL8jEGl9hcd",
+  "voice": "am_onyx"
+ },
+ "Eli (cameo)": {
+  "reference": "resource:1jaMmW4j54WGfEKELDfo",
+  "voice": "am_liam"
+ },
+ "music": "https://cdn.openart.ai/openart-ai/production/2026-12/create-audio/nbTsJ6lRG1lK0ClBJ4du/audio_1797611235897_aef1b32a_1797611236013_1618042d.mp3",
+ "music_note": "60 s OpenArt text-to-music track (made 2026-12-18); the editor loops it to the video length"
+}
