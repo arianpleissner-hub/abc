@@ -10,13 +10,13 @@ Asked for by the user on 2026-12-18: modelled on a reference video (a photoreal 
 
 **Look:** photorealistic cinematic film still, like a high-end streaming romance series: natural skin texture, real fabrics, 35 mm anamorphic lens, shallow depth of field, soft golden daylight through tall windows by day, warm amber lamplight and candles at night. Location: a grand old hotel in the city ("The Marlowe": marble lobby, chandeliers, velvet sofas, a dark wood cocktail bar with brass and candles), a sunny café terrace on a tree-lined boulevard, an old bookshop with ladders. Crisp, no text, no logos, no lettering anywhere. Clips end with: "Photorealistic cinematic look. Natural motion, no morphing, no text."
 
-**Erik** (narrator, 28): Norwegian. Tall, athletic, light-blond hair swept back, ice-blue eyes, light blond stubble, sharp jaw, light tan. Navy quarter-zip knit over a white T-shirt or a white linen shirt with sleeves rolled up, beige chinos, a thin silver chain, a steel watch. Voice: Kokoro `am_michael`.
+**Erik** (narrator, 26): Norwegian. Very handsome, slim athletic build, golden-blond medium-length hair swept back with a soft curtain fringe falling to one side, light-blue eyes, clean-shaven, sun-kissed tan, playful smirk. Loose white linen shirt, top buttons open, sleeves rolled up, beige linen trousers, white sneakers, thin silver chain (old-money summer look); sometimes a navy quarter-zip knit. Voice: Kokoro `am_michael`.
 
 **Sofia** (his girlfriend, 26): very pretty, curvy hourglass figure, long honey-blonde waves, hazel eyes, full lips, golden tan, small gold hoops. Fitted white ribbed tank top with a low neckline, low-rise light-wash baggy jeans, gold body-chain necklace; at night a fitted champagne satin slip dress. Voice: `af_heart`.
 
-**Layla** (27, the "other woman"): very pretty, curvy, long dark-brown glossy waves, olive skin, dark eyes with winged liner. Cropped taupe cardigan open over a white low-cut fitted top, grey baggy jeans, cream ankle boots; at night a fitted black one-shoulder mini dress. Voice: `af_nova`.
+**Layla** (27, the "other woman"): very pretty, curvy, long dark-brown glossy waves, olive skin, dark eyes with winged liner. Cropped taupe cardigan open over a fitted white top with a deep plunging neckline, grey baggy jeans, cream ankle boots; at night a fitted black one-shoulder mini dress. Voice: `af_nova`.
 
-**Jonas** (29, Erik's best friend, also Norwegian): bleached-blond buzz cut, freckles, wide grin, gold stud earring, checked flannel overshirt over a white tee, cream jeans. Voice: `am_fenrir`.
+**Jonas** (29, Erik's best friend since childhood): very handsome, thick dark-brown wavy hair swept back, short neat stubble, warm brown eyes, tanned, tall. Crisp white linen shirt open at the chest, sleeves rolled up, small gold pendant necklace, black tailored trousers, black loafers, silver watch, often a takeaway coffee. Voice: `am_fenrir`.
 
 Make one full-body reference per character first (photoreal, plain warm studio background) and save the ids in `characters.json`.
 
@@ -64,7 +64,7 @@ Make one full-body reference per character first (photoreal, plain warm studio b
 | # | Shot | What we see / motion |
 |---|---|---|
 | 1 | VIDEO 5 s | Cold open: in the marble lobby Sofia and Layla stand face to face, arms crossed; chandeliers; orbit. |
-| 2 | VIDEO 6 s | Erik and Jonas at a hotel terrace table with flowers; Jonas laughs so hard he throws his head back. |
+| 2 | VIDEO 6 s | Erik and Jonas at a rooftop hotel terrace table with flowers, city and harbour behind; Jonas laughs so hard he throws his head back. |
 | 3 | VIDEO 6 s | Jonas leans in, pointing at Erik, still grinning. |
 | 4 | VIDEO 6 s | Erik rubs his face, embarrassed, the velvet box in his other hand under the table. |
 | 5 | VIDEO 6 s | Lobby: Layla walks in through the revolving door, sunlight behind her. |
@@ -135,7 +135,7 @@ Make one full-body reference per character first (photoreal, plain warm studio b
 |---|---|---|
 | 1 | VIDEO 5 s | Cold open: Sofia gets off the bar stool and drops to one knee in front of Erik, holding up a small box; the bar gasps. |
 | 2 | VIDEO 6 s | Erik walks up to the bar; Jonas raises both hands, laughing nervously. |
-| 3 | VIDEO 6 s | Jonas pulls a second little box out of his flannel shirt and hands it to Sofia. |
+| 3 | VIDEO 6 s | Jonas pulls a second little box out of his shirt pocket and hands it to Sofia. |
 | 4 | VIDEO 6 s | Sofia turns to Erik, eyes wet, smiling. |
 | 5 | VIDEO 6 s | She kneels; guests turn, phones come up (screens dark, no text); candlelight. |
 | 6 | VIDEO 6 s | Erik laughs in disbelief, pulls his own velvet box out of his fist and kneels too. |
