@@ -1,0 +1,129 @@
+{
+ "workdir": "<download folder for this part>",
+ "tts_python": "/opt/tts/bin/python",
+ "tts_model_dir": "/opt/kokoro",
+ "voice": "af_sarah",
+ "speed": 1.0,
+ "pause": 1.0,
+ "captions": true,
+ "grade": true,
+ "music": "music.mp3",
+ "music_volume": 0.16,
+ "segments": [
+  {
+   "vo": "The ring rolled across the counter. And stopped right at my feet. Out of the wrong pocket.",
+   "shots": [
+    {
+     "file": "c01.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "You and the new guy? Seriously, Berry? In front of everyone?",
+   "shots": [
+    {
+     "file": "c02.mp4"
+    }
+   ],
+   "voice": "am_adam"
+  },
+  {
+   "vo": "Oh, we're doing this? Fine. What about Lola, Benji? The Fridge? Midnight?",
+   "shots": [
+    {
+     "file": "c03.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Relax, sweetie. I'm his jeweller. He's been saving for this ring for months.",
+   "shots": [
+    {
+     "file": "c04.mp4"
+    }
+   ],
+   "voice": "af_river"
+  },
+  {
+   "vo": "Saving. For months. For me. Benji pulled out a little velvet box and opened it.",
+   "shots": [
+    {
+     "file": "c05.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Empty. His face went whiter than a peeled banana.",
+   "shots": [
+    {
+     "file": "c06.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "And then something rolled out of Kai's jacket. Tink. Tink. Tink.",
+   "shots": [
+    {
+     "file": "c07.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Every single fruit on the counter turned to Kai. And he didn't even pretend.",
+   "shots": [
+    {
+     "file": "c08.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Don't look at me. Ask your best friend.",
+   "shots": [
+    {
+     "file": "c09.mp4"
+    }
+   ],
+   "voice": "am_fenrir"
+  },
+  {
+   "vo": "Cherie. My best friend since we were seeds.",
+   "shots": [
+    {
+     "file": "c10.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "I've liked him for a year, okay? I just wanted him single.",
+   "shots": [
+    {
+     "file": "c11.mp4"
+    }
+   ],
+   "voice": "af_nova"
+  },
+  {
+   "vo": "So. Benji forgot me for a whole year. And Kai lied just to get me.",
+   "shots": [
+    {
+     "file": "c12.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "He forgot you, Berry. I never did. So choose.",
+   "shots": [
+    {
+     "file": "c13.mp4"
+    }
+   ],
+   "voice": "am_fenrir"
+  }
+ ],
+ "endcard": {
+  "logo": "branding/logo.png",
+  "lines": [],
+  "duration": 3.0
+ },
+ "voice_only_version": true
+}

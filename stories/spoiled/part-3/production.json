@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-18",
+ "models": {
+  "stills": "byte-plus-seedream-5-5 1.5K 9:16 image2image",
+  "clips": "vivix-w1 image2video 1080p 9:16"
+ },
+ "made": "extra, on the user's request, so all five stories are at Part 3",
+ "music": "characters.json music URL (re-downloaded, no new credits)",
+ "story": "spoiled",
+ "part": 3,
+ "title": "The Ring",
+ "stills": {
+  "s01": "XEcOIxX919ssxHlnahhj",
+  "s02": "eFjIXuAJ8Ty0idf2aR5O",
+  "s03": "BgLCGUg3bdAeUleQVdSa",
+  "s04": "MyWqEZ1qwh1bvjGh9MYb",
+  "s05": "KfKNBsTpocGSmf8ZhoIn",
+  "s06": "veND7gnDdmP6aIr552g8",
+  "s07": "R8YFL1zAQAaaXWXNsZds",
+  "s08": "cIPz0GAjQQaTCIp7qEb9",
+  "s09": "qsGo5iNlISOhExD5DiPd",
+  "s10": "pTOHDJLmukdYbuDwe6k5",
+  "s11": "xwTg54EzjqU9yPKCQw1T",
+  "s12": "k4Y8ohOxjxOUYz1VbNU3",
+  "s13": "CdaZYlGeK9ASioaNDak5"
+ },
+ "clips": {
+  "c01": "MmwVfUylX3w1xD00fkWH",
+  "c02": "YLiENDpJTpgfz5iqx1SS",
+  "c03": "f1L5EM8Vugg7YfGlSyf7",
+  "c04": "IgefQkllxhsQMm8e9vRh",
+  "c05": "cgPwlVIp2oXyHOhGjr7T",
+  "c06": "3UUYCTIQ80UPftKnqhDO",
+  "c07": "I6gAnSd4OdtMIhbv4yDp",
+  "c08": "LY2iZw4oN375vbZwmgJM",
+  "c09": "wyim44betK7CbfMQOUWh",
+  "c10": "U0kILIhCac2qSta6DdX7",
+  "c11": "GLmy7TcEDYs19qEWMUPY",
+  "c12": "AoxFnMFjz81EapMIxQV4",
+  "c13": "rT3cp8TschaojqZlJE51"
+ },
+ "edit": "13 Vivix clips, no stills",
+ "credits_used": {
+  "stills": 208,
+  "clip_seconds": 74,
+  "clips": 740,
+  "total": 948
+ },
+ "durations": {
+  "full_mp4": 65.4,
+  "voice_only_mp4": 65.4
+ },
+ "known_issues": [
+  "Shot 9 start frame has a small blurred cereal box with garbled letters in the background.",
+  "Benji shows a small beard in close-ups (as the model draws him)."
+ ],
+ "buffer_asset": "6b2556faffe1c98335d3f58c",
+ "tiktok_voice_only_asset": "6b2556fab2b1b315781368f3",
+ "tiktok_post": "6b25595b968b653692b4c9c0 (reminder, sent 17:03)",
+ "instagram_post": "6b255969a836adf36fa6d0c3 (automatic, 17:03)",
+ "youtube": "queued"
+}

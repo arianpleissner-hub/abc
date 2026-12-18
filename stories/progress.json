@@ -18,12 +18,12 @@
   {
    "slot": "D",
    "story": "spoiled",
-   "next_part": 3
+   "next_part": 4
   },
   {
    "slot": "E",
    "story": "the-nine",
-   "next_part": 3
+   "next_part": 4
   }
  ],
  "stories": {
@@ -65,7 +65,8 @@
    "parts_total": 4,
    "parts_done": [
     1,
-    2
+    2,
+    3
    ],
    "script": "stories/spoiled/script.md",
    "genre": "fruit relationship drama"
@@ -75,7 +76,8 @@
    "parts_total": 4,
    "parts_done": [
     1,
-    2
+    2,
+    3
    ],
    "script": "stories/the-nine/script.md",
    "genre": "banknote family drama"
@@ -146,6 +148,13 @@
    "description": "A lemon at the Fridge, a kiwi on the Windowsill, and a banana with a secret in his pocket. Part 3 tomorrow.\n\nAnimated fruit drama – made with AI tools (visuals and voice). The story is fictional.\n\n#storytime #fruitdrama #drama"
   },
   {
+   "story": "spoiled",
+   "part": 3,
+   "buffer_asset": "6b2556faffe1c98335d3f58c",
+   "title": "My best friend stole my ring for him | Spoiled (Part 3) #shorts",
+   "description": "The ring rolled out of the wrong pocket – and my best friend had a secret. Team Benji or Team Kai? Part 4 tomorrow.\n\nAnimated fruit drama – made with AI tools (visuals and voice). The story is fictional.\n\n#storytime #fruitdrama #drama"
+  },
+  {
    "story": "the-nine",
    "part": 1,
    "buffer_asset": "6b23b04df7936dec9307e5cd",
@@ -158,6 +167,13 @@
    "buffer_asset": "6b24eed92d8efe94b5d8105e",
    "title": "My real dad is the neighbour | The Nine (Part 2) #shorts",
    "description": "Mum finally confessed. Five plus four is nine. Should Dad forgive her? Part 3 tomorrow.\n\nAnimated family drama – made with AI tools (visuals and voice). The story is fictional; there is no 9 euro note (yet).\n\n#storytime #familydrama #animation"
+  },
+  {
+   "story": "the-nine",
+   "part": 3,
+   "buffer_asset": "6b255b03ffe1c98335d3fc1e",
+   "title": "No machine accepts a 9 euro note | The Nine (Part 3) #shorts",
+   "description": "Rejected everywhere – until a girl at the bakery said: you look real to me. Then both dads showed up. Who would you pick? Part 4 tomorrow.\n\nAnimated family drama – made with AI tools (visuals and voice). The story is fictional; there is no 9 euro note.\n\n#storytime #familydrama #euro #animation"
   }
  ],
  "youtube_posted": [
@@ -233,6 +249,7 @@
   {
    "date": "2026-12-18",
    "note": "Daily run made Floor 4 P3, Dead Air P3, Seen P3, Spoiled P2, The Nine P2 (5 parts, ~4,976 credits; 13,601 left). All IG + TikTok (voice-only reminders) at 18:00; YouTube Floor 4 P3 at 18:00. Buffer accepted 11 scheduled posts (limit 10 was not enforced). New references: Walter (dead-air), Lola (spoiled); Ruth, Julia and Floor 4 music recovered from OpenArt. tools/edit_part.py: voice-over cache now keyed by line text."
-  }
+  },
+  "2026-12-18 afternoon: user asked to bring all stories to the same part, so Spoiled P3 and The Nine P3 were made extra and posted at ~17:05 (TikTok reminder with voice-only video, Instagram automatic with music). Both added to the YouTube queue. Tomorrow's run makes Part 4 (finale) of all five stories."
  ]
 }

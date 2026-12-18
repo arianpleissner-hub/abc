@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-18",
+ "models": {
+  "stills": "byte-plus-seedream-5-5 1.5K 9:16 image2image",
+  "clips": "vivix-w1 image2video 1080p 9:16"
+ },
+ "made": "extra, on the user's request, so all five stories are at Part 3",
+ "music": "characters.json music URL (re-downloaded, no new credits)",
+ "story": "the-nine",
+ "part": 3,
+ "title": "Not Accepted",
+ "references_made": {
+  "Lena": {
+   "historyId": "BkdE35SYJ4JW9Vlemt5F",
+   "resource": "resource:4EGKj9QfpNPIpotJETP6"
+  }
+ },
+ "stills": {
+  "s01": "KmNnen4pp4JKdjdTuw67",
+  "s02": "kYpEMKsw8XjbIye0sYO2",
+  "s03": "jlXJCuVxB56wdAezZWgd",
+  "s04": "n9Hs3kTiXhLcRc0IVTQT",
+  "s05": "2TMliviPaqikRMrK1BtW",
+  "s06": "TbtvpncZIDz9JLRSuzTW",
+  "s07": "3b5klqBdkUYlvA5ezInO",
+  "s08": "P4k9a0BM7x9WsfjBgqdl",
+  "s09": "nRmgfz1qFv0i2M8umWr7",
+  "s10": "arppKiXa6TKl5JTE1PXD",
+  "s11": "Ril8DNo54pS4xuDGaTJj",
+  "s12": "zaTBvTInlHrncD6jhoNq"
+ },
+ "clips": {
+  "c01": "3HjUTPRrsjT0xsYMHm4k",
+  "c02": "ADaPkLzN8921rDiBqtbG",
+  "c03": "qy0AwG9hqa8MMSuquc00",
+  "c04": "1aOMuNo7gx0E03Hc5KPM",
+  "c05": "YaGYYpHy5NjUN2pECQBO",
+  "c06": "0AwYe8F5OCynWKTb2RUI",
+  "c07": "gq4wrJzBDYQ1pRzrRg9F",
+  "c08": "bB3JQJm1FxnkcfffGJrx",
+  "c09": "HjnulKrqMAYOrEorIZoQ",
+  "c10": "akZ07xwIqgOzuM68Imr4",
+  "c11": "LZSNGtfzvd7oxvqwbBL8",
+  "c12": "oWQ9PfYCzPFiJ1Gq7HI9"
+ },
+ "regenerated": [
+  {
+   "shot": 9,
+   "old_historyId": "uXj7B8bTK5knEXW8vUhE",
+   "why": "garbled shop sign lettering"
+  }
+ ],
+ "edit": "12 Vivix clips, no stills",
+ "credits_used": {
+  "stills": 224,
+  "clip_seconds": 74,
+  "clips": 740,
+  "total": 964,
+  "note": "incl. Lena reference and one still re-do"
+ },
+ "durations": {
+  "full_mp4": 69.4,
+  "voice_only_mp4": 69.4
+ },
+ "script_changes": "Shot list adapted to human-bodied characters: the vending machine scanning Max's face instead of feeding him in; 'inside the till' became a pretzel at the bakery window; added a bus that leaves without him. New kiosk shopkeeper (50 note, voice am_michael).",
+ "known_issues": [
+  "Some heads show small 'EURO' lettering as part of the note design."
+ ],
+ "buffer_asset": "6b255b03ffe1c98335d3fc1e",
+ "tiktok_voice_only_asset": "6b255b0485aea7c220d4b82c",
+ "tiktok_post": "6b255b22968b653692b555e5 (reminder, sent 17:11)",
+ "instagram_post": "6b255b48a03edf1240c4c8bd (automatic, 17:11)",
+ "youtube": "queued"
+}

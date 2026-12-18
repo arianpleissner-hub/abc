@@ -1,0 +1,119 @@
+{
+ "workdir": "<download folder for this part>",
+ "tts_python": "/opt/tts/bin/python",
+ "tts_model_dir": "/opt/kokoro",
+ "voice": "am_echo",
+ "speed": 1.0,
+ "pause": 1.0,
+ "captions": true,
+ "grade": true,
+ "music": "music.mp3",
+ "music_volume": 0.16,
+ "segments": [
+  {
+   "vo": "Rejected. Again. And again. Turns out, nothing in this town accepts a nine.",
+   "shots": [
+    {
+     "file": "c01.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Dad left on Sunday. Since then, I just walk. Mostly in the rain.",
+   "shots": [
+    {
+     "file": "c02.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "At the kiosk, all I wanted was a lemonade. He checked me under the lamp. Twice.",
+   "shots": [
+    {
+     "file": "c03.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "A nine? Nice try, kid. Fake. Out.",
+   "shots": [
+    {
+     "file": "c04.mp4"
+    }
+   ],
+   "voice": "am_michael"
+  },
+  {
+   "vo": "The ticket machine. The bus. Even the gumball machine at school. Nobody takes a nine.",
+   "shots": [
+    {
+     "file": "c05.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Then I walked into the bakery on the corner. Soaking wet. And there was Lena.",
+   "shots": [
+    {
+     "file": "c06.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "A nine? Cool. I've never seen one. You look real to me.",
+   "shots": [
+    {
+     "file": "c07.mp4"
+    }
+   ],
+   "voice": "af_jessica"
+  },
+  {
+   "vo": "She didn't check my serial number. She just gave me a warm pretzel. First time all week I smiled.",
+   "shots": [
+    {
+     "file": "c08.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "But when I stepped outside, someone was waiting. Velvet blazer. Gold watch.",
+   "shots": [
+    {
+     "file": "c09.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Come live with me, son. New house. New wallet. Real dads stick together.",
+   "shots": [
+    {
+     "file": "c10.mp4"
+    }
+   ],
+   "voice": "am_eric"
+  },
+  {
+   "vo": "And across the street, in the rain, stood Dad. Holding my old baby photo.",
+   "shots": [
+    {
+     "file": "c11.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "The dad who raised me. Or the dad who made me. Which one would you pick?",
+   "shots": [
+    {
+     "file": "c12.mp4"
+    }
+   ]
+  }
+ ],
+ "endcard": {
+  "logo": "branding/logo.png",
+  "lines": [],
+  "duration": 3.0
+ },
+ "voice_only_version": true
+}
