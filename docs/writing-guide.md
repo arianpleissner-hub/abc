@@ -22,6 +22,24 @@ Sources: virlo.ai/blog/storytime-ideas-for-tiktok · news.designrush.com/tiktok-
 
 **Since 2026-12-17 the videos carry no on-screen text** (no subtitles, overlays or end-card lines): the hook, turns and cliffhanger must work through voice-over and picture alone. Overlay columns in older scripts are ignored by the editor.
 
+## Loop chain – the system for every voice-over (user's wish 2026-12-19, wins over the script rules above)
+
+The user sent a reference video ("open and close loops"): *say something that makes people go "wait, what?", so they stay to find out. Then answer it – and that answer makes them go "wait, what, again?". Do that over and over and they physically can't leave.* Its example: "My brother went missing for two days." → "We found his car at the airport." → "He bought a one-way ticket to Vegas." → "To marry a girl he met that week." Every line answered something and gave you something new to wonder about.
+
+**Rules for every line of every part:**
+1. **Line 1 opens the biggest loop of the part:** a strange, concrete fact from the most shocking moment (flash-forward), not a question to the viewer. It stays open until the last third of the part.
+2. **Every following line does two jobs:** it *closes* the question the line before raised, and it *opens* a new one. Test: after each line, write down the viewer's thought ("why?", "who?", "and then?"). No thought = cut or rewrite the line.
+3. **Answers escalate and surprise:** never the expected answer; each answer is stranger or bigger than the last (missing → airport → one-way ticket → marrying a stranger).
+4. **At most two loops open at once.** Close the oldest first. Never close a loop without opening a new one.
+5. **Short and concrete:** 4–14 words per line, one new fact per line, numbers, places, objects, names. No mood or description lines ("Everything was perfect", "I was nervous") unless they open a question.
+6. **Dialogue follows the same rule:** a spoken line must answer or open something.
+7. **The last line closes the part's big loop with a twist that opens the next one** and leaves it open (cliffhanger). In the next part, line 1 is a new flash-forward loop; line 2 closes yesterday's cliffhanger.
+8. **Story level:** each part is one big loop (its question is answered in the part's last third), and one season loop opened in Part 1 is only closed in the finale.
+9. **Captions and titles only open loops** ("She found a photo of me with my ex."), they never give the answer.
+10. **Final check:** read the voice-over alone, without pictures. If you would stop listening after any line, that line fails.
+
+In the scripts, the loop version of each voice-over is written as `line → opens: question`. Only the line itself goes into `spec.json`.
+
 ## Caption rules
 
 - Line 1: the hook in one sentence, plus 1–2 emojis.

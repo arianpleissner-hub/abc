@@ -6,6 +6,7 @@ Since 2026-12-17 **five stories run in parallel** (slots A–E; D = fruit drama,
 
 > **Update 2026-12-19 (user's wish, wins over everything below):**
 > - **From Sunday 2026-12-20: 3 parts per day**, slots A–C only: A plus-one, B plain-hoodie, C crowned (user's choice). When plus-one and plain-hoodie are finished, their slots switch to their `next_story` (wet-paint, worth-a-million). Slots D and E are retired. Budget: 3 parts ≈ 2,700 credits per day.
+> - **Voice-over system (user's wish 2026-12-19):** every voice-over follows the loop chain in `docs/writing-guide.md` (each line answers the last question and opens a new one). plus-one, plain-hoodie and crowned have a "Loop version" section at the end of their script.md: use those lines. Before wet-paint or worth-a-million starts, rewrite its voice-over the same way (add a "Loop version" section) before producing Part 1.
 > - **Instagram is disconnected in Buffer** and the user cannot reconnect it at the moment. Until it is reconnected (check list_channels), post **TikTok reminders only** (no Instagram). The YouTube queue continues only when the user says so (on 2026-12-19 the user asked for TikTok only).
 
 ## Fixed facts

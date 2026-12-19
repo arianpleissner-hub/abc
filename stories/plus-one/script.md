@@ -161,3 +161,61 @@ Make one full-body reference per character first (photoreal, plain warm studio b
 **TikTok:** `We both proposed at the same time. In a hotel bar. 💍💍 Would you have forgiven him? 👇 Final part #storytime #proposal #lovestory #relationships #toonepisodes`
 **Instagram:** `Two rings, one bar, both on our knees. 💍💍 Did she make the right choice? 👇 Final part · AI-assisted story. #proposal #lovestory #storytime #toonepisodes`
 **YouTube:** `We both proposed at the same time | Plus One (Final Part) #shorts`
+
+---
+
+## Loop version (2026-12-19) – wins over every voice-over above
+
+Rewritten with the loop chain (`docs/writing-guide.md` → Loop chain). Shots stay as above (line N = shot N). Only the text before "→" goes into the spec. Season loop: *why did Erik and Layla really break up?* (opened Part 3, closed Part 4).
+
+### Part 1
+1. Tonight my girlfriend found out about my ex. She found out the wrong half. → which half? what ex?
+2. It started on the best morning of our trip. With one buzz on my phone. → what buzz?
+3. I turned the screen away. Sofia saw me do it. → what's on the phone?
+4. A photo. Me, laughing. With a woman Sofia had never met. → who is she?
+5. **Sofia:** Who is she, Erik? And don't you dare say nobody. → what does he say?
+6. I said work. Then I left. Because she was already waiting for me. → who is waiting?
+7. Layla. My ex. Same café. Same table. Like nothing ever happened. → why meet his ex?
+8. She slid a tiny velvet box across the table. I hid it in one second. → what's in the box?
+9. One second too slow. Sofia had followed me. → what will she see?
+10. She watched Layla touch my arm. Three years ago, I almost married that woman. → he was engaged?!
+11. Sofia didn't come inside. She took one photo through the glass. And sent it to someone. → to whom?
+
+### Part 2
+1. My girlfriend and my ex. Face to face. And only one of them knew the truth. → which truth?
+2. Sofia sent the photo to Jonas. My best friend. He was sitting right across from me. → how does he react?
+3. **Jonas:** She thinks you're cheating? With the woman who's helping you pick her ring? → a ring – but why the ex?
+4. Yes. I asked my ex to help me pick an engagement ring. I know. → will Sofia find out?
+5. Layla came back to the hotel to bring me the receipt. Worst timing ever. → why worst?
+6. Because Sofia was already in the lobby. Waiting for her. → what happens?
+7. **Sofia:** So you're the café girl. How long has this been going on? → Layla's answer?
+8. **Layla:** Relax. I'm not his girlfriend. I'm the one he almost married. → wait, what?
+9. Sofia never knew I'd been engaged. That was the half I never told her. → what now?
+10. Jonas and I ran in. Into the worst possible second. → why the worst?
+11. **Layla:** Erik! Perfect timing. Show her what's in your pocket. → will he?
+
+### Part 3
+1. I came to the bar with a ring. My girlfriend was whispering in my best friend's ear. → why?
+2. In the lobby, my hand was on the ring. And I said nothing. → why nothing?
+3. Show it, and the surprise was dead. Don't, and so were we. Sofia walked away. → what now?
+4. That night I stared at the ring and asked myself one thing. Would she still say yes? → would she?
+5. Then someone knocked. Layla. In a black dress. → why is she here?
+6. **Layla:** Ask her tonight, Erik. Or I'll tell her why we really broke up. → why DID they break up?
+7. I didn't answer. I went to find Sofia. → where is she?
+8. The hotel bar. Candles. Music. And the dress I bought her. → who is she with?
+9. She was laughing. With Jonas. My best friend since we were six. → betrayal?
+10. Jonas saw me first. He stopped laughing. Sofia didn't let go of his arm. → what is going on?
+11. Ring in my fist. And I still didn't know what they were whispering about. → what were they whispering?
+
+### Part 4 (finale)
+1. Two people knelt on the floor of a hotel bar. Only one of them was me. → who is the other?
+2. I walked up to the bar. Jonas put his hands up like I was holding a gun. → why?
+3. **Jonas:** Before you hit me. She gave me this a week ago. To keep it safe. → what is it?
+4. **Sofia:** You weren't the only one with a ring, Erik. → she's proposing?
+5. **Sofia:** Erik Lund. Will you marry me? → his answer?
+6. I started laughing. Because my answer had been in my fist all night. → he proposes too?
+7. So we both said yes. On our knees. Ring for ring. → and Layla?
+8. The whole bar cheered. Only one person didn't clap. Layla. → why not?
+9. Why did Layla and I really break up? Because in three years, I never asked her. → and now?
+10. Then Jonas sat down next to her. Two weeks later, they had their first date. → wait, what?
+11. We came as a couple. We left engaged. And my ex is dating my best friend. Would you have forgiven my silence?
