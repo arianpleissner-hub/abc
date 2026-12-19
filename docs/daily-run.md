@@ -5,8 +5,8 @@ This is the checklist for the scheduled task that runs every morning. Write in E
 Since 2026-12-17 **five stories run in parallel** (slots A–E; D = fruit drama, E = banknote family drama, both added by the user that day). Every day the task makes **one new part of each running story** (5 videos per day). TikTok and Instagram get all of them every day. YouTube allows only one post per day through Buffer, so YouTube gets one part per day from a queue, finishing one story before starting the next.
 
 > **Update 2026-12-19 (user's wish, wins over everything below):**
-> - **From Sunday 2026-12-20 only 3 parts per day** (not 5). The user will say which three stories run. Until `stories/progress.json` → `pending_user_decision` is resolved (the chosen three written into the slots), make no new parts: send the user a notification asking which three, and stop.
-> - **Instagram is disconnected in Buffer** and the user cannot reconnect it at the moment. Until it is reconnected, post **TikTok reminders only** (no Instagram). The YouTube queue continues only when the user says so (on 2026-12-19 the user asked for TikTok only).
+> - **From Sunday 2026-12-20: 3 parts per day**, slots A–C only: A plus-one, B plain-hoodie, C crowned (user's choice). When plus-one and plain-hoodie are finished, their slots switch to their `next_story` (wet-paint, worth-a-million). Slots D and E are retired. Budget: 3 parts ≈ 2,700 credits per day.
+> - **Instagram is disconnected in Buffer** and the user cannot reconnect it at the moment. Until it is reconnected (check list_channels), post **TikTok reminders only** (no Instagram). The YouTube queue continues only when the user says so (on 2026-12-19 the user asked for TikTok only).
 
 ## Fixed facts
 

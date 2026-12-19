@@ -2,48 +2,26 @@
  "slots": [
   {
    "slot": "A",
-   "story": "floor-4",
-   "next_part": null,
-   "next_story": "plus-one",
-   "next_story_starts": "2026-12-20",
-   "story_finished": true,
-   "next_story_on_hold": "2026-12-19: user wants only 3 stories from Sunday 2026-12-20 and will say which; do not start next_story until the user has chosen"
+   "story": "plus-one",
+   "next_part": 1,
+   "starts": "2026-12-20",
+   "previous_story": "floor-4",
+   "next_story": "wet-paint"
   },
   {
    "slot": "B",
-   "story": "dead-air",
-   "next_part": null,
-   "next_story": "plain-hoodie",
-   "next_story_starts": "2026-12-20",
-   "story_finished": true,
-   "next_story_on_hold": "2026-12-19: user wants only 3 stories from Sunday 2026-12-20 and will say which; do not start next_story until the user has chosen"
+   "story": "plain-hoodie",
+   "next_part": 1,
+   "starts": "2026-12-20",
+   "previous_story": "dead-air",
+   "next_story": "worth-a-million"
   },
   {
    "slot": "C",
-   "story": "seen",
-   "next_part": null,
-   "next_story": "wet-paint",
-   "next_story_starts": "2026-12-20",
-   "story_finished": true,
-   "next_story_on_hold": "2026-12-19: user wants only 3 stories from Sunday 2026-12-20 and will say which; do not start next_story until the user has chosen"
-  },
-  {
-   "slot": "D",
-   "story": "spoiled",
-   "next_part": null,
-   "next_story": "crowned",
-   "next_story_starts": "2026-12-20",
-   "story_finished": true,
-   "next_story_on_hold": "2026-12-19: user wants only 3 stories from Sunday 2026-12-20 and will say which; do not start next_story until the user has chosen"
-  },
-  {
-   "slot": "E",
-   "story": "the-nine",
-   "next_part": null,
-   "next_story": "worth-a-million",
-   "next_story_starts": "2026-12-20",
-   "story_finished": true,
-   "next_story_on_hold": "2026-12-19: user wants only 3 stories from Sunday 2026-12-20 and will say which; do not start next_story until the user has chosen"
+   "story": "crowned",
+   "next_part": 1,
+   "starts": "2026-12-20",
+   "previous_story": "seen"
   }
  ],
  "stories": {
@@ -161,8 +139,8 @@
   "the-nine",
   "plus-one",
   "plain-hoodie",
-  "wet-paint",
   "crowned",
+  "wet-paint",
   "worth-a-million"
  ],
  "youtube_queue": [
@@ -363,12 +341,15 @@
   "2026-12-18 afternoon: user asked to bring all stories to the same part, so Spoiled P3 and The Nine P3 were made extra and posted at ~17:05 (TikTok reminder with voice-only video, Instagram automatic with music). Both added to the YouTube queue. Tomorrow's run makes Part 4 (finale) of all five stories.",
   "2026-12-18 evening: the user sent 5 reference videos for the next stories. Written: plus-one (A), plain-hoodie (B), wet-paint (C), crowned (D), worth-a-million (E), each 4 parts, all start Sunday 2026-12-20 after the Part 4 finales on 2026-12-19. 24 character references (16 credits each) and 5 music tracks (80 each) made, ~780 credits; ids in each characters.json. TikTok covers with 'PART N' added (covers/, tools/make_cover.py).",
   "2026-12-19 morning run: stopped before making anything. Buffer Instagram channel 'toon.episodes' is disconnected (lost authorization); Spoiled P3 and The Nine P3 Instagram posts of 2026-12-18 ~17:05 failed with an authorization error and are not live on Instagram. No parts made, nothing scheduled (not even the YouTube queue post). OpenArt balance 10,897. Part 4 finales of all five stories are still to do; the new stories start once the finales are done.",
-  "2026-12-19: after the morning stop, the user asked for the TikTok videos only. Made Part 4 (finale) of Floor 4, Dead Air, Seen, Spoiled and The Nine (66 stills + 2 redos, 62 clips + 1 redo, ~4,690 credits; 6,207 left). 5 TikTok reminders (voice-only, cover as last frame) at 12:00 Europe/Berlin. No Instagram (channel disconnected), no YouTube post today (user: TikTok only); all five finales added to the YouTube queue. All five stories are finished; the next stories wait for the user's choice of 3."
+  "2026-12-19: after the morning stop, the user asked for the TikTok videos only. Made Part 4 (finale) of Floor 4, Dead Air, Seen, Spoiled and The Nine (66 stills + 2 redos, 62 clips + 1 redo, ~4,690 credits; 6,207 left). 5 TikTok reminders (voice-only, cover as last frame) at 12:00 Europe/Berlin. No Instagram (channel disconnected), no YouTube post today (user: TikTok only); all five finales added to the YouTube queue. All five stories are finished; the next stories wait for the user's choice of 3.",
+  "2026-12-19: user chose plus-one, plain-hoodie and crowned for Sunday (3 parts per day); wet-paint and worth-a-million follow after plus-one and plain-hoodie finish."
  ],
- "pending_user_decision": {
-  "since": "2026-12-19",
-  "what": "User (2026-12-19): from Sunday 2026-12-20 only 3 parts per day instead of 5; the user will say which stories. Until progress.json lists the chosen three, make no new parts and ask the user (notification).",
-  "instagram": "Instagram channel disconnected in Buffer since 2026-12-18; the user cannot reconnect it right now. Until it is reconnected: TikTok only (no Instagram posts).",
-  "plan": "User (2026-12-19): the five new stories are all kept (references and music are already paid). From Sunday 2026-12-20 three of them run (user picks which); when those three are finished, the other two follow."
+ "finished_slots_2026_12_19": [
+  "D (spoiled, finished)",
+  "E (the-nine, finished)"
+ ],
+ "decisions_2026_12_19": {
+  "three_per_day": "User chose 1, 2, 4: plus-one (A), plain-hoodie (B), crowned (C) start 2026-12-20, 3 parts per day. When A and B finish, wet-paint and worth-a-million follow (references and music already exist).",
+  "instagram": "Instagram channel disconnected in Buffer since 2026-12-18; the user cannot reconnect it right now. Until it is reconnected: TikTok only (no Instagram posts)."
  }
 }
