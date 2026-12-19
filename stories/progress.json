@@ -368,6 +368,7 @@
  "pending_user_decision": {
   "since": "2026-12-19",
   "what": "User (2026-12-19): from Sunday 2026-12-20 only 3 parts per day instead of 5; the user will say which stories. Until progress.json lists the chosen three, make no new parts and ask the user (notification).",
-  "instagram": "Instagram channel disconnected in Buffer since 2026-12-18; the user cannot reconnect it right now. Until it is reconnected: TikTok only (no Instagram posts)."
+  "instagram": "Instagram channel disconnected in Buffer since 2026-12-18; the user cannot reconnect it right now. Until it is reconnected: TikTok only (no Instagram posts).",
+  "plan": "User (2026-12-19): the five new stories are all kept (references and music are already paid). From Sunday 2026-12-20 three of them run (user picks which); when those three are finished, the other two follow."
  }
 }
