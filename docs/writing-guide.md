@@ -38,7 +38,9 @@ The user sent a reference video ("open and close loops"): *say something that ma
 9. **Captions and titles only open loops** ("She found a photo of me with my ex."), they never give the answer.
 10. **Final check:** read the voice-over alone, without pictures. If you would stop listening after any line, that line fails.
 
-In the scripts, the loop version of each voice-over is written as `line → opens: question`. Only the line itself goes into `spec.json`.
+**Dialogue only, no narrator (user's wish 2026-12-19):** from plus-one, plain-hoodie and crowned on, there is no narrator voice. Every line is spoken by a character who is in the shot (or heard through a phone call, voice note, video, TV, radio or stage microphone), with that character's own Kokoro voice (`"voice"` on every segment in `spec.json`). The loop chain works through what the characters say to each other. Each clip prompt names who speaks ("Sofia speaks, lips moving, looking at Erik"). New stories are written the same way.
+
+In the scripts, the dialogue version of each part is written as `**Speaker** (shot note): "line" → opens: question`. Only the quoted line goes into `spec.json`, with the speaker's voice.
 
 ## Caption rules
 

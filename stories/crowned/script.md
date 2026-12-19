@@ -163,58 +163,58 @@ Asked for by the user on 2026-12-18: modelled on a reference video (3D animated:
 
 ---
 
-## Loop version (2026-12-19) – wins over every voice-over above
+## Dialogue version (2026-12-19) – wins over every voice-over above
 
-Rewritten with the loop chain (`docs/writing-guide.md` → Loop chain). Shots stay as above (line N = shot N). Only the text before "→" goes into the spec. Season loop: *Grandma was crowned in this dress – will Nora be?* (opened Part 1, closed Part 4). Grandma Rose was Snow Queen in 1966 and met Grandpa at that ball.
+**No narrator (user's wish 2026-12-19):** every line is spoken by a character who is in the shot (or in a phone video / on stage / on the radio). Built as a loop chain (`docs/writing-guide.md` → Loop chain, Dialogue only). Shots stay as above (line N = shot N); each clip prompt says who speaks. Voices: Nora `af_bella`, Blair `af_nicole`, Jonah `am_liam`, Grandma Rose `bf_alice`, Dean Harper `bf_emma`, Third Floor girls `af_sky` (braids), `af_jessica` (pink pixie), `af_river` (hijab), `af_kore` (long braid), Mia (DJ, from Dead Air) `af_heart`. Season loop: *Grandma was crowned in this dress – will Nora be?* (opened Part 1, closed Part 4).
 
 ### Part 1
-1. Four hundred students turned around to laugh at me. I hadn't done anything yet. → why?
-2. That morning I was invisible. Same cardigan. Same back row. Same plan: survive. → what changed?
-3. Then Blair looked at me. Blair never looks at me. → why now?
-4. She dropped a folded note into the box. Nominations for Snow Queen. → whose name?
-5. **Dean Harper:** And our final nominee for Snow Queen… Nora Quinn. → why her?
-6. My name. In Blair's handwriting. As a joke. → how does Nora react?
-7. Blair waved at me. Like a queen waves at a peasant. → does anyone help?
-8. Only one person didn't laugh. Jonah. Blair's boyfriend. → why not?
-9. **Blair:** Wear your cardigan, Nora. Maybe they'll vote for you out of pity. → will she go?
-10. That night I opened the trunk my grandma left me. I'd never dared to before. → what's inside?
-11. Her ball gown. From the night she was crowned. Fifty-eight years ago. → will Nora wear it?
+1. **Nora** (whispering, back row, everyone turning): "Why is everyone looking at me?" → why?
+2. **Nora** (dorm, holding up the cardigan): "Same cardigan. Back row. Nobody notices me. Perfect." → what will change?
+3. **Blair** (corridor, to her friend): "See the girl in the cardigan? Watch this." → what will she do?
+4. **Blair** (dropping a note in the box): "Snow Queen nomination. Nora Quinn. This'll be hilarious." → will it work?
+5. **Dean Harper** (at the lectern): "And our final nominee for Snow Queen… Nora Quinn." → how does the hall react?
+6. **Nora** (frozen, red cheeks): "Me? I didn't… Who would do that?" → who?
+7. **Blair** (turning round, tiny wave): "Congratulations, Your Majesty!" → does anyone help?
+8. **Jonah** (not laughing, looking back): "That's not funny, Blair." → why does he care?
+9. **Blair** (on the table edge): "Wear your cardigan, Nora. Maybe they'll vote for you out of pity." → will Nora go?
+10. **Nora** (opening the trunk): "Grandma… you said only open it when I really need it." → what's inside?
+11. **Nora** (unwrapping the gown, eyes wet): "Your Snow Queen dress. From 1966." → will she wear it?
 
 ### Part 2
-1. Twelve hours before the ball, my grandma's dress was in pieces. And I knew who did it. → who?
-2. **Grandma Rose:** If you ever wear it, Nora… walk in like you own the room. → will she?
-3. So I would. There was just one problem. Four hundred loose beads. → can she fix it?
-4. On night two, someone sat down across from me. Jonah. With two hot chocolates. → why him?
-5. He tried to thread a needle. Nine minutes. The librarian threw us out. → and then?
-6. Every night after that, he walked me home. Just friends. That's what I told myself. → just friends?
-7. But every night, someone watched us from a window. → who?
-8. The night before the ball, the dress was finished. Perfect. → but?
-9. I left my room for ten minutes. Ten. → what happened?
-10. When I came back, my door was open. → what's inside?
-11. Grandma's dress, torn apart. And on the floor, a gold heart necklace. Blair's. → what will Nora do?
+1. **Nora** (on her knees, torn dress): "Twelve hours before the ball. Who would do this?" → who?
+2. **Grandma Rose** (old phone video): "If you ever wear it, Nora, walk in like you own the room." → will she?
+3. **Nora** (library, sewing): "Four hundred loose beads. One week. I can do this." → can she?
+4. **Jonah** (sitting down with two hot chocolates): "You look like you need one of these. And a second pair of hands." → why him?
+5. **Nora** (laughing): "Nine minutes for one needle, Jonah? Seriously?" → what is growing here?
+6. **Jonah** (snowy quad): "Same time tomorrow? Just as friends." → just friends?
+7. **Blair** (behind a frosted window): "Just friends. Sure." → what will she do?
+8. **Nora** (dress glowing on the door): "Finished. Grandma, I think you'd love it." → but?
+9. **Blair** (whispering, slipping into the room): "Ten minutes. That's all I need." → for what?
+10. **Nora** (stopping in the doorway): "Why is my door open?" → what's inside?
+11. **Nora** (picking up the gold heart necklace): "Grandma's dress… and Blair's necklace." → what will Nora do?
 
 ### Part 3
-1. I walked into the ball in a dress that didn't exist twelve hours ago. → how?
-2. At midnight, someone knocked. Four girls from the third floor. Blair had mocked every one of them. → why are they here?
-3. Each one brought the best thing she owned. A scarf. A blouse. A skirt. A lace curtain. → for what?
-4. We sewed till sunrise. Five girls. Five needles. Zero sleep. → did it work?
-5. Grandma's dress in the middle. Everyone's best thing around it. → how does it look?
-6. I took off my glasses. Let my hair down. And walked in like I owned the room. → how do they react?
-7. Blair saw me. And forgot how to drink. → and Jonah?
-8. Then Jonah let go of her hand. And walked toward me. In front of everyone. → what will Blair do?
-9. Blair ran onto the stage. And grabbed the microphone from the dean. → what does she say?
-10. **Blair:** Tell them, Nora! Tell them how you stole my boyfriend! → is it true?
-11. Four hundred people. One spotlight. And Blair didn't know I still had her necklace. → what will Nora do?
+1. **Pink-pixie girl** (in the crowd, as the doors open): "Wait… is that Nora Quinn?" → how?
+2. **Braids girl** (in the doorway at midnight): "We heard what Blair did. She laughed at all of us too." → why are they here?
+3. **Hijab girl** (holding up fabric): "My grandma's scarf. My best blouse. And… our curtain." → for what?
+4. **Nora** (sewing on the floor): "Five girls. Five needles. Eight hours. Let's go." → will it work?
+5. **Long-braid girl** (at dawn, holding the gown): "Nora. Look at it. It's better than the original." → how will she look?
+6. **Nora** (walking in, glasses off, under her breath): "Walk in like you own the room." → reactions?
+7. **Blair** (glass frozen halfway): "That's… impossible." → and Jonah?
+8. **Jonah** (letting go of Blair's hand): "I'm done, Blair. I'm going to dance with her." → what will Blair do?
+9. **Blair** (grabbing the microphone): "Excuse me! Everyone! Listen to me!" → what does she say?
+10. **Blair** (pointing, spotlight swings): "Tell them, Nora! Tell them how you stole my boyfriend!" → is it true?
+11. **Nora** (in the spotlight, hand on her little bag): "You really want to do this here, Blair? I still have your necklace." → what happens?
 
 ### Part 4 (finale)
-1. Last month nobody knew my name. Tonight they put a crown on it. → how?
-2. Four hundred people waited for me to cry. I walked up to the stage instead. → what does she say?
-3. **Nora:** You can't steal someone, Blair. He walked away by himself. → and the dress?
-4. **Nora:** And you forgot something in my room. Right next to Grandma's dress. → the necklace?
-5. I held up her necklace. The hall went silent. Then the dean opened the envelope. → who wins?
-6. **Dean Harper:** This year's Snow Queen, by the biggest vote in our history… Nora Quinn! → and Grandma?
-7. Grandma was crowned in this dress. Fifty-eight years later, so was I. → and Blair?
-8. Blair cried alone by the curtain. So I walked over. Not to win. Just because. → will she take her hand?
-9. Then I took off the crown. It belonged to all five of us. → and Jonah?
-10. Jonah asked me to dance. The DJ from KWLR played something slow. → and then?
-11. Grandma met Grandpa at a ball. I guess it runs in the family. Should I have forgiven Blair?
+1. **Dean Harper** (lowering the crown): "Your crown, Your Majesty." → how did she win?
+2. **Nora** (walking to the stage): "Fine, Blair. Let's tell them everything." → what will she say?
+3. **Nora** (taking the mic): "You can't steal someone. He walked away by himself." → and the dress?
+4. **Nora** (holding up the necklace): "And you left this in my room. Right next to my grandma's torn dress." → the hall's reaction?
+5. **Dean Harper** (opening the envelope): "Well. Then let's see what the students decided." → who wins?
+6. **Dean Harper**: "This year's Snow Queen, by the biggest vote in our history… Nora Quinn!" → and Grandma?
+7. **Nora** (crown on, looking at the dress): "Grandma, you were crowned in this dress. Now so am I." → and Blair?
+8. **Nora** (holding out a hand to crying Blair): "Hey. Nobody should cry alone at a ball. Come on." → will she take it?
+9. **Nora** (putting the crown on the Third Floor girls): "This crown belongs to all five of us." → and Jonah?
+10. **Mia** (DJ booth, into the mic): "This one goes out to the Snow Queen. Something slow." → the dance
+11. **Jonah** (in the snow under a lamp post): "Your grandma met your grandpa at a ball, right? Think it runs in the family?" → end (side-picking question in the caption)

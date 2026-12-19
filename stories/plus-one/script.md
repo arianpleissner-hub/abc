@@ -164,58 +164,58 @@ Make one full-body reference per character first (photoreal, plain warm studio b
 
 ---
 
-## Loop version (2026-12-19) – wins over every voice-over above
+## Dialogue version (2026-12-19) – wins over every voice-over above
 
-Rewritten with the loop chain (`docs/writing-guide.md` → Loop chain). Shots stay as above (line N = shot N). Only the text before "→" goes into the spec. Season loop: *why did Erik and Layla really break up?* (opened Part 3, closed Part 4).
+**No narrator (user's wish 2026-12-19):** every line is spoken by a character who is in the shot (or on the phone). Built as a loop chain (`docs/writing-guide.md` → Loop chain, Dialogue only). Shots stay as above (line N = shot N); each clip prompt says who speaks ("Sofia speaks, lips moving"). Only the quoted line goes into the spec, with the speaker's voice. Voices: Erik `am_michael`, Sofia `af_heart`, Layla `af_nova`, Jonas `am_fenrir`. Season loop: *why did Erik and Layla really break up?* (opened Part 3, closed Part 4).
 
 ### Part 1
-1. Tonight my girlfriend found out about my ex. She found out the wrong half. → which half? what ex?
-2. It started on the best morning of our trip. With one buzz on my phone. → what buzz?
-3. I turned the screen away. Sofia saw me do it. → what's on the phone?
-4. A photo. Me, laughing. With a woman Sofia had never met. → who is she?
-5. **Sofia:** Who is she, Erik? And don't you dare say nobody. → what does he say?
-6. I said work. Then I left. Because she was already waiting for me. → who is waiting?
-7. Layla. My ex. Same café. Same table. Like nothing ever happened. → why meet his ex?
-8. She slid a tiny velvet box across the table. I hid it in one second. → what's in the box?
-9. One second too slow. Sofia had followed me. → what will she see?
-10. She watched Layla touch my arm. Three years ago, I almost married that woman. → he was engaged?!
-11. Sofia didn't come inside. She took one photo through the glass. And sent it to someone. → to whom?
+1. **Sofia** (bar, to someone off-screen): "I need your help tonight. I think Erik is lying to me." → lying about what? who is she talking to?
+2. **Sofia** (sofa): "Your phone buzzed six times. Who texts you at seven in the morning?" → who?
+3. **Erik** (tilting the phone away): "Nobody. Just work." → is he lying?
+4. **Sofia** (insert, the photo): "Work? Then why is work laughing with you in a café?" → who is the woman?
+5. **Sofia** (grabbing the phone): "Who is she, Erik? And don't you dare say nobody." → his answer?
+6. **Erik** (walking out, phone at his ear): "Layla? I'm on my way. No. She doesn't know." → doesn't know what?
+7. **Layla** (café, waving): "You're late. Did she see the photo?" → how does Layla know?
+8. **Layla** (sliding the velvet box over): "Here. Three years too late. But here." → what's in the box? why three years?
+9. **Sofia** (behind the tree, on the phone): "Jonas, it's me. I'm watching him. With a woman. Right now." → Jonas?
+10. **Layla** (bookshop, hand on his arm): "Remember this shop? You almost proposed to me here." → wait, what?
+11. **Sofia** (at the window, tears): "Jonas. Tonight. The hotel bar. And don't tell Erik." → what's her plan?
 
 ### Part 2
-1. My girlfriend and my ex. Face to face. And only one of them knew the truth. → which truth?
-2. Sofia sent the photo to Jonas. My best friend. He was sitting right across from me. → how does he react?
-3. **Jonas:** She thinks you're cheating? With the woman who's helping you pick her ring? → a ring – but why the ex?
-4. Yes. I asked my ex to help me pick an engagement ring. I know. → will Sofia find out?
-5. Layla came back to the hotel to bring me the receipt. Worst timing ever. → why worst?
-6. Because Sofia was already in the lobby. Waiting for her. → what happens?
-7. **Sofia:** So you're the café girl. How long has this been going on? → Layla's answer?
-8. **Layla:** Relax. I'm not his girlfriend. I'm the one he almost married. → wait, what?
-9. Sofia never knew I'd been engaged. That was the half I never told her. → what now?
-10. Jonas and I ran in. Into the worst possible second. → why the worst?
-11. **Layla:** Erik! Perfect timing. Show her what's in your pocket. → will he?
+1. **Layla** (lobby, face to face): "So you're the girlfriend. He talks about you. A lot." → what happens?
+2. **Jonas** (rooftop, laughing): "She thinks you're cheating? She just sent me the photo!" → what's the truth?
+3. **Jonas** (pointing): "With the woman who's helping you pick her ring? Bro." → a ring – but why the ex?
+4. **Erik** (box under the table): "Layla knows rings. And she knows me. That's the problem." → why a problem?
+5. **Layla** (revolving door, on the phone): "Erik, I'm at your hotel. You forgot the receipt." → danger
+6. **Sofia** (stepping out from the column): "Looking for someone?" → confrontation
+7. **Sofia**: "You're the café girl. How long has this been going on?" → Layla's answer?
+8. **Layla** (calm smile): "Relax. I'm not his girlfriend. I'm the one he almost married." → wait, what?
+9. **Sofia** (chin trembling): "Almost… married? He never told me that." → what now?
+10. **Jonas** (rushing in, stopping dead): "Oh no. Erik. Look." → what do they see?
+11. **Layla** (little wave): "Erik! Perfect timing. Show her what's in your pocket." → will he?
 
 ### Part 3
-1. I came to the bar with a ring. My girlfriend was whispering in my best friend's ear. → why?
-2. In the lobby, my hand was on the ring. And I said nothing. → why nothing?
-3. Show it, and the surprise was dead. Don't, and so were we. Sofia walked away. → what now?
-4. That night I stared at the ring and asked myself one thing. Would she still say yes? → would she?
-5. Then someone knocked. Layla. In a black dress. → why is she here?
-6. **Layla:** Ask her tonight, Erik. Or I'll tell her why we really broke up. → why DID they break up?
-7. I didn't answer. I went to find Sofia. → where is she?
-8. The hotel bar. Candles. Music. And the dress I bought her. → who is she with?
-9. She was laughing. With Jonas. My best friend since we were six. → betrayal?
-10. Jonas saw me first. He stopped laughing. Sofia didn't let go of his arm. → what is going on?
-11. Ring in my fist. And I still didn't know what they were whispering about. → what were they whispering?
+1. **Sofia** (bar, whispering in Jonas's ear): "Not yet. Wait till he sees us." → see what? why?
+2. **Erik** (lobby, hand on the box): "Sofia… it's not what it looks like." → then what is it?
+3. **Sofia** (walking away): "Then show me your pocket. No? That's what I thought." → silence = guilt
+4. **Erik** (alone, ring in his hand): "If I show her now, the surprise is dead. If I don't… we are." → what will he do?
+5. **Layla** (in the doorway): "Still staring at that ring? She's at the bar. With Jonas." → why Jonas?
+6. **Layla** (softer): "Ask her tonight. Or I tell her why we really broke up." → why DID they?
+7. **Erik** (closing the box, walking past): "You wouldn't dare." → will she?
+8. **Erik** (entering the bar, scanning): "With Jonas. Of all people." → what is he walking into?
+9. **Sofia** (laughing with Jonas): "He'll never guess. He thinks I'm the jealous one." → guess what?
+10. **Jonas** (smile fading): "Sofia. He's here. And he looks like he wants to kill me." → what will Erik do?
+11. **Erik** (in the doorway, box in his fist): "My girlfriend. My best friend. And I'm the one holding a ring." → what happens next?
 
 ### Part 4 (finale)
-1. Two people knelt on the floor of a hotel bar. Only one of them was me. → who is the other?
-2. I walked up to the bar. Jonas put his hands up like I was holding a gun. → why?
-3. **Jonas:** Before you hit me. She gave me this a week ago. To keep it safe. → what is it?
-4. **Sofia:** You weren't the only one with a ring, Erik. → she's proposing?
-5. **Sofia:** Erik Lund. Will you marry me? → his answer?
-6. I started laughing. Because my answer had been in my fist all night. → he proposes too?
-7. So we both said yes. On our knees. Ring for ring. → and Layla?
-8. The whole bar cheered. Only one person didn't clap. Layla. → why not?
-9. Why did Layla and I really break up? Because in three years, I never asked her. → and now?
-10. Then Jonas sat down next to her. Two weeks later, they had their first date. → wait, what?
-11. We came as a couple. We left engaged. And my ex is dating my best friend. Would you have forgiven my silence?
+1. **Sofia** (kneeling, holding up a box): "Erik Lund. Don't say anything yet." → what is she doing?
+2. **Jonas** (hands up): "Before you hit me! I can explain!" → explain what?
+3. **Jonas** (handing Sofia the box): "She gave me this a week ago. I was only keeping it safe." → what is it?
+4. **Sofia** (eyes wet): "You weren't the only one with a ring, Erik." → she's proposing?
+5. **Sofia** (on one knee, guests watching): "Will you marry me?" → his answer?
+6. **Erik** (laughing, kneeling with his own box): "You're unbelievable. Mine's been in my fist all night." → both of them?
+7. **Erik** (foreheads touching): "So it's a yes. Ring for ring." → and the secret?
+8. **Sofia** (after the kiss): "Now tell me. Why did you and Layla really break up?" → why?
+9. **Layla** (raising her glass): "Because in three years, he never asked. Don't let him make you wait, Sofia." → and Layla now?
+10. **Jonas** (sliding onto the stool next to her): "So… can the girl who never got asked get a drink?" → wait, Jonas and Layla?
+11. **Erik** (sunrise balcony, to Sofia): "We came as a couple. We leave engaged. And my ex is flirting with my best friend." → end (the side-picking question goes in the caption)

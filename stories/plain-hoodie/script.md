@@ -161,58 +161,58 @@ Asked for by the user on 2026-12-18: modelled on a reference video (3D animated:
 
 ---
 
-## Loop version (2026-12-19) – wins over every voice-over above
+## Dialogue version (2026-12-19) – wins over every voice-over above
 
-Rewritten with the loop chain (`docs/writing-guide.md` → Loop chain). Shots stay as above (line N = shot N). Only the text before "→" goes into the spec. Season loop: *why does a millionaire live like he's broke?* (opened Part 1, closed Part 3; its price is paid in Part 4).
+**No narrator (user's wish 2026-12-19):** every line is spoken by a character who is in the shot (or on the phone / in a voice note). Built as a loop chain (`docs/writing-guide.md` → Loop chain, Dialogue only). Shots stay as above (line N = shot N); each clip prompt says who speaks. Voices: Zoe `af_bella`, Eli `am_liam`, Priya `af_nicole`, Leo `am_michael`. Season loop: *why does a millionaire live like he's broke?* (opened Part 1, closed Part 3).
 
 ### Part 1
-1. The CEO's chair turned around. I had rejected him. Yesterday. On camera. → how?
-2. Yesterday I tripped in a parking lot. My whole portfolio went flying. → who helped?
-3. A guy in a ripped grey hoodie picked up every single page. → what did she do?
-4. Old sneakers. Frayed cuffs. I judged him in two seconds. → and?
-5. **Eli:** Can I buy you a coffee sometime? → her answer?
-6. **Zoe:** Aw, sweet. But I don't date guys whose car is a bus pass. → ouch – then?
-7. Priya filmed it. Forty thousand views by midnight. → what does he do?
-8. He didn't even look hurt. He just rode off on a bike older than me. → strange – why?
-9. **Eli:** Good luck tomorrow, Zoe. … I never told him my name. Or about tomorrow. → how did he know?
-10. Next morning. Top floor of the Halverson. The interview of my life. → who is the boss?
-11. And the founder was wearing the same grey hoodie. He'd seen the video. → revenge?
+1. **Zoe** (staring at the turning chair): "No. No, no, no. Not you." → who? why?
+2. **Zoe** (tripping, papers flying): "Not today! Not my portfolio!" → who helps?
+3. **Eli** (kneeling, collecting the pages): "Relax. I've got them. Every single page." → how does she react?
+4. **Zoe** (looking him up and down): "Thanks. Nice hoodie. Did it come with the holes?" → rude – and?
+5. **Eli** (shy smile): "Can I buy you a coffee sometime?" → her answer?
+6. **Zoe** (patting his chest): "Aw, sweet. But I don't date guys whose car is a bus pass." → ouch
+7. **Priya** (filming, cracking up): "I got all of it! This is going viral tonight!" → consequences?
+8. **Eli** (on his old bike, ringing the bell): "Good luck at the Halverson tomorrow, Zoe." → how does he know?
+9. **Zoe** (watching him go): "Wait. How does he know my name? And where I'm going?" → who is he?
+10. **Zoe** (office lobby, phone at her ear): "Priya, it has forty thousand views. What if the boss has seen it?" → has he?
+11. **Eli** (the chair turns, same hoodie): "Good morning, Zoe. I've seen it. Twice." → revenge?
 
 ### Part 2
-1. Midnight. The millionaire who hired me was mopping his own floor. → why?
-2. The interview. He had my portfolio. And my video. Forty thousand views. → will he take revenge?
-3. He read every page. Then he slid it back. Without a word. → bad sign?
-4. **Zoe:** So… is this the part where you get revenge? → his answer?
-5. **Eli:** No. This is the part where you start on Monday. → why hire her?
-6. Priya screamed so loud the neighbours called. I still didn't understand why he did it. → why did he?
-7. And the red sports car in his parking spot? He walked right past it. To the bike. → whose car? why the bike?
-8. Who owns a sports car and rides a rusty bike? I had to know. → will she find out?
-9. One night I went back for my phone. The whole floor was dark. Except one light. → whose light?
-10. Eli. Alone. Earbuds in. Mopping the lobby. Like it mattered. → why?
-11. Behind him, a photo of a janitor. Same mop. Same eyes. → who is the janitor?
+1. **Zoe** (whispering, peeking round the corner): "Why is my millionaire boss mopping the floor at midnight?" → why?
+2. **Zoe** (stiff, red cheeks): "If this is about the video… I'm sorry. Really." → will he take revenge?
+3. **Eli** (sliding her portfolio back): "Forty thousand views. And nobody saw how good this is." → so?
+4. **Zoe**: "So… is this the part where you get revenge?" → his answer?
+5. **Eli** (offering his hand): "No. This is the part where you start on Monday." → why hire her?
+6. **Priya** (video call, screaming): "He HIRED you? After the bus pass? Something is off, girl." → what's off?
+7. **Eli** (walking past the red sports car): "Not mine. I'll take the bike." → whose car? why the bike?
+8. **Zoe** (at the window): "A car he won't drive. A bike he won't replace. Who is this guy?" → will she find out?
+9. **Zoe** (dark office floor): "Hello? I just forgot my phone…" → who is there?
+10. **Eli** (taking out his earbuds, mop in hand): "Zoe? You weren't supposed to see this." → why not?
+11. **Zoe** (looking at the framed photo): "Who's the man in the photo? He has your eyes." → who is he?
 
 ### Part 3
-1. He played it out loud. My best friend's voice. My name. And the word money. → what voice note?
-2. The janitor in the photo was his dad. Thirty years in this building. → why does Eli mop?
-3. **Eli:** People walked past him every day like he was a wall. → and so?
-4. **Eli:** So I bought the wall. And every night I clean one floor. So I never forget. → and Zoe?
-5. We sat on the stairs till two. One hot chocolate. Two straws. → then?
-6. Three weeks later, on the roof, I almost kissed my boss. → almost?
-7. Almost. Because Priya called. I ignored it. Worst mistake of my life. → why the worst?
-8. Because someone had sent Eli an old voice note. From the day I got the job. → what's on it?
-9. **Priya:** Girl, he's a millionaire in a hoodie! Jackpot! Marry him for the money! → how does Eli take it?
-10. **Eli:** Is that what this is, Zoe? Is that all I am? → her answer?
-11. Priya said it. Not me. But I laughed when she did. And he heard me laugh. → what will she do?
+1. **Eli** (holding up his phone): "Listen to this. Then tell me it's not true." → what is it?
+2. **Eli** (night lobby): "That's my dad. Walt. He cleaned this building for thirty years." → why mop now?
+3. **Eli** (touching the frame): "People walked past him every day like he was a wall." → and so?
+4. **Eli** (over the flashback of Walt): "So I bought the wall. And every night I clean one floor. So I never forget." → and Zoe?
+5. **Zoe** (on the stairs, hot chocolate): "So the hoodie. The bike. That's all for him?" → and her?
+6. **Eli** (rooftop, leaning closer): "That's all for him. This… is for you." → the kiss?
+7. **Zoe** (phone buzzing, turning it face down): "Not now, Priya." → why does it matter?
+8. **Eli** (listening to a voice note, face falling): "Someone sent me a voice note. From your best friend." → what's on it?
+9. **Priya** (flashback, recording): "Girl, he's a millionaire in a hoodie! Jackpot! Marry him for the money!" → how does Eli take it?
+10. **Eli** (in her office): "Is that what this is, Zoe? Is that all I am?" → her answer?
+11. **Zoe** (tears): "Priya said that, not me! … But I laughed. And you heard me laugh." → what will she do?
 
 ### Part 4 (finale)
-1. I quit the best job I ever had. On purpose. → why?
-2. In the envelope: my resignation. And one line. Now you know it's not the money. → will he come?
-3. Priya cried for an hour. Then she deleted every video. Every single one. → and Eli?
-4. Then I waited where it started. The parking lot. In the plainest hoodie I could find. → will he come?
-5. Seven minutes later, a bike bell. That old bike. Of course. → what will she say?
-6. **Zoe:** Can I buy you a coffee sometime? I don't date my boss. So I quit. → his answer?
-7. **Eli:** Only if you don't mind a bus pass. Or the back of a bike. → yes?
-8. I didn't mind. I climbed on. → where to?
-9. On the way we almost ran over a courier. Sorry, Leo. → and then?
-10. On the roof, he finally kissed me. No phone. No Priya. → and the job?
-11. He hired me back the next Monday. One rule: every Friday we mop one floor together. Would you have quit for love?
+1. **Zoe** (putting her key card and an envelope on his desk): "My key card. My resignation. Goodbye, Eli." → why quit?
+2. **Eli** (reading the letter): "'Now you know it was never the money.' … Zoe, wait!" → will he follow?
+3. **Priya** (crying on the couch): "I deleted every video. Every single one. I'm so sorry." → and Eli?
+4. **Zoe** (parking lot, plain grey hoodie, on the phone): "Same parking lot. Plainest hoodie I own. If he doesn't come, I'm an idiot." → will he come?
+5. **Eli** (braking on his bike, laughing): "Nice hoodie. Did it come with the holes?" → her answer?
+6. **Zoe** (stepping up): "Can I buy you a coffee sometime? I don't date my boss. So I quit." → yes?
+7. **Eli** (grinning at the bike): "Only if you don't mind a bus pass. Or the back of a bike." → where to?
+8. **Zoe** (on the back of the bike): "Where are you taking me?" → where?
+9. **Leo** (courier, jumping aside): "Hey! Watch it, you two!" → where are they going?
+10. **Eli** (rooftop, string lights): "Here. Where I almost kissed you. No phones this time." → the kiss
+11. **Eli** (months later, mopping with Zoe): "Welcome back, Zoe. One rule: every Friday, we mop one floor. Together." → end
