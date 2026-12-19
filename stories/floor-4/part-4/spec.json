@@ -1,0 +1,133 @@
+{
+ "workdir": "<download folder for this part>",
+ "tts_python": "/opt/tts/bin/python",
+ "tts_model_dir": "/opt/kokoro",
+ "voice": "am_michael",
+ "speed": 0.95,
+ "pause": 1.0,
+ "captions": true,
+ "grade": true,
+ "music": "music.mp3",
+ "music_volume": 0.16,
+ "segments": [
+  {
+   "vo": "Room for one. And I didn't want to leave her.",
+   "shots": [
+    {
+     "file": "c00.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "The photo in my hand showed me. Dated tomorrow.",
+   "shots": [
+    {
+     "file": "c01.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Ruth stared at it for a long time. Then she laughed. A tired laugh.",
+   "shots": [
+    {
+     "file": "c02.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "It was never for anyone on this floor. It's for whoever gets out.",
+   "shots": [
+    {
+     "file": "c03.mp4"
+    }
+   ],
+   "voice": "bf_emma"
+  },
+  {
+   "vo": "I pressed the button into the wall. And the wall opened like a door.",
+   "shots": [
+    {
+     "file": "c04.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "An elevator. Room for one. Neither of us moved.",
+   "shots": [
+    {
+     "file": "c05.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Then Ruth put the package in my hands. And pushed me in.",
+   "shots": [
+    {
+     "file": "c06.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Deliver it for me. And Leo? Come back and find me.",
+   "shots": [
+    {
+     "file": "c07.mp4"
+    }
+   ],
+   "voice": "bf_emma"
+  },
+  {
+   "vo": "The doors closed on her smile.",
+   "shots": [
+    {
+     "file": "c08.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Lobby. Three forty-five. My hands were empty. The package was gone.",
+   "shots": [
+    {
+     "file": "c09.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Her flyer was still on the board. Someone had stamped it. Found.",
+   "shots": [
+    {
+     "file": "s10.png",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "vo": "I should have gone home. But the panel had a new button. Thirteen.",
+   "shots": [
+    {
+     "file": "c11.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "And somewhere up there, Ruth was waiting.",
+   "shots": [
+    {
+     "file": "c12.mp4"
+    }
+   ]
+  }
+ ],
+ "endcard": {
+  "logo": "branding/logo.png",
+  "lines": [],
+  "duration": 3.0
+ },
+ "voice_only_version": true,
+ "cover": {
+  "title": "Floor 4",
+  "part": 4,
+  "image": "c00.mp4",
+  "at": 3
+ }
+}

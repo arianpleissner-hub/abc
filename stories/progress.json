@@ -3,37 +3,47 @@
   {
    "slot": "A",
    "story": "floor-4",
-   "next_part": 4,
+   "next_part": null,
    "next_story": "plus-one",
-   "next_story_starts": "2026-12-20"
+   "next_story_starts": "2026-12-20",
+   "story_finished": true,
+   "next_story_on_hold": "2026-12-19: user wants only 3 stories from Sunday 2026-12-20 and will say which; do not start next_story until the user has chosen"
   },
   {
    "slot": "B",
    "story": "dead-air",
-   "next_part": 4,
+   "next_part": null,
    "next_story": "plain-hoodie",
-   "next_story_starts": "2026-12-20"
+   "next_story_starts": "2026-12-20",
+   "story_finished": true,
+   "next_story_on_hold": "2026-12-19: user wants only 3 stories from Sunday 2026-12-20 and will say which; do not start next_story until the user has chosen"
   },
   {
    "slot": "C",
    "story": "seen",
-   "next_part": 4,
+   "next_part": null,
    "next_story": "wet-paint",
-   "next_story_starts": "2026-12-20"
+   "next_story_starts": "2026-12-20",
+   "story_finished": true,
+   "next_story_on_hold": "2026-12-19: user wants only 3 stories from Sunday 2026-12-20 and will say which; do not start next_story until the user has chosen"
   },
   {
    "slot": "D",
    "story": "spoiled",
-   "next_part": 4,
+   "next_part": null,
    "next_story": "crowned",
-   "next_story_starts": "2026-12-20"
+   "next_story_starts": "2026-12-20",
+   "story_finished": true,
+   "next_story_on_hold": "2026-12-19: user wants only 3 stories from Sunday 2026-12-20 and will say which; do not start next_story until the user has chosen"
   },
   {
    "slot": "E",
    "story": "the-nine",
-   "next_part": 4,
+   "next_part": null,
    "next_story": "worth-a-million",
-   "next_story_starts": "2026-12-20"
+   "next_story_starts": "2026-12-20",
+   "story_finished": true,
+   "next_story_on_hold": "2026-12-19: user wants only 3 stories from Sunday 2026-12-20 and will say which; do not start next_story until the user has chosen"
   }
  ],
  "stories": {
@@ -43,10 +53,12 @@
    "parts_done": [
     1,
     2,
-    3
+    3,
+    4
    ],
    "script": "stories/floor-4/script.md",
-   "genre": "mystery"
+   "genre": "mystery",
+   "finished": "2026-12-19"
   },
   "dead-air": {
    "title": "Dead Air",
@@ -54,10 +66,12 @@
    "parts_done": [
     1,
     2,
-    3
+    3,
+    4
    ],
    "script": "stories/dead-air/script.md",
-   "genre": "supernatural mystery"
+   "genre": "supernatural mystery",
+   "finished": "2026-12-19"
   },
   "seen": {
    "title": "Seen",
@@ -65,10 +79,12 @@
    "parts_done": [
     1,
     2,
-    3
+    3,
+    4
    ],
    "script": "stories/seen/script.md",
-   "genre": "relationship drama"
+   "genre": "relationship drama",
+   "finished": "2026-12-19"
   },
   "spoiled": {
    "title": "Spoiled",
@@ -76,10 +92,12 @@
    "parts_done": [
     1,
     2,
-    3
+    3,
+    4
    ],
    "script": "stories/spoiled/script.md",
-   "genre": "fruit relationship drama"
+   "genre": "fruit relationship drama",
+   "finished": "2026-12-19"
   },
   "the-nine": {
    "title": "The Nine",
@@ -87,10 +105,12 @@
    "parts_done": [
     1,
     2,
-    3
+    3,
+    4
    ],
    "script": "stories/the-nine/script.md",
-   "genre": "banknote family drama"
+   "genre": "banknote family drama",
+   "finished": "2026-12-19"
   },
   "plus-one": {
    "title": "Plus One",
@@ -229,6 +249,41 @@
    "buffer_asset": "6b255b03ffe1c98335d3fc1e",
    "title": "No machine accepts a 9 euro note | The Nine (Part 3) #shorts",
    "description": "Rejected everywhere – until a girl at the bakery said: you look real to me. Then both dads showed up. Who would you pick? Part 4 tomorrow.\n\nAnimated family drama – made with AI tools (visuals and voice). The story is fictional; there is no 9 euro note.\n\n#storytime #familydrama #euro #animation"
+  },
+  {
+   "story": "floor-4",
+   "part": 4,
+   "buffer_asset": "6b264114443dbef9c09abb4e",
+   "title": "Only one of us could leave Floor 4 | Floor 4 (Final Part) #shorts",
+   "description": "Room for one. She pushed me in – and asked me to come back and find her. Would you have gone? Final part – a new story starts tomorrow.\n\nAnimated mystery series – made with AI tools (visuals and voice). The story is fictional.\n\n#mystery #lovestory #animation"
+  },
+  {
+   "story": "dead-air",
+   "part": 4,
+   "buffer_asset": "6b2641148802ed390b7e0150",
+   "title": "I signed off the cursed radio station | Dead Air (Final Part) #shorts",
+   "description": "I played his love song backwards and set him free. Somewhere, his wife was still listening. Then line 4 started blinking. Did she do the right thing? Final part – a new story starts tomorrow.\n\nAnimated mystery series – made with AI tools (visuals and voice). The story is fictional.\n\n#mystery #scarystories #lovestory #animation"
+  },
+  {
+   "story": "seen",
+   "part": 4,
+   "buffer_asset": "6b26429471214e902cea2583",
+   "title": "He proposed. I brought his wife. | Seen (Final Part) #shorts",
+   "description": "Two rings. One liar. And I left him on Seen. Too harsh? Final part – a new story starts tomorrow.\n\nAnimated drama series – made with AI tools (visuals and voice). The story is fictional.\n\n#storytime #relationships #drama #lovestory"
+  },
+  {
+   "story": "spoiled",
+   "part": 4,
+   "buffer_asset": "6b26445d443dbef9c09abdfd",
+   "title": "I chose neither of them | Spoiled (Final Part) #shorts",
+   "description": "Two boys. One ring. I chose me. Right call or huge mistake? Final part – a new story starts tomorrow.\n\nAnimated fruit drama – made with AI tools (visuals and voice). The story is fictional.\n\n#storytime #fruitdrama #drama"
+  },
+  {
+   "story": "the-nine",
+   "part": 4,
+   "buffer_asset": "6b26458216adc71f1b29ec16",
+   "title": "The 9 euro note that broke my family – and fixed it | The Nine (Final Part) #shorts",
+   "description": "Yesterday nobody took a nine. Today everybody wanted one – even the dad who left. Did Max choose the right dad? Final part – a new story starts tomorrow.\n\nAnimated family drama – made with AI tools (visuals and voice). The story is fictional; there is no 9 euro note.\n\n#storytime #familydrama #euro #animation"
   }
  ],
  "youtube_posted": [
@@ -307,6 +362,12 @@
   },
   "2026-12-18 afternoon: user asked to bring all stories to the same part, so Spoiled P3 and The Nine P3 were made extra and posted at ~17:05 (TikTok reminder with voice-only video, Instagram automatic with music). Both added to the YouTube queue. Tomorrow's run makes Part 4 (finale) of all five stories.",
   "2026-12-18 evening: the user sent 5 reference videos for the next stories. Written: plus-one (A), plain-hoodie (B), wet-paint (C), crowned (D), worth-a-million (E), each 4 parts, all start Sunday 2026-12-20 after the Part 4 finales on 2026-12-19. 24 character references (16 credits each) and 5 music tracks (80 each) made, ~780 credits; ids in each characters.json. TikTok covers with 'PART N' added (covers/, tools/make_cover.py).",
-  "2026-12-19 morning run: stopped before making anything. Buffer Instagram channel 'toon.episodes' is disconnected (lost authorization); Spoiled P3 and The Nine P3 Instagram posts of 2026-12-18 ~17:05 failed with an authorization error and are not live on Instagram. No parts made, nothing scheduled (not even the YouTube queue post). OpenArt balance 10,897. Part 4 finales of all five stories are still to do; the new stories start once the finales are done."
- ]
+  "2026-12-19 morning run: stopped before making anything. Buffer Instagram channel 'toon.episodes' is disconnected (lost authorization); Spoiled P3 and The Nine P3 Instagram posts of 2026-12-18 ~17:05 failed with an authorization error and are not live on Instagram. No parts made, nothing scheduled (not even the YouTube queue post). OpenArt balance 10,897. Part 4 finales of all five stories are still to do; the new stories start once the finales are done.",
+  "2026-12-19: after the morning stop, the user asked for the TikTok videos only. Made Part 4 (finale) of Floor 4, Dead Air, Seen, Spoiled and The Nine (66 stills + 2 redos, 62 clips + 1 redo, ~4,690 credits; 6,207 left). 5 TikTok reminders (voice-only, cover as last frame) at 12:00 Europe/Berlin. No Instagram (channel disconnected), no YouTube post today (user: TikTok only); all five finales added to the YouTube queue. All five stories are finished; the next stories wait for the user's choice of 3."
+ ],
+ "pending_user_decision": {
+  "since": "2026-12-19",
+  "what": "User (2026-12-19): from Sunday 2026-12-20 only 3 parts per day instead of 5; the user will say which stories. Until progress.json lists the chosen three, make no new parts and ask the user (notification).",
+  "instagram": "Instagram channel disconnected in Buffer since 2026-12-18; the user cannot reconnect it right now. Until it is reconnected: TikTok only (no Instagram posts)."
+ }
 }

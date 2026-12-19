@@ -1,0 +1,142 @@
+{
+ "workdir": "<download folder for this part>",
+ "tts_python": "/opt/tts/bin/python",
+ "tts_model_dir": "/opt/kokoro",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "pause": 1.0,
+ "captions": true,
+ "grade": true,
+ "music": "music.mp3",
+ "music_volume": 0.16,
+ "segments": [
+  {
+   "vo": "I played his love song backwards. The whole station screamed.",
+   "shots": [
+    {
+     "file": "c00.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "I pulled my hand back from the glass. And I grabbed the tape.",
+   "shots": [
+    {
+     "file": "c01.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "If the song brought him in, maybe it could let him out.",
+   "shots": [
+    {
+     "file": "c02.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Walter looked at me like nobody had ever done that for him.",
+   "shots": [
+    {
+     "file": "c03.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Then I did the one thing this station never let anyone do. I signed off.",
+   "shots": [
+    {
+     "file": "c04.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "This is KWLR, eighty-nine point three. Goodnight, Harrow Bay.",
+   "shots": [
+    {
+     "file": "c05.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Somewhere in Harrow Bay, an old woman turned up her radio. June. She'd been listening every night for forty-seven years.",
+   "shots": [
+    {
+     "file": "c06.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Walter walked out into the fog. Younger with every step. Like he finally knew where he was going.",
+   "shots": [
+    {
+     "file": "c07.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "The clock jumped to six.",
+   "shots": [
+    {
+     "file": "s08.png",
+     "move": "in"
+    }
+   ],
+   "tail": 0.35
+  },
+  {
+   "vo": "The sun came up. And the lighthouse was turning again.",
+   "shots": [
+    {
+     "file": "c09.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "The morning guy came in with his coffee. I told him everything.",
+   "shots": [
+    {
+     "file": "c10.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Mia... KWLR never had a night show. Who hired you?",
+   "shots": [
+    {
+     "file": "c11.mp4"
+    }
+   ],
+   "voice": "am_michael"
+  },
+  {
+   "vo": "I didn't have an answer. I looked down at the phone.",
+   "shots": [
+    {
+     "file": "c12.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Line four was blinking.",
+   "shots": [
+    {
+     "file": "c13.mp4"
+    }
+   ],
+   "tail": 0.25
+  }
+ ],
+ "endcard": {
+  "logo": "branding/logo.png",
+  "lines": [],
+  "duration": 3.0
+ },
+ "voice_only_version": true,
+ "cover": {
+  "title": "Dead Air",
+  "part": 4,
+  "image": "c00.mp4",
+  "at": 3
+ }
+}

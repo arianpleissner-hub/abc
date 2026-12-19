@@ -1,0 +1,158 @@
+{
+ "date": "2026-12-19",
+ "story": "dead-air",
+ "part": 4,
+ "finale": true,
+ "models": {
+  "stills": "byte-plus-seedream-5-5 1.5K 9:16 image2image",
+  "clips": "vivix-w1 image2video 1080p 9:16"
+ },
+ "openart": {
+  "project": "iNWxhQyKj6gU9n8D1ZBy",
+  "folder": "OdG3SWuM80CqCVY7t5QU",
+  "stills": {
+   "s00": {
+    "historyId": "WFVMsMz28bOj1zcnTOC9",
+    "resource": "P64rXVP0v24d5lvVpZJq"
+   },
+   "s01": {
+    "historyId": "sSsLypGnmPln75GvnBNX",
+    "resource": "muVT9aHDmaFomwXGemn5"
+   },
+   "s02": {
+    "historyId": "czmlus1o6WoxGHghnFyb",
+    "resource": "ucBDZBaWATrkASfC1pNJ"
+   },
+   "s03": {
+    "historyId": "txqVzls8EmsYPvtKD1jm",
+    "resource": "Y7L87ZmcfH0Hz9vphIV4"
+   },
+   "s04": {
+    "historyId": "h7yClp2CKT4NkIOTOEB0",
+    "resource": "70OLLrw0gBJxXoUlxdJz"
+   },
+   "s05": {
+    "historyId": "o4sMCcyjjV28x2DA4xjG",
+    "resource": "A4nlmz2KtCWqdGZqTfLf"
+   },
+   "s06": {
+    "historyId": "k2qYroCfieEkjMpOcX8N",
+    "resource": "Jffbv4ZX6teTlYRBM4xQ"
+   },
+   "s07": {
+    "historyId": "5JRLESl1C8Tp8ZYujlod",
+    "resource": "5Ps60lLKWwCKtOqtZ7bk"
+   },
+   "s08": {
+    "historyId": "HynU3BAlh88hFt7hK8nb",
+    "resource": "quyMYcsuX4sD0UtRm4cb"
+   },
+   "s09": {
+    "historyId": "k6lPbp1kfd47E5htN5FG",
+    "resource": "xLvV29xDxlNAknklJT9k"
+   },
+   "s10": {
+    "historyId": "PrGf0He91i6JOMwNip9y",
+    "resource": "tOzbExEofxCQBNoujnME"
+   },
+   "s11": {
+    "historyId": "M4PH8UefzZcSTdyV9cef",
+    "resource": "0wERIl1eNlKie1LwpQ57"
+   },
+   "s12": {
+    "historyId": "fss6badyg2CXlaRpBa8E",
+    "resource": "iALrrQO0g3Nfe01uYRPI"
+   },
+   "s13": {
+    "historyId": "V6uYbfFJdkRuyYoHXYyI",
+    "resource": "hw7C6mADyweOhImWRQqv"
+   }
+  },
+  "clips": {
+   "c00": {
+    "historyId": "Vx8dh71MGHFCuUxu6hLz",
+    "resource": "U5nSBk9Zw18vYSSk1xqj",
+    "duration": 5
+   },
+   "c01": {
+    "historyId": "vckepuDoLKCpCXFg0B2r",
+    "resource": "ogIxoNaWRQ40gfUKeUFc",
+    "duration": 5
+   },
+   "c02": {
+    "historyId": "E2O9UZNcHiYxLMVcl7KH",
+    "resource": "0KHZEsG9WkdPKocnbZPx",
+    "duration": 5
+   },
+   "c03": {
+    "historyId": "wzBH4weDu6vwR7dVI5bp",
+    "resource": "lRtE1ln3E51nIx7ji7G3",
+    "duration": 5
+   },
+   "c04": {
+    "historyId": "bf2OORrhBHHyVaOhzEcQ",
+    "resource": "tO9oNSXrvtMOvgIEguAg",
+    "duration": 6
+   },
+   "c05": {
+    "historyId": "OdxjZ7MmdxxWdCiw3S1x",
+    "resource": "KWnw1YZLuSjsVyMmZdlt",
+    "duration": 6
+   },
+   "c06": {
+    "historyId": "HLxC1AyZ3Hh3jfKhXU6Z",
+    "resource": "VcMBVo9wGtr2VMQQliwf",
+    "duration": 9
+   },
+   "c07": {
+    "historyId": "UY5XTVezTKatoGtlrgb5",
+    "resource": "lsCRCZN3d0SVGngXJ0Ic",
+    "duration": 7
+   },
+   "c09": {
+    "historyId": "NYPZhKp6gRsfPn7cSd3u",
+    "resource": "8E4rSX9743rnqU6t5d2a",
+    "duration": 5
+   },
+   "c10": {
+    "historyId": "XzCG3EZe6yd8zrp3IzOg",
+    "resource": "YwkKXvJF0IAa6tw1E6Y2",
+    "duration": 5
+   },
+   "c11": {
+    "historyId": "PEDOwDTjO83UT3Pmu0JV",
+    "resource": "sKFk2zajrMd4Wnqd4Mx5",
+    "duration": 6
+   },
+   "c12": {
+    "historyId": "JCiPaFzCduwFRmjWcGAE",
+    "resource": "fbBgUYHl76l9OGs5wpfh",
+    "duration": 5
+   },
+   "c13": {
+    "historyId": "xi9dwgm2IdUHUWw4aDcx",
+    "resource": "vRietXKYJSIhMOf6Jdjj",
+    "duration": 5
+   }
+  }
+ },
+ "music": "characters.json music URL (re-downloaded, no new credits)",
+ "credits_used": {
+  "stills": 224,
+  "clip_seconds": 74,
+  "clips": 740,
+  "total": 964
+ },
+ "durations": {
+  "full_mp4": 70.7,
+  "voice_only_mp4": 71.2
+ },
+ "known_issues": [
+  "The red ON AIR sign is visible in some shots (part of the station's look, as in earlier parts)."
+ ],
+ "buffer_asset": "6b2641148802ed390b7e0150",
+ "tiktok_voice_only_asset": "6b26411471214e902cea2444",
+ "tiktok_post": "6b264494d0c4ec9f2a49f4ab (reminder, 2026-12-19 12:00 Europe/Berlin)",
+ "instagram_post": "none – Instagram channel disconnected in Buffer; user asked for TikTok only today",
+ "youtube": "queued (no YouTube post on 2026-12-19, user asked for TikTok only)"
+}

@@ -1,0 +1,126 @@
+{
+ "workdir": "<download folder for this part>",
+ "tts_python": "/opt/tts/bin/python",
+ "tts_model_dir": "/opt/kokoro",
+ "voice": "am_echo",
+ "speed": 1.0,
+ "pause": 1.0,
+ "captions": true,
+ "grade": true,
+ "music": "music.mp3",
+ "music_volume": 0.16,
+ "segments": [
+  {
+   "vo": "Yesterday, nobody took a nine. Today, everybody wanted one.",
+   "shots": [
+    {
+     "file": "c00.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Breaking news. The new euro series is here. And the first nine euro notes are already in circulation.",
+   "shots": [
+    {
+     "file": "c01.mp4"
+    }
+   ],
+   "voice": "bm_george"
+  },
+  {
+   "vo": "In one minute I went from fake to famous. Collectors. Cameras. Magnifying glasses.",
+   "shots": [
+    {
+     "file": "c02.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Make way! That's my son! I always said he was special!",
+   "shots": [
+    {
+     "file": "c03.mp4"
+    }
+   ],
+   "voice": "am_eric"
+  },
+  {
+   "vo": "Funny. Yesterday he wanted me in his wallet. Today he wanted me on his wall.",
+   "shots": [
+    {
+     "file": "c04.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "I walked past him. Through the rain. To the man still holding my baby photo.",
+   "shots": [
+    {
+     "file": "c05.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "I don't care what you're worth, son. Five plus five was never the point.",
+   "shots": [
+    {
+     "file": "c06.mp4"
+    }
+   ],
+   "voice": "am_onyx"
+  },
+  {
+   "vo": "Then he hugged me. Paper crumpled. Neither of us cared.",
+   "shots": [
+    {
+     "file": "c07.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "My boys. Come inside, both of you. You're soaking wet.",
+   "shots": [
+    {
+     "file": "c08.mp4"
+    }
+   ],
+   "voice": "af_kore"
+  },
+  {
+   "vo": "Across the street, Lena waved from the bakery window. Tomorrow, I'm buying her a pretzel.",
+   "shots": [
+    {
+     "file": "c09.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "That night we had dinner together again. All three of us.",
+   "shots": [
+    {
+     "file": "c10.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Next door, Rudi was packing. Turns out, a nine is worth more than a ten.",
+   "shots": [
+    {
+     "file": "c11.mp4"
+    }
+   ]
+  }
+ ],
+ "endcard": {
+  "logo": "branding/logo.png",
+  "lines": [],
+  "duration": 3.0
+ },
+ "voice_only_version": true,
+ "cover": {
+  "title": "The Nine",
+  "part": 4,
+  "image": "c00.mp4",
+  "at": 3
+ }
+}

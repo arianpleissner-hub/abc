@@ -1,0 +1,156 @@
+{
+ "date": "2026-12-19",
+ "story": "seen",
+ "part": 4,
+ "finale": true,
+ "models": {
+  "stills": "byte-plus-seedream-5-5 1.5K 9:16 image2image",
+  "clips": "vivix-w1 image2video 1080p 9:16"
+ },
+ "openart": {
+  "project": "iNWxhQyKj6gU9n8D1ZBy",
+  "folder": "OdG3SWuM80CqCVY7t5QU",
+  "stills": {
+   "s00": {
+    "historyId": "Pwfq4Dua6SFBPmrPDxmz",
+    "resource": "85A30yVIX7LPHA7yCABv"
+   },
+   "s01": {
+    "historyId": "zeBFDscwUlHi0Sg8khle",
+    "resource": "TqyHsPKWQQQPstimBXT2"
+   },
+   "s02": {
+    "historyId": "D2e1uTcdGEGwGXP5tXC7",
+    "resource": "bmA5BTVb35UHDUnzQmz8"
+   },
+   "s03": {
+    "historyId": "9r10OdI5EGjeaHbWSj4q",
+    "resource": "55GnbZrguUNJb4yVNCR6"
+   },
+   "s04": {
+    "historyId": "MkftcVLVx3GeLQveCYL9",
+    "resource": "zgkPc7zqdzrUbwuqV1zu"
+   },
+   "s05": {
+    "historyId": "ts5SmdmqFZ1TiimGRTF0",
+    "resource": "Z9RxctWRlHfdofcvPa63"
+   },
+   "s06": {
+    "historyId": "WtcSVkWb3gvlshxiRiHf",
+    "resource": "Tg4v76LoIn0EFPKFnFkk"
+   },
+   "s07": {
+    "historyId": "30Rq094HJsTQPqAHJ34r",
+    "resource": "nuv0kJesVr0hD3xGZBJ6"
+   },
+   "s08": {
+    "historyId": "CzZgQFrPq2yQ3RicLkXO",
+    "resource": "MahID2zIKktXBYwgilO2"
+   },
+   "s09": {
+    "historyId": "Z3nyeqGWpPq8parkNLST",
+    "resource": "Iu5z2gIaQHC4NF71ZnJN"
+   },
+   "s10": {
+    "historyId": "nowZsjzfybpoILRlLbCr",
+    "resource": "oLCxsXb4O4p2VIFnXxpa"
+   },
+   "s11": {
+    "historyId": "9zFbMW1IQP3VsoI7UjyQ",
+    "resource": "kaifeTN0pHN9FZevhCFA"
+   },
+   "s12": {
+    "historyId": "3i2VRjUKaXzfyhU5zH8M",
+    "resource": "Aofm3KBSHmWwdSClS1av"
+   },
+   "s13": {
+    "historyId": "TUDnW5fa2utXWArCtrz9",
+    "resource": "zduDJb6ByIJkWPm0Km6I"
+   }
+  },
+  "clips": {
+   "c00": {
+    "historyId": "LXZ9h7JqmzMywk2aHaJw",
+    "resource": "bZeFCi9OH0koORot2CtZ",
+    "duration": 5
+   },
+   "c01": {
+    "historyId": "f1OGLMB88WuxI1TCLHd5",
+    "resource": "wqbkyp8wUPEWzfQvUCj5",
+    "duration": 7
+   },
+   "c03": {
+    "historyId": "jjlRiDQxnypHndx2jdkA",
+    "resource": "iit4csuMWTtWuyCKSnb4",
+    "duration": 6
+   },
+   "c04": {
+    "historyId": "CzRZEiOksC2NYm5QWRnM",
+    "resource": "tHIezXLyBI8GpZfKvNs4",
+    "duration": 5
+   },
+   "c05": {
+    "historyId": "TxhWK78Ya1ChluicYviB",
+    "resource": "n7kjiKNNnzquHqfRzk6z",
+    "duration": 6
+   },
+   "c06": {
+    "historyId": "4hqOtbr6ZjRo7wLK8nMj",
+    "resource": "eIPaCnjqxhWIjdKZyAK2",
+    "duration": 5
+   },
+   "c07": {
+    "historyId": "ybP36ATYTa3nLI1U3aET",
+    "resource": "8vcCjufHYBqvmC98dHr9",
+    "duration": 5
+   },
+   "c08": {
+    "historyId": "a72OhNM7sqOYimb0un6k",
+    "resource": "CRX7bHDMqnzhyI3u8bbN",
+    "duration": 5
+   },
+   "c09": {
+    "historyId": "NTyvMMuv3nLuCzG1pJTU",
+    "resource": "fmvB622u129tYuO3wkiM",
+    "duration": 6
+   },
+   "c10": {
+    "historyId": "e6KduqbHkRMc348kIHw7",
+    "resource": "YXZQPSJ84Yd4SmSZzqwY",
+    "duration": 6
+   },
+   "c11": {
+    "historyId": "Ui4XsOGuynZYqkC7AZQB",
+    "resource": "moPIiXroIAk9qnfqNASo",
+    "duration": 5
+   },
+   "c12": {
+    "historyId": "S8RvjQTKGe0G1ZmNGsnc",
+    "resource": "VZUEmQwrZ9KqhsP8CFKK",
+    "duration": 5
+   },
+   "c13": {
+    "historyId": "T8ZQ8HrC2yjQMVsLohzE",
+    "resource": "sVuO5tSmO3Ht3OwRVAV4",
+    "duration": 5
+   }
+  }
+ },
+ "music": "characters.json music URL (re-downloaded, no new credits)",
+ "credits_used": {
+  "stills": 224,
+  "clip_seconds": 71,
+  "clips": 710,
+  "total": 934
+ },
+ "durations": {
+  "full_mp4": 67.2,
+  "voice_only_mp4": 67.7
+ },
+ "known_issues": [],
+ "buffer_asset": "6b26429471214e902cea2583",
+ "tiktok_voice_only_asset": "6b26429416adc71f1b29e9a0",
+ "tiktok_post": "6b264494a35e6e409daffd94 (reminder, 2026-12-19 12:00 Europe/Berlin)",
+ "instagram_post": "none – Instagram channel disconnected in Buffer; user asked for TikTok only today",
+ "youtube": "queued (no YouTube post on 2026-12-19, user asked for TikTok only)"
+}

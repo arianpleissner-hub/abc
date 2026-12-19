@@ -1,0 +1,150 @@
+{
+ "date": "2026-12-19",
+ "story": "spoiled",
+ "part": 4,
+ "finale": true,
+ "models": {
+  "stills": "byte-plus-seedream-5-5 1.5K 9:16 image2image",
+  "clips": "vivix-w1 image2video 1080p 9:16"
+ },
+ "openart": {
+  "project": "iNWxhQyKj6gU9n8D1ZBy",
+  "folder": "OdG3SWuM80CqCVY7t5QU",
+  "stills": {
+   "s00": {
+    "historyId": "7NWgRvbsyJZiHuZn2fBh",
+    "resource": "RYCrU6uTwA8vd68VcpMx"
+   },
+   "s01": {
+    "historyId": "p3X4OdHLQl4xMFiyKkJd",
+    "resource": "KyJpsMxp3E1XdRveL5Da"
+   },
+   "s02": {
+    "historyId": "A2XNlLzS2KAGF4cr2S4i",
+    "resource": "wfNRkeONAK5d4hzpbfP5"
+   },
+   "s03": {
+    "historyId": "eXI2CEIdAJNj2bORTcQl",
+    "resource": "esElLhb2JBJxGv2F6Qeg"
+   },
+   "s04": {
+    "historyId": "V9jI8t5bhRNXs4Ng67x9",
+    "resource": "8cuNLGQiCWThnp7Sl5fP"
+   },
+   "s05": {
+    "historyId": "0tw18ExmT7MbQ7frWURr",
+    "resource": "nQX3ATBSYdmnC9ZkFpJZ"
+   },
+   "s06": {
+    "historyId": "oLeEzn6l4famMxnjhwb1",
+    "resource": "HSVo6le2Vd3fw3Dg33Md"
+   },
+   "s07": {
+    "historyId": "G6KlbHFCzKomC6ppJSF5",
+    "resource": "OaLEvky67B2sRyJl46b4"
+   },
+   "s08": {
+    "historyId": "2avG20ZP7ZZe8B4NHtkN",
+    "resource": "Xf72EvSqKpTjsGXPBlG6"
+   },
+   "s09": {
+    "historyId": "42TwN6Yyax10I1vEkNnD",
+    "resource": "ChobN9VkjhG5SQRVIo3H"
+   },
+   "s10": {
+    "historyId": "97fFt1zs7i7dbxutS3V5",
+    "resource": "8QTWnqLk1KqvBEdDja0K"
+   },
+   "s11": {
+    "historyId": "Eai99K9oi1oFxKbSz1T4",
+    "resource": "XFRwES4x1SEnIAqURcWN"
+   },
+   "s12": {
+    "historyId": "MSvvpuMPzi4ojGGqijpM",
+    "resource": "pLFuiJ8Fo0oZq22fosT2"
+   }
+  },
+  "clips": {
+   "c00": {
+    "historyId": "eRPig9LcONqBqG87QSuR",
+    "resource": "dTpjAZX9Jm8HII6NV2yr",
+    "duration": 5
+   },
+   "c01": {
+    "historyId": "dkJyiBeOA5xwj6y8uGhq",
+    "resource": "fvOHj15G4gVvkYyW27du",
+    "duration": 5
+   },
+   "c02": {
+    "historyId": "k37yAp8KkeBpDsC9uz0l",
+    "resource": "eoy8XZdnMCCO1s0zLJeb",
+    "duration": 5
+   },
+   "c03": {
+    "historyId": "4ga7llHi9KUT9jF9Btp2",
+    "resource": "UmZUl17V2uaS5rYgw4SJ",
+    "duration": 5
+   },
+   "c04": {
+    "historyId": "W2EK9t4tYgP8tcPLemXW",
+    "resource": "F66phbBKMzDpxsLmlFze",
+    "duration": 5
+   },
+   "c05": {
+    "historyId": "UVIeLfN8wmM9uNvPXVgY",
+    "resource": "aRotGC07MAYrXFQLndcC",
+    "duration": 5
+   },
+   "c06": {
+    "historyId": "qS5aXQa6W5jfTTh66P6z",
+    "resource": "g0t94DXj9ozoNIwej4d5",
+    "duration": 5
+   },
+   "c07": {
+    "historyId": "3DHAwqEfuGEASK2Nf89x",
+    "resource": "HU7VaOwhabtfTWowrpc0",
+    "duration": 5
+   },
+   "c08": {
+    "historyId": "nskTc8ZmUIKcLzUh78GL",
+    "resource": "qmx57VhUPwBJBicyUXeR",
+    "duration": 5
+   },
+   "c09": {
+    "historyId": "W0Blmi7Ot6YXTkeLXw4V",
+    "resource": "ZkHl9tO8uYCNlg1IVH95",
+    "duration": 7
+   },
+   "c10": {
+    "historyId": "WO44yKCbYjvVJTxusvNx",
+    "resource": "AB06NOpce6b7icQwJRGt",
+    "duration": 5
+   },
+   "c12": {
+    "historyId": "zIKuN5nwonW2wyKJGNel",
+    "resource": "KKDGE0rFsVsmmmEpzBgB",
+    "duration": 5
+   }
+  }
+ },
+ "music": "characters.json music URL (re-downloaded, no new credits)",
+ "credits_used": {
+  "stills": 208,
+  "clip_seconds": 62,
+  "clips": 620,
+  "total": 828
+ },
+ "durations": {
+  "full_mp4": 64.6,
+  "voice_only_mp4": 65.1
+ },
+ "known_issues": [
+  "Benji shows a small beard in close-ups (as the model draws him).",
+  "Mango has no saved reference (one-off character)."
+ ],
+ "buffer_asset": "6b26445d443dbef9c09abdfd",
+ "tiktok_voice_only_asset": "6b26445c269aecb79897f050",
+ "tiktok_post": "6b264495b69b913abbb2a5ac (reminder, 2026-12-19 12:00 Europe/Berlin)",
+ "instagram_post": "none – Instagram channel disconnected in Buffer; user asked for TikTok only today",
+ "youtube": "queued (no YouTube post on 2026-12-19, user asked for TikTok only)"
+}

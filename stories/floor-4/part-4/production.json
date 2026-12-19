@@ -1,0 +1,155 @@
+{
+ "date": "2026-12-19",
+ "story": "floor-4",
+ "part": 4,
+ "finale": true,
+ "models": {
+  "stills": "byte-plus-seedream-5-5 1.5K 9:16 image2image",
+  "clips": "vivix-w1 image2video 1080p 9:16"
+ },
+ "openart": {
+  "project": "iNWxhQyKj6gU9n8D1ZBy",
+  "folder": "OdG3SWuM80CqCVY7t5QU",
+  "stills": {
+   "s00": {
+    "historyId": "bTBWJeF71R8uKe2vry3Z",
+    "resource": "1oaaekqgpwas0BOx5EA2"
+   },
+   "s01": {
+    "historyId": "wnaaCnfvVQ6s3mhsSSNd",
+    "resource": "T33pCWEeZHdOBewWkW1P"
+   },
+   "s02": {
+    "historyId": "XoqQth0YxFADOuohsS8K",
+    "resource": "x5hxrguxi8j20BXOrnPz"
+   },
+   "s03": {
+    "historyId": "2Ex5sa5W4B8gkOH7B8CH",
+    "resource": "S1cDJWFMJ7ycPYqrLVOj"
+   },
+   "s04": {
+    "historyId": "htcpfW1C7N6VzViDlZcj",
+    "resource": "UARyyw9ulbta3ODckMw0"
+   },
+   "s05": {
+    "historyId": "ktIe0sIBQ3QWECwZ64YO",
+    "resource": "AwiONO6ung40yIuPZfYz"
+   },
+   "s06": {
+    "historyId": "U9ziC7DGtPG4Yqw1gZC1",
+    "resource": "BJFMJoqUfjCs8ma9wZwi"
+   },
+   "s07": {
+    "historyId": "NBmOeBwEiBt2ouANWJiA",
+    "resource": "PHXtzbM61EeXSSZNEnT3"
+   },
+   "s08": {
+    "historyId": "Z6dktjNqQiqvqZxONHUS",
+    "resource": "v2QxNC0bClroDshPmcvz"
+   },
+   "s09": {
+    "historyId": "wB344YeAfvjKfDCWmws8",
+    "resource": "M2uHpJzLAgeGe77FaCo4"
+   },
+   "s10": {
+    "historyId": "mqaHDvMUilEL8hQtHyDy",
+    "resource": "IY2UhpGuZDoAM6WgJf1T"
+   },
+   "s11": {
+    "historyId": "uPy4Mhn1VtK3npeZGbd5",
+    "resource": "4gE98y3TquojwahYI80E"
+   },
+   "s12": {
+    "historyId": "x0BYk3HjIwIsZWT2j7X5",
+    "resource": "lbzSoN6yC8zcjppeykXP"
+   }
+  },
+  "clips": {
+   "c00": {
+    "historyId": "OMelYhXvO6cUstyahV60",
+    "resource": "Cpq9mwbLofSnNBpjGN62",
+    "duration": 5
+   },
+   "c01": {
+    "historyId": "za4OXrphsU4r1P1FaMj8",
+    "resource": "oVwaTgYZiyAeZmrEwcau",
+    "duration": 5
+   },
+   "c02": {
+    "historyId": "s41bZp4zKUuEzMYOPUkk",
+    "resource": "2p6r6NgkfkfRDZJMdp4t",
+    "duration": 6
+   },
+   "c03": {
+    "historyId": "QtCgEUJc8zqrwMi4XB71",
+    "resource": "fukQZuU5x3iEVIIu1rsv",
+    "duration": 5
+   },
+   "c04": {
+    "historyId": "pwoQXxWeavPq5kRa72au",
+    "resource": "YpXwfYFguu0ErG3t3PBH",
+    "duration": 6
+   },
+   "c05": {
+    "historyId": "nanwQeLSgrgdWTUGxH3l",
+    "resource": "sa7LZlsuHOTyKZgKFqTi",
+    "duration": 5
+   },
+   "c06": {
+    "historyId": "7bmdewyou65H1CufOOAR",
+    "resource": "JaEQ5AnxVn1l8vcDoZgz",
+    "duration": 5
+   },
+   "c07": {
+    "historyId": "33pXpqkZS8MHJmlcmYFs",
+    "resource": "6LkSpcnhwpX3C0e0BLGe",
+    "duration": 5
+   },
+   "c08": {
+    "historyId": "GzTVhnB277laKAfSSTrx",
+    "resource": "t66s5iRhA8CyzYsCJyeO",
+    "duration": 5
+   },
+   "c11": {
+    "historyId": "Koo6tDNyrT58C1sSN5S7",
+    "resource": "Ai99w7orNOjTU8x03Rkb",
+    "duration": 6
+   },
+   "c12": {
+    "historyId": "XAIh4YTZG1CU8LQWF2S1",
+    "resource": "lUcF1ULfcyYxwyqwIXYc",
+    "duration": 5
+   },
+   "c09": {
+    "historyId": "p0NgtHjNyH3rGgRsZU3l",
+    "resource": "kzZz1jzTuuIrOsKvzDIy",
+    "duration": 7
+   }
+  },
+  "replaced": {
+   "s09": "604fVbHWu1UF7lejixwb",
+   "s10": "aCEiy67wpYHVOAEPfxDB",
+   "c09": "FNOWbSfxDf8UE47KiniK",
+   "reason": "s09 Leo looked like a different, younger man; s10 flyer had garbled lettering"
+  }
+ },
+ "music": "characters.json music URL (re-downloaded, no new credits)",
+ "credits_used": {
+  "stills": 240,
+  "clip_seconds": 72,
+  "clips": 720,
+  "total": 960
+ },
+ "durations": {
+  "full_mp4": 65.4,
+  "voice_only_mp4": 65.9
+ },
+ "known_issues": [
+  "s09 (Leo looked like a different, younger man) and s10 (missing-person flyer with garbled lettering) were made again; the flyer shot is now a photo with a plain red star stamp, no lettering. Old c09 clip replaced."
+ ],
+ "buffer_asset": "6b264114443dbef9c09abb4e",
+ "tiktok_voice_only_asset": "6b2641148802ed390b7e014f",
+ "tiktok_post": "6b26448c26775268ff3b0289 (reminder, 2026-12-19 12:00 Europe/Berlin)",
+ "instagram_post": "none – Instagram channel disconnected in Buffer; user asked for TikTok only today",
+ "youtube": "queued (no YouTube post on 2026-12-19, user asked for TikTok only)"
+}

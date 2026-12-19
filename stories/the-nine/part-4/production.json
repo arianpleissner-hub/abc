@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-19",
+ "story": "the-nine",
+ "part": 4,
+ "finale": true,
+ "models": {
+  "stills": "byte-plus-seedream-5-5 1.5K 9:16 image2image",
+  "clips": "vivix-w1 image2video 1080p 9:16"
+ },
+ "openart": {
+  "project": "iNWxhQyKj6gU9n8D1ZBy",
+  "folder": "OdG3SWuM80CqCVY7t5QU",
+  "stills": {
+   "s00": {
+    "historyId": "HykXi9rOmuZnDdk7IGuh",
+    "resource": "ntWQJHU0dSzHC5AJ8209"
+   },
+   "s01": {
+    "historyId": "dRQUox4Dnj7ZKetaDGFp",
+    "resource": "9uXPqp4ygff6Z8tb2Xq2"
+   },
+   "s02": {
+    "historyId": "c5gDotOiqpGb7FUw8C3e",
+    "resource": "n94IZ8bjpbuHluxkwcxC"
+   },
+   "s03": {
+    "historyId": "06jy82SaDSahSwzWH918",
+    "resource": "xN7ZGroClq25bLwQDUw8"
+   },
+   "s04": {
+    "historyId": "mcHwnn8LeSM5jo5n4gUq",
+    "resource": "3hAjIwLjOmR2VJKdvCOO"
+   },
+   "s05": {
+    "historyId": "lavHf0ygMJy4btiBOHgD",
+    "resource": "f27NQfELpDnMqRCBlhLd"
+   },
+   "s06": {
+    "historyId": "uNM2EBdY8Au35YJyosvQ",
+    "resource": "rXWouGEEZbgf2AwrYoyA"
+   },
+   "s07": {
+    "historyId": "9ffvvo3b59ydAGb3EqFl",
+    "resource": "pQUrttHdnX7czWem1J5Y"
+   },
+   "s08": {
+    "historyId": "Bw8d8amgjCBgZ4yr8V42",
+    "resource": "NwRcEIjpVbTxTJDKy50g"
+   },
+   "s09": {
+    "historyId": "mJULPWamiIVAnxnbOyoO",
+    "resource": "o2KYJifMyt6EG2dzsYl4"
+   },
+   "s10": {
+    "historyId": "zJmwam8W5mSdtGA2Wcxa",
+    "resource": "ifKaSc3QfY3tmXT4DZhg"
+   },
+   "s11": {
+    "historyId": "hcHSWPUQOwSllVjA6WxP",
+    "resource": "X6w5bS3pZ7BfGUV3W6jt"
+   }
+  },
+  "clips": {
+   "c00": {
+    "historyId": "Umgm0OE4LE4E9uTD27xP",
+    "resource": "lbEEqjQLBn3jdyO99uNK",
+    "duration": 6
+   },
+   "c01": {
+    "historyId": "rV0nAf49dXp4MJGTnK2s",
+    "resource": "v4DvGuzQitQtI8ExrMyl",
+    "duration": 8
+   },
+   "c02": {
+    "historyId": "lqs8QYLZwSLv52jF9pHR",
+    "resource": "Y0aCiAgm8Or1pydSH8ka",
+    "duration": 7
+   },
+   "c03": {
+    "historyId": "5Fc5iGOLrbMUMsNZwFLY",
+    "resource": "mDNbuGPvjgJvudjhA06X",
+    "duration": 5
+   },
+   "c04": {
+    "historyId": "a24JB1S3zxtwrjXJEGT1",
+    "resource": "ySQZP8YPP5zcCwy2wGTT",
+    "duration": 6
+   },
+   "c05": {
+    "historyId": "uXMf0eLY6h0yibwJumI9",
+    "resource": "iL6LWD2HTj2QJlFksW53",
+    "duration": 6
+   },
+   "c06": {
+    "historyId": "u25BVqNHRSJUC6lIL8VO",
+    "resource": "yogDFZKSukhTdOgCK2LT",
+    "duration": 6
+   },
+   "c07": {
+    "historyId": "G1h438tQJQU8Ee5HPyTw",
+    "resource": "UwSYIwZcVrdiAVDvcvKK",
+    "duration": 5
+   },
+   "c08": {
+    "historyId": "YTarPcIJm8jep5sH36ux",
+    "resource": "OEXLMSnbUTHlN1iQMA66",
+    "duration": 5
+   },
+   "c09": {
+    "historyId": "gMJmj3fGdOPRMOIX203B",
+    "resource": "0RxXAD7XB6Eo1mY5AdeM",
+    "duration": 7
+   },
+   "c10": {
+    "historyId": "KjzSYb0ZpzxSYnLD6eNw",
+    "resource": "dg8p7ITjS1GXWwBX2OuJ",
+    "duration": 5
+   },
+   "c11": {
+    "historyId": "Qg2ygv378hjwxgbKNLqy",
+    "resource": "zbuILuTqsIIFAo502CJf",
+    "duration": 6
+   }
+  }
+ },
+ "music": "characters.json music URL (re-downloaded, no new credits)",
+ "credits_used": {
+  "stills": 192,
+  "clip_seconds": 72,
+  "clips": 720,
+  "total": 912
+ },
+ "durations": {
+  "full_mp4": 70.4,
+  "voice_only_mp4": 70.9
+ },
+ "known_issues": [
+  "Banknote heads show their numbers and a small 'EURO' print (part of the design)."
+ ],
+ "buffer_asset": "6b26458216adc71f1b29ec16",
+ "tiktok_voice_only_asset": "6b2645818802ed390b7e0502",
+ "tiktok_post": "6b26458f26775268ff3b587b (reminder, 2026-12-19 12:00 Europe/Berlin)",
+ "instagram_post": "none – Instagram channel disconnected in Buffer; user asked for TikTok only today",
+ "youtube": "queued (no YouTube post on 2026-12-19, user asked for TikTok only)"
+}

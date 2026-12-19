@@ -1,0 +1,142 @@
+{
+ "workdir": "<download folder for this part>",
+ "tts_python": "/opt/tts/bin/python",
+ "tts_model_dir": "/opt/kokoro",
+ "voice": "af_bella",
+ "speed": 1.0,
+ "pause": 1.0,
+ "captions": true,
+ "grade": true,
+ "music": "music.mp3",
+ "music_volume": 0.16,
+ "segments": [
+  {
+   "vo": "He planned a proposal. I brought his wife.",
+   "shots": [
+    {
+     "file": "c00.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "That evening Noah sent me one message. Please come. Eight PM. Our table.",
+   "shots": [
+    {
+     "file": "c01.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "He thought I would come alone.",
+   "shots": [
+    {
+     "file": "s02.png",
+     "move": "in"
+    }
+   ],
+   "tail": 0.35
+  },
+  {
+   "vo": "I didn't. Julia walked in right behind me. And Noah's face said everything.",
+   "shots": [
+    {
+     "file": "c03.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "I opened the ring box. It was beautiful. It was also a lie.",
+   "shots": [
+    {
+     "file": "c04.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Julia put her wedding ring right next to it. Two rings. One man.",
+   "shots": [
+    {
+     "file": "c05.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Ava. Look at me. It was always you.",
+   "shots": [
+    {
+     "file": "c06.mp4"
+    }
+   ],
+   "voice": "am_liam"
+  },
+  {
+   "vo": "Then you should have told her that. Two years ago.",
+   "shots": [
+    {
+     "file": "c07.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "Then Jade showed up. And dropped his second phone into his wine.",
+   "shots": [
+    {
+     "file": "c08.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "The whole restaurant was watching. For once, he had nothing to say.",
+   "shots": [
+    {
+     "file": "c09.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "We walked out together. Three strangers to him. Friends to each other.",
+   "shots": [
+    {
+     "file": "c10.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "He kept both rings.",
+   "shots": [
+    {
+     "file": "c11.mp4"
+    }
+   ],
+   "tail": 0.45
+  },
+  {
+   "vo": "In the taxi my phone lit up. Please. Can we talk?",
+   "shots": [
+    {
+     "file": "c12.mp4"
+    }
+   ]
+  },
+  {
+   "vo": "I read it. I let him see that I read it. And I never answered.",
+   "shots": [
+    {
+     "file": "c13.mp4"
+    }
+   ]
+  }
+ ],
+ "endcard": {
+  "logo": "branding/logo.png",
+  "lines": [],
+  "duration": 3.0
+ },
+ "voice_only_version": true,
+ "cover": {
+  "title": "Seen",
+  "part": 4,
+  "image": "c00.mp4",
+  "at": 3
+ }
+}
