@@ -146,13 +146,6 @@
  "youtube_queue": [
   {
    "story": "dead-air",
-   "part": 1,
-   "buffer_asset": "6b22906b31d82408167144f1",
-   "title": "A dead phone line called my radio show at 2 AM | Dead Air (Part 1) #shorts",
-   "description": "The caller knew things nobody could know. Part 2 tomorrow.\n\nAnimated mystery series – made with AI tools (visuals and voice). The story is fictional.\n\n#mystery #scarystories #animation"
-  },
-  {
-   "story": "dead-air",
    "part": 2,
    "buffer_asset": "6b2398b0a4a1a0822c686fca",
    "title": "The radio played my voice before I spoke | Dead Air (Part 2) #shorts",
@@ -282,6 +275,13 @@
    "part": 3,
    "date": "2026-12-18",
    "buffer_post": "6b24efa94242b7afb63af6e1"
+  },
+  {
+   "story": "dead-air",
+   "part": 1,
+   "date": "2026-12-20",
+   "buffer_post": "6b270105ba690c34a101e0ed",
+   "note": "scheduled 2026-12-19 evening for 2026-12-20 18:00"
   }
  ],
  "log": [
@@ -342,7 +342,8 @@
   "2026-12-18 evening: the user sent 5 reference videos for the next stories. Written: plus-one (A), plain-hoodie (B), wet-paint (C), crowned (D), worth-a-million (E), each 4 parts, all start Sunday 2026-12-20 after the Part 4 finales on 2026-12-19. 24 character references (16 credits each) and 5 music tracks (80 each) made, ~780 credits; ids in each characters.json. TikTok covers with 'PART N' added (covers/, tools/make_cover.py).",
   "2026-12-19 morning run: stopped before making anything. Buffer Instagram channel 'toon.episodes' is disconnected (lost authorization); Spoiled P3 and The Nine P3 Instagram posts of 2026-12-18 ~17:05 failed with an authorization error and are not live on Instagram. No parts made, nothing scheduled (not even the YouTube queue post). OpenArt balance 10,897. Part 4 finales of all five stories are still to do; the new stories start once the finales are done.",
   "2026-12-19: after the morning stop, the user asked for the TikTok videos only. Made Part 4 (finale) of Floor 4, Dead Air, Seen, Spoiled and The Nine (66 stills + 2 redos, 62 clips + 1 redo, ~4,690 credits; 6,207 left). 5 TikTok reminders (voice-only, cover as last frame) at 12:00 Europe/Berlin. No Instagram (channel disconnected), no YouTube post today (user: TikTok only); all five finales added to the YouTube queue. All five stories are finished; the next stories wait for the user's choice of 3.",
-  "2026-12-19: user chose plus-one, plain-hoodie and crowned for Sunday (3 parts per day); wet-paint and worth-a-million follow after plus-one and plain-hoodie finish."
+  "2026-12-19: user chose plus-one, plain-hoodie and crowned for Sunday (3 parts per day); wet-paint and worth-a-million follow after plus-one and plain-hoodie finish.",
+  "2026-12-19 evening: tested a second YouTube post for 2026-12-20; Buffer refused: 'Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1).' The 1-per-day YouTube limit is real. Dead Air P1 is scheduled for 2026-12-20 18:00 (so the run on 2026-12-20 must not create another YouTube post for that day)."
  ],
  "finished_slots_2026_12_19": [
   "D (spoiled, finished)",
