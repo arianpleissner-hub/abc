@@ -3,7 +3,7 @@
   {
    "slot": "A",
    "story": "plus-one",
-   "next_part": 1,
+   "next_part": 2,
    "starts": "2026-12-20",
    "previous_story": "floor-4",
    "next_story": "wet-paint"
@@ -11,7 +11,7 @@
   {
    "slot": "B",
    "story": "plain-hoodie",
-   "next_part": 1,
+   "next_part": 2,
    "starts": "2026-12-20",
    "previous_story": "dead-air",
    "next_story": "worth-a-million"
@@ -19,7 +19,7 @@
   {
    "slot": "C",
    "story": "crowned",
-   "next_part": 1,
+   "next_part": 2,
    "starts": "2026-12-20",
    "previous_story": "seen"
   }
@@ -93,18 +93,24 @@
   "plus-one": {
    "title": "Plus One",
    "parts_total": 4,
-   "parts_done": [],
+   "parts_done": [
+    1
+   ],
    "script": "stories/plus-one/script.md",
    "genre": "photoreal relationship drama",
-   "reference_video": "user upload 2026-12-18"
+   "reference_video": "user upload 2026-12-18",
+   "started": "2026-12-20"
   },
   "plain-hoodie": {
    "title": "Plain Hoodie",
    "parts_total": 4,
-   "parts_done": [],
+   "parts_done": [
+    1
+   ],
    "script": "stories/plain-hoodie/script.md",
    "genre": "love story",
-   "reference_video": "user upload 2026-12-18"
+   "reference_video": "user upload 2026-12-18",
+   "started": "2026-12-20"
   },
   "wet-paint": {
    "title": "Wet Paint",
@@ -117,10 +123,13 @@
   "crowned": {
    "title": "Crowned",
    "parts_total": 4,
-   "parts_done": [],
+   "parts_done": [
+    1
+   ],
    "script": "stories/crowned/script.md",
    "genre": "underdog love story",
-   "reference_video": "user upload 2026-12-18"
+   "reference_video": "user upload 2026-12-18",
+   "started": "2026-12-20"
   },
   "worth-a-million": {
    "title": "Worth A Million",
@@ -255,6 +264,27 @@
    "buffer_asset": "6b26458216adc71f1b29ec16",
    "title": "The 9 euro note that broke my family – and fixed it | The Nine (Final Part) #shorts",
    "description": "Yesterday nobody took a nine. Today everybody wanted one – even the dad who left. Did Max choose the right dad? Final part – a new story starts tomorrow.\n\nAnimated family drama – made with AI tools (visuals and voice). The story is fictional; there is no 9 euro note.\n\n#storytime #familydrama #euro #animation"
+  },
+  {
+   "story": "plus-one",
+   "part": 1,
+   "buffer_asset": "6b279015437a3cfb8ff89b06",
+   "title": "She followed me to a café with my ex | Plus One (Part 1) #shorts",
+   "description": "The photo, the velvet box, the bookshop. Is he cheating? Part 2 tomorrow.\n\nCinematic relationship drama – made with AI tools (visuals and voice). The story is fictional.\n\n#storytime #relationships #drama"
+  },
+  {
+   "story": "plain-hoodie",
+   "part": 1,
+   "buffer_asset": "6b2790157d05501a253c0bd8",
+   "title": "I rejected him. Next day he was the CEO. | Plain Hoodie (Part 1) #shorts",
+   "description": "A hoodie, a bike and the worst first impression ever. Part 2 tomorrow.\n\nAnimated love story – made with AI tools (visuals and voice). The story is fictional.\n\n#storytime #lovestory #animation"
+  },
+  {
+   "story": "crowned",
+   "part": 1,
+   "buffer_asset": "6b2790154068b6b35bd39870",
+   "title": "The mean girl nominated me as a joke | Crowned (Part 1) #shorts",
+   "description": "A joke nomination and a dress from 1966. Part 2 tomorrow.\n\nAnimated story – made with AI tools (visuals and voice). The story is fictional.\n\n#storytime #glowup #animation"
   }
  ],
  "youtube_posted": [
@@ -343,7 +373,8 @@
   "2026-12-19 morning run: stopped before making anything. Buffer Instagram channel 'toon.episodes' is disconnected (lost authorization); Spoiled P3 and The Nine P3 Instagram posts of 2026-12-18 ~17:05 failed with an authorization error and are not live on Instagram. No parts made, nothing scheduled (not even the YouTube queue post). OpenArt balance 10,897. Part 4 finales of all five stories are still to do; the new stories start once the finales are done.",
   "2026-12-19: after the morning stop, the user asked for the TikTok videos only. Made Part 4 (finale) of Floor 4, Dead Air, Seen, Spoiled and The Nine (66 stills + 2 redos, 62 clips + 1 redo, ~4,690 credits; 6,207 left). 5 TikTok reminders (voice-only, cover as last frame) at 12:00 Europe/Berlin. No Instagram (channel disconnected), no YouTube post today (user: TikTok only); all five finales added to the YouTube queue. All five stories are finished; the next stories wait for the user's choice of 3.",
   "2026-12-19: user chose plus-one, plain-hoodie and crowned for Sunday (3 parts per day); wet-paint and worth-a-million follow after plus-one and plain-hoodie finish.",
-  "2026-12-19 evening: tested a second YouTube post for 2026-12-20; Buffer refused: 'Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1).' The 1-per-day YouTube limit is real. Dead Air P1 is scheduled for 2026-12-20 18:00 (so the run on 2026-12-20 must not create another YouTube post for that day)."
+  "2026-12-19 evening: tested a second YouTube post for 2026-12-20; Buffer refused: 'Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1).' The 1-per-day YouTube limit is real. Dead Air P1 is scheduled for 2026-12-20 18:00 (so the run on 2026-12-20 must not create another YouTube post for that day).",
+  "2026-12-20 daily run: made Part 1 of plus-one (A), plain-hoodie (B) and crowned (C) – dialogue-only voice-over, 35 stills 1.5K (2 redos), 32 clips 1080p (193 s), ~2,554 credits; 3,653 left. 3 TikTok reminders (voice-only, cover as last frame) at 12:00 Europe/Berlin. Instagram still disconnected in Buffer: no Instagram posts. YouTube: no new post (Dead Air P1 already scheduled for 18:00 today, limit 1 per day); all three Part 1s added to the YouTube queue."
  ],
  "finished_slots_2026_12_19": [
   "D (spoiled, finished)",
