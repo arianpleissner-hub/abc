@@ -1,0 +1,135 @@
+{
+ "workdir": "<download folder for this part>",
+ "tts_python": "/opt/tts/bin/python",
+ "tts_model_dir": "/opt/kokoro",
+ "voice": "af_bella",
+ "speed": 1.0,
+ "pause": 1.0,
+ "grade": true,
+ "music": "music.mp3",
+ "music_volume": 0.15,
+ "segments": [
+  {
+   "vo": "Why is my millionaire boss mopping the floor at midnight?",
+   "voice": "af_bella",
+   "shots": [
+    {
+     "file": "c01.mp4"
+    }
+   ],
+   "tail": 1.5
+  },
+  {
+   "vo": "If this is about the video... I'm sorry. Really.",
+   "voice": "af_bella",
+   "shots": [
+    {
+     "file": "c02.mp4"
+    }
+   ],
+   "tail": 1.5
+  },
+  {
+   "vo": "Forty thousand views. And nobody saw how good this is.",
+   "voice": "am_liam",
+   "shots": [
+    {
+     "file": "c03.mp4"
+    }
+   ],
+   "tail": 1.5
+  },
+  {
+   "vo": "So... is this the part where you get revenge?",
+   "voice": "af_bella",
+   "shots": [
+    {
+     "file": "c04.mp4"
+    }
+   ],
+   "tail": 1.5
+  },
+  {
+   "vo": "No. This is the part where you start on Monday.",
+   "voice": "am_liam",
+   "shots": [
+    {
+     "file": "c05.mp4"
+    }
+   ],
+   "tail": 1.5
+  },
+  {
+   "vo": "He HIRED you? After the bus pass? Something is off, girl.",
+   "voice": "af_nicole",
+   "shots": [
+    {
+     "file": "c06.mp4"
+    }
+   ],
+   "tail": 1.5
+  },
+  {
+   "vo": "That car? Not mine. I'll take the bike, like always.",
+   "voice": "am_liam",
+   "shots": [
+    {
+     "file": "c07.mp4"
+    }
+   ],
+   "tail": 1.5
+  },
+  {
+   "vo": "A car he won't drive. A bike he won't replace. Who is this guy?",
+   "voice": "af_bella",
+   "shots": [
+    {
+     "file": "c08.mp4"
+    }
+   ],
+   "tail": 1.5
+  },
+  {
+   "vo": "Hello? Is anyone still up here? I just forgot my phone.",
+   "voice": "af_bella",
+   "shots": [
+    {
+     "file": "c09.mp4"
+    }
+   ],
+   "tail": 1.5
+  },
+  {
+   "vo": "Zoe? You weren't supposed to see this.",
+   "voice": "am_liam",
+   "shots": [
+    {
+     "file": "c10.mp4"
+    }
+   ],
+   "tail": 1.5
+  },
+  {
+   "vo": "Who's the man in the photo? He has your eyes.",
+   "voice": "af_bella",
+   "shots": [
+    {
+     "file": "c11.mp4"
+    }
+   ],
+   "tail": 1.5
+  }
+ ],
+ "endcard": {
+  "logo": "branding/logo.png",
+  "lines": [],
+  "duration": 3.0
+ },
+ "voice_only_version": true,
+ "cover": {
+  "title": "Plain Hoodie",
+  "part": 2,
+  "image": "s01.png",
+  "at": 0
+ }
+}

@@ -3,7 +3,7 @@
   {
    "slot": "A",
    "story": "plus-one",
-   "next_part": 2,
+   "next_part": 3,
    "starts": "2026-12-20",
    "previous_story": "floor-4",
    "next_story": "wet-paint"
@@ -11,7 +11,7 @@
   {
    "slot": "B",
    "story": "plain-hoodie",
-   "next_part": 2,
+   "next_part": 3,
    "starts": "2026-12-20",
    "previous_story": "dead-air",
    "next_story": "worth-a-million"
@@ -19,7 +19,7 @@
   {
    "slot": "C",
    "story": "crowned",
-   "next_part": 2,
+   "next_part": 3,
    "starts": "2026-12-20",
    "previous_story": "seen"
   }
@@ -94,7 +94,8 @@
    "title": "Plus One",
    "parts_total": 4,
    "parts_done": [
-    1
+    1,
+    2
    ],
    "script": "stories/plus-one/script.md",
    "genre": "photoreal relationship drama",
@@ -105,7 +106,8 @@
    "title": "Plain Hoodie",
    "parts_total": 4,
    "parts_done": [
-    1
+    1,
+    2
    ],
    "script": "stories/plain-hoodie/script.md",
    "genre": "love story",
@@ -124,7 +126,8 @@
    "title": "Crowned",
    "parts_total": 4,
    "parts_done": [
-    1
+    1,
+    2
    ],
    "script": "stories/crowned/script.md",
    "genre": "underdog love story",
@@ -231,13 +234,6 @@
    "description": "Rejected everywhere – until a girl at the bakery said: you look real to me. Then both dads showed up. Who would you pick? Part 4 tomorrow.\n\nAnimated family drama – made with AI tools (visuals and voice). The story is fictional; there is no 9 euro note.\n\n#storytime #familydrama #euro #animation"
   },
   {
-   "story": "floor-4",
-   "part": 4,
-   "buffer_asset": "6b264114443dbef9c09abb4e",
-   "title": "Only one of us could leave Floor 4 | Floor 4 (Final Part) #shorts",
-   "description": "Room for one. She pushed me in – and asked me to come back and find her. Would you have gone? Final part – a new story starts tomorrow.\n\nAnimated mystery series – made with AI tools (visuals and voice). The story is fictional.\n\n#mystery #lovestory #animation"
-  },
-  {
    "story": "dead-air",
    "part": 4,
    "buffer_asset": "6b2641148802ed390b7e0150",
@@ -285,6 +281,27 @@
    "buffer_asset": "6b2790154068b6b35bd39870",
    "title": "The mean girl nominated me as a joke | Crowned (Part 1) #shorts",
    "description": "A joke nomination and a dress from 1966. Part 2 tomorrow.\n\nAnimated story – made with AI tools (visuals and voice). The story is fictional.\n\n#storytime #glowup #animation"
+  },
+  {
+   "story": "plus-one",
+   "part": 2,
+   "buffer_asset": "6b28e0609194580acde38f44",
+   "title": "My girlfriend met my ex in the hotel lobby | Plus One (Part 2) #shorts",
+   "description": "My ex knew my secret – and my girlfriend was waiting for her. Team Sofia or Team Layla? Part 3 tomorrow.\n\nCinematic relationship drama – made with AI tools (visuals and voice). The story is fictional.\n\n#storytime #relationships #drama #lovestory"
+  },
+  {
+   "story": "plain-hoodie",
+   "part": 2,
+   "buffer_asset": "6b28e21f0c1ce07d700c2189",
+   "title": "Why does the CEO mop his own floors? | Plain Hoodie (Part 2) #shorts",
+   "description": "He hired me anyway. Then I saw him mopping at midnight. Would you have hired her? Part 3 tomorrow.\n\nAnimated love story – made with AI tools (visuals and voice). The story is fictional.\n\n#storytime #lovestory #animation"
+  },
+  {
+   "story": "crowned",
+   "part": 2,
+   "buffer_asset": "6b28e3e85e3b9fbcf65f4934",
+   "title": "She destroyed my grandma's dress before the ball | Crowned (Part 2) #shorts",
+   "description": "12 hours before the ball, Grandma's dress was torn apart – and a gold necklace lay on the floor. Report her or get revenge? Part 3 tomorrow.\n\nAnimated story – made with AI tools (visuals and voice). The story is fictional.\n\n#storytime #glowup #animation"
   }
  ],
  "youtube_posted": [
@@ -312,6 +329,13 @@
    "date": "2026-12-20",
    "buffer_post": "6b270105ba690c34a101e0ed",
    "note": "scheduled 2026-12-19 evening for 2026-12-20 18:00"
+  },
+  {
+   "story": "floor-4",
+   "part": 4,
+   "date": "2026-12-21",
+   "buffer_post": "6b28e07a3f4646b74e21aeca",
+   "note": "scheduled 18:00 Europe/Berlin"
   }
  ],
  "log": [
@@ -374,7 +398,8 @@
   "2026-12-19: after the morning stop, the user asked for the TikTok videos only. Made Part 4 (finale) of Floor 4, Dead Air, Seen, Spoiled and The Nine (66 stills + 2 redos, 62 clips + 1 redo, ~4,690 credits; 6,207 left). 5 TikTok reminders (voice-only, cover as last frame) at 12:00 Europe/Berlin. No Instagram (channel disconnected), no YouTube post today (user: TikTok only); all five finales added to the YouTube queue. All five stories are finished; the next stories wait for the user's choice of 3.",
   "2026-12-19: user chose plus-one, plain-hoodie and crowned for Sunday (3 parts per day); wet-paint and worth-a-million follow after plus-one and plain-hoodie finish.",
   "2026-12-19 evening: tested a second YouTube post for 2026-12-20; Buffer refused: 'Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1).' The 1-per-day YouTube limit is real. Dead Air P1 is scheduled for 2026-12-20 18:00 (so the run on 2026-12-20 must not create another YouTube post for that day).",
-  "2026-12-20 daily run: made Part 1 of plus-one (A), plain-hoodie (B) and crowned (C) – dialogue-only voice-over, 35 stills 1.5K (2 redos), 32 clips 1080p (193 s), ~2,554 credits; 3,653 left. 3 TikTok reminders (voice-only, cover as last frame) at 12:00 Europe/Berlin. Instagram still disconnected in Buffer: no Instagram posts. YouTube: no new post (Dead Air P1 already scheduled for 18:00 today, limit 1 per day); all three Part 1s added to the YouTube queue."
+  "2026-12-20 daily run: made Part 1 of plus-one (A), plain-hoodie (B) and crowned (C) – dialogue-only voice-over, 35 stills 1.5K (2 redos), 32 clips 1080p (193 s), ~2,554 credits; 3,653 left. 3 TikTok reminders (voice-only, cover as last frame) at 12:00 Europe/Berlin. Instagram still disconnected in Buffer: no Instagram posts. YouTube: no new post (Dead Air P1 already scheduled for 18:00 today, limit 1 per day); all three Part 1s added to the YouTube queue.",
+  "2026-12-21 daily run: made Part 2 of plus-one (A), plain-hoodie (B) and crowned (C) – dialogue-only voice-over, 34 stills 1.5K (1 redo), 32 clips 1080p (192 s), ~2,524 credits; 1,129 left (enough for about 1 part tomorrow). 3 TikTok reminders (voice-only, cover as last frame) at 12:00 Europe/Berlin. Instagram still disconnected in Buffer: no Instagram posts. YouTube: Floor 4 P4 (finale) at 18:00 from the queue."
  ],
  "finished_slots_2026_12_19": [
   "D (spoiled, finished)",
