@@ -6,22 +6,7 @@
    "next_part": 3,
    "starts": "2026-12-20",
    "previous_story": "floor-4",
-   "next_story": "wet-paint"
-  },
-  {
-   "slot": "B",
-   "story": "plain-hoodie",
-   "next_part": 3,
-   "starts": "2026-12-20",
-   "previous_story": "dead-air",
-   "next_story": "worth-a-million"
-  },
-  {
-   "slot": "C",
-   "story": "crowned",
-   "next_part": 3,
-   "starts": "2026-12-20",
-   "previous_story": "seen"
+   "after_finale": "make nothing new; ask the user (user wish 2026-12-21: only Plus One continues)"
   }
  ],
  "stories": {
@@ -399,7 +384,8 @@
   "2026-12-19: user chose plus-one, plain-hoodie and crowned for Sunday (3 parts per day); wet-paint and worth-a-million follow after plus-one and plain-hoodie finish.",
   "2026-12-19 evening: tested a second YouTube post for 2026-12-20; Buffer refused: 'Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1).' The 1-per-day YouTube limit is real. Dead Air P1 is scheduled for 2026-12-20 18:00 (so the run on 2026-12-20 must not create another YouTube post for that day).",
   "2026-12-20 daily run: made Part 1 of plus-one (A), plain-hoodie (B) and crowned (C) – dialogue-only voice-over, 35 stills 1.5K (2 redos), 32 clips 1080p (193 s), ~2,554 credits; 3,653 left. 3 TikTok reminders (voice-only, cover as last frame) at 12:00 Europe/Berlin. Instagram still disconnected in Buffer: no Instagram posts. YouTube: no new post (Dead Air P1 already scheduled for 18:00 today, limit 1 per day); all three Part 1s added to the YouTube queue.",
-  "2026-12-21 daily run: made Part 2 of plus-one (A), plain-hoodie (B) and crowned (C) – dialogue-only voice-over, 34 stills 1.5K (1 redo), 32 clips 1080p (192 s), ~2,524 credits; 1,129 left (enough for about 1 part tomorrow). 3 TikTok reminders (voice-only, cover as last frame) at 12:00 Europe/Berlin. Instagram still disconnected in Buffer: no Instagram posts. YouTube: Floor 4 P4 (finale) at 18:00 from the queue."
+  "2026-12-21 daily run: made Part 2 of plus-one (A), plain-hoodie (B) and crowned (C) – dialogue-only voice-over, 34 stills 1.5K (1 redo), 32 clips 1080p (192 s), ~2,524 credits; 1,129 left (enough for about 1 part tomorrow). 3 TikTok reminders (voice-only, cover as last frame) at 12:00 Europe/Berlin. Instagram still disconnected in Buffer: no Instagram posts. YouTube: Floor 4 P4 (finale) at 18:00 from the queue.",
+  "2026-12-21 evening: user's wish: from 2026-12-22 only Plus One (photoreal, slot A) continues, one part per day. Plain Hoodie (B) and Crowned (C) are paused at Part 2, wet-paint and worth-a-million are not started. Credits ~1,129, enough for Plus One Part 3."
  ],
  "finished_slots_2026_12_19": [
   "D (spoiled, finished)",
@@ -409,5 +395,22 @@
   "three_per_day": "User chose 1, 2, 4: plus-one (A), plain-hoodie (B), crowned (C) start 2026-12-20, 3 parts per day. When A and B finish, wet-paint and worth-a-million follow (references and music already exist).",
   "instagram": "Instagram channel disconnected in Buffer since 2026-12-18; the user cannot reconnect it right now. Until it is reconnected: TikTok only (no Instagram posts).",
   "youtube": "User (2026-12-19 evening): YouTube again every day, one queue entry at 18:00 from 2026-12-20."
- }
+ },
+ "paused_slots_2026_12_21": [
+  {
+   "slot": "B",
+   "story": "plain-hoodie",
+   "next_part": 3,
+   "starts": "2026-12-20",
+   "previous_story": "dead-air",
+   "next_story": "worth-a-million"
+  },
+  {
+   "slot": "C",
+   "story": "crowned",
+   "next_part": 3,
+   "starts": "2026-12-20",
+   "previous_story": "seen"
+  }
+ ]
 }
