@@ -6,7 +6,7 @@ Since 2026-12-17 **five stories run in parallel** (slots A–E; D = fruit drama,
 
 > **Update 2026-12-21 (user's wish, wins over everything below, including the 2026-12-19 update):**
 > - **Only Plus One continues** (slot A, photoreal, Erik/Sofia/Layla/Jonas with the references in `stories/plus-one/characters.json`): **one part per day**, starting with Part 3 on 2026-12-22. Do **not** make parts of any other story: Plain Hoodie and Crowned are paused at Part 2 (`paused_slots_2026_12_21` in progress.json), Wet Paint and Worth A Million are not started. When Plus One is finished (Part 4), make nothing new and ask the user in the summary which story should come next.
-> - Everything else stays as before: dialogue version of the script, TikTok reminder at 12:00 with the voice-only video and the cover as last frame, Instagram only if it is connected again, YouTube one post per day at 18:00 from the queue.
+> - Everything else stays as before: dialogue version of the script, TikTok reminder at 12:00 with the voice-only video and the cover as last frame, Instagram only if it is connected again, YouTube one post per day at 18:00 from the queue. The user confirmed on 2026-12-21: the YouTube queue keeps posting the finished parts of all series (also the paused ones), one per day.
 
 > **Update 2026-12-19 (user's wish, wins over everything below):**
 > - **From Sunday 2026-12-20: 3 parts per day**, slots A–C only: A plus-one, B plain-hoodie, C crowned (user's choice). When plus-one and plain-hoodie are finished, their slots switch to their `next_story` (wet-paint, worth-a-million). Slots D and E are retired. Budget: 3 parts ≈ 2,700 credits per day.
