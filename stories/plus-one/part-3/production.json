@@ -1,0 +1,135 @@
+{
+ "date": "2026-12-22",
+ "story": "plus-one",
+ "part": 3,
+ "models": {
+  "stills": "byte-plus-seedream-5-5 1.5K 9:16 image2image",
+  "clips": "vivix-w1 image2video 1080p 9:16"
+ },
+ "voice_over": "dialogue only, Kokoro voices per line, loop chain from script.md \"Dialogue version\" (lines 2, 3 and 8 tightened)",
+ "openart": {
+  "project": "iNWxhQyKj6gU9n8D1ZBy",
+  "folder": "OdG3SWuM80CqCVY7t5QU",
+  "stills": {
+   "s01": {
+    "historyId": "Xfq84CwmjhXcOAiZb6lf",
+    "resource": "GeIicpGria8aapVMjRUU"
+   },
+   "s02": {
+    "historyId": "F37ewDtf2pUHqil3Mvms",
+    "resource": "N5cvBOpmCQDw5xnu8MuZ"
+   },
+   "s03": {
+    "historyId": "tdM5OB08KmnKbdZVEAG6",
+    "resource": "e0FI8OFLV2j6T9JqNlBx"
+   },
+   "s04": {
+    "historyId": "yKw5EyeBjy8loQRw2IT1",
+    "resource": "iTXByUU3Z38sgAxB2cVx"
+   },
+   "s05": {
+    "historyId": "uEDcfPlEAEpMM9rZpSIS",
+    "resource": "h5RBS2oPF30eDhgDI8cw"
+   },
+   "s06": {
+    "historyId": "9czEWzwghaf3CTLpPVuS",
+    "resource": "eEhI3zxKiUeFBNg735re"
+   },
+   "s07": {
+    "historyId": "sSsdivNGTCW3tDRshdKW",
+    "resource": "iO6kfoTcEGtIxKU6uJDA"
+   },
+   "s08": {
+    "historyId": "9WsIg70nL8YidE30w4u4",
+    "resource": "ftpWgAWuRquaEdoYWNkh"
+   },
+   "s09": {
+    "historyId": "YDwfYqyUwb7ULUYs9k7L",
+    "resource": "TYIZkkkbDjrQ14dUGoN1"
+   },
+   "s10": {
+    "historyId": "oo5E8omIuWtf4KJP2OgO",
+    "resource": "VfH7hrV2Zbka4C5DPhXh"
+   },
+   "s11": {
+    "historyId": "3JdyP7oQBq28zvuAPBu3",
+    "resource": "QCpvv0WpMZjNSygFOCEL"
+   }
+  },
+  "clips": {
+   "c01": {
+    "historyId": "Z1xz3vByL347jhMePXMl",
+    "duration": 5,
+    "resource": "6bQwYNiDnE2XuKMcegDc"
+   },
+   "c02": {
+    "historyId": "wigkajHr6ankL1qHbtaK",
+    "duration": 6,
+    "resource": "UDNn8dYvxRyWMLKNZpNZ"
+   },
+   "c03": {
+    "historyId": "gywqyGNtFuVq1EwVSTm6",
+    "duration": 5,
+    "resource": "Fnaej4ikCLf2LNhuncY3"
+   },
+   "c04": {
+    "historyId": "ilm2fYpLvAQCVbnfLniG",
+    "duration": 6,
+    "resource": "JExyvkVnhbLwqpNicGra"
+   },
+   "c05": {
+    "historyId": "J45pCElFkQ6APQFPgyKz",
+    "duration": 6,
+    "resource": "d3GTqd3Xgj1xs32uYEgr"
+   },
+   "c06": {
+    "historyId": "u4dIzZvwVidSBHBkTKbh",
+    "duration": 6,
+    "resource": "YP9HvayLJcLeS8vwOg9K"
+   },
+   "c07": {
+    "historyId": "iKQgwHornGdi8cFXRm6G",
+    "duration": 5,
+    "resource": "FB5af3Er31qNtUeFUn5V"
+   },
+   "c08": {
+    "historyId": "y9IUl9ajFgilc5B2FeaZ",
+    "duration": 6,
+    "resource": "h9sTeAECOnyKHPBjZMPC"
+   },
+   "c09": {
+    "historyId": "R6iv13PjmctIxxYeKhVP",
+    "duration": 5,
+    "resource": "OfsXY5DfnfInm9bOvhLj"
+   },
+   "c10": {
+    "historyId": "7uibwDpczwwOCrtDwRbL",
+    "duration": 5,
+    "resource": "89MG8Fz6lEibmLvwSczq"
+   },
+   "c11": {
+    "historyId": "DFAG7BfeSV2QSEKBrkuP",
+    "duration": 6,
+    "resource": "NmsZfYxoS0oxqYUU1aSK"
+   }
+  }
+ },
+ "music": "characters.json music URL (no new credits)",
+ "credits_used": {
+  "stills": 11,
+  "clip_seconds": 61,
+  "total": 834,
+  "balance_after": 295,
+  "note": "total = account balance difference"
+ },
+ "durations": {
+  "full_mp4": 63.6,
+  "voice_only_mp4": 64.1
+ },
+ "known_issues": [],
+ "buffer_asset": "6b2a2ef71a6d36ca2b3305de",
+ "tiktok_voice_only_asset": "6b2a2ef7d29141a98f4c1405",
+ "tiktok_post": "6b2a2f068ce2727aa1318510 (reminder, 2026-12-22 12:00 Europe/Berlin, cover = last frame)",
+ "instagram_post": "none – Instagram channel still disconnected in Buffer (checked 2026-12-22)",
+ "youtube": "queued"
+}

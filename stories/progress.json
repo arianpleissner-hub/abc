@@ -3,7 +3,7 @@
   {
    "slot": "A",
    "story": "plus-one",
-   "next_part": 3,
+   "next_part": 4,
    "starts": "2026-12-20",
    "previous_story": "floor-4",
    "after_finale": "make nothing new; ask the user (user wish 2026-12-21: only Plus One continues)"
@@ -80,7 +80,8 @@
    "parts_total": 4,
    "parts_done": [
     1,
-    2
+    2,
+    3
    ],
    "script": "stories/plus-one/script.md",
    "genre": "photoreal relationship drama",
@@ -141,13 +142,6 @@
   "worth-a-million"
  ],
  "youtube_queue": [
-  {
-   "story": "dead-air",
-   "part": 2,
-   "buffer_asset": "6b2398b0a4a1a0822c686fca",
-   "title": "The radio played my voice before I spoke | Dead Air (Part 2) #shorts",
-   "description": "Every line lit up at once. Then the radio started talking in my voice. Part 3 tomorrow.\n\nAnimated mystery series – made with AI tools (visuals and voice). The story is fictional.\n\n#mystery #scarystories #animation"
-  },
   {
    "story": "dead-air",
    "part": 3,
@@ -287,6 +281,13 @@
    "buffer_asset": "6b28e3e85e3b9fbcf65f4934",
    "title": "She destroyed my grandma's dress before the ball | Crowned (Part 2) #shorts",
    "description": "12 hours before the ball, Grandma's dress was torn apart – and a gold necklace lay on the floor. Report her or get revenge? Part 3 tomorrow.\n\nAnimated story – made with AI tools (visuals and voice). The story is fictional.\n\n#storytime #glowup #animation"
+  },
+  {
+   "story": "plus-one",
+   "part": 3,
+   "buffer_asset": "6b2a2ef71a6d36ca2b3305de",
+   "title": "I came to propose – she was with my best friend | Plus One (Part 3) #shorts",
+   "description": "A ring in his fist, his girlfriend at the bar with his best friend. Propose or walk away? Part 4 tomorrow.\n\nCinematic relationship drama – made with AI tools (visuals and voice). The story is fictional.\n\n#storytime #relationships #drama"
   }
  ],
  "youtube_posted": [
@@ -320,6 +321,13 @@
    "part": 4,
    "date": "2026-12-21",
    "buffer_post": "6b28e07a3f4646b74e21aeca",
+   "note": "scheduled 18:00 Europe/Berlin"
+  },
+  {
+   "story": "dead-air",
+   "part": 2,
+   "date": "2026-12-22",
+   "buffer_post": "6b2a2dc157f52dcb110d58d2",
    "note": "scheduled 18:00 Europe/Berlin"
   }
  ],
@@ -385,7 +393,8 @@
   "2026-12-19 evening: tested a second YouTube post for 2026-12-20; Buffer refused: 'Limit reached: You have already scheduled the maximum number of posts YouTube allows in a day (1).' The 1-per-day YouTube limit is real. Dead Air P1 is scheduled for 2026-12-20 18:00 (so the run on 2026-12-20 must not create another YouTube post for that day).",
   "2026-12-20 daily run: made Part 1 of plus-one (A), plain-hoodie (B) and crowned (C) – dialogue-only voice-over, 35 stills 1.5K (2 redos), 32 clips 1080p (193 s), ~2,554 credits; 3,653 left. 3 TikTok reminders (voice-only, cover as last frame) at 12:00 Europe/Berlin. Instagram still disconnected in Buffer: no Instagram posts. YouTube: no new post (Dead Air P1 already scheduled for 18:00 today, limit 1 per day); all three Part 1s added to the YouTube queue.",
   "2026-12-21 daily run: made Part 2 of plus-one (A), plain-hoodie (B) and crowned (C) – dialogue-only voice-over, 34 stills 1.5K (1 redo), 32 clips 1080p (192 s), ~2,524 credits; 1,129 left (enough for about 1 part tomorrow). 3 TikTok reminders (voice-only, cover as last frame) at 12:00 Europe/Berlin. Instagram still disconnected in Buffer: no Instagram posts. YouTube: Floor 4 P4 (finale) at 18:00 from the queue.",
-  "2026-12-21 evening: user's wish: from 2026-12-22 only Plus One (photoreal, slot A) continues, one part per day. Plain Hoodie (B) and Crowned (C) are paused at Part 2, wet-paint and worth-a-million are not started. Credits ~1,129, enough for Plus One Part 3."
+  "2026-12-21 evening: user's wish: from 2026-12-22 only Plus One (photoreal, slot A) continues, one part per day. Plain Hoodie (B) and Crowned (C) are paused at Part 2, wet-paint and worth-a-million are not started. Credits ~1,129, enough for Plus One Part 3.",
+  "2026-12-22 daily run: made Part 3 of plus-one only (11 stills 1.5K, 11 clips 1080p, 834 credits; 295 left – NOT enough for Part 4, ~840 needed; user must top up). TikTok reminder (voice-only, cover as last frame) at 12:00 Europe/Berlin. Instagram still disconnected: no post. YouTube: Dead Air P2 at 18:00; Plus One P3 added to the queue. At run time Buffer showed no app upload yet of the three Part 2 TikToks from 2026-12-21."
  ],
  "finished_slots_2026_12_19": [
   "D (spoiled, finished)",
