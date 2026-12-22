@@ -1,0 +1,135 @@
+{
+ "workdir": "<download folder for this part>",
+ "tts_python": "/opt/tts/bin/python",
+ "tts_model_dir": "/opt/kokoro",
+ "voice": "af_nova",
+ "speed": 1.0,
+ "pause": 1.0,
+ "grade": true,
+ "music": "music.mp3",
+ "music_volume": 0.15,
+ "segments": [
+  {
+   "vo": "Not yet. Wait till he sees us.",
+   "voice": "af_heart",
+   "shots": [
+    {
+     "file": "c01.mp4"
+    }
+   ],
+   "tail": 1.3
+  },
+  {
+   "vo": "Sofia, please. I can't show you. Not here. Not like this.",
+   "voice": "am_michael",
+   "shots": [
+    {
+     "file": "c02.mp4"
+    }
+   ],
+   "tail": 1.3
+  },
+  {
+   "vo": "So there is something in your pocket. And you won't show me.",
+   "voice": "af_heart",
+   "shots": [
+    {
+     "file": "c03.mp4"
+    }
+   ],
+   "tail": 1.3
+  },
+  {
+   "vo": "If I show her now, the surprise is dead. If I don't... we are.",
+   "voice": "am_michael",
+   "shots": [
+    {
+     "file": "c04.mp4"
+    }
+   ],
+   "tail": 1.3
+  },
+  {
+   "vo": "Still staring at that ring? She's at the bar. With Jonas.",
+   "voice": "af_nova",
+   "shots": [
+    {
+     "file": "c05.mp4"
+    }
+   ],
+   "tail": 1.3
+  },
+  {
+   "vo": "Ask her tonight. Or I tell her why we really broke up.",
+   "voice": "af_nova",
+   "shots": [
+    {
+     "file": "c06.mp4"
+    }
+   ],
+   "tail": 1.3
+  },
+  {
+   "vo": "You wouldn't dare.",
+   "voice": "am_michael",
+   "shots": [
+    {
+     "file": "c07.mp4"
+    }
+   ],
+   "tail": 1.3
+  },
+  {
+   "vo": "Jonas. My best friend since we were six. Why him?",
+   "voice": "am_michael",
+   "shots": [
+    {
+     "file": "c08.mp4"
+    }
+   ],
+   "tail": 1.3
+  },
+  {
+   "vo": "He'll never guess. He thinks I'm the jealous one.",
+   "voice": "af_heart",
+   "shots": [
+    {
+     "file": "c09.mp4"
+    }
+   ],
+   "tail": 1.3
+  },
+  {
+   "vo": "Sofia. He's here. And he looks like he wants to kill me.",
+   "voice": "am_fenrir",
+   "shots": [
+    {
+     "file": "c10.mp4"
+    }
+   ],
+   "tail": 1.3
+  },
+  {
+   "vo": "My girlfriend. My best friend. And I'm the one holding a ring.",
+   "voice": "am_michael",
+   "shots": [
+    {
+     "file": "c11.mp4"
+    }
+   ],
+   "tail": 1.3
+  }
+ ],
+ "endcard": {
+  "logo": "branding/logo.png",
+  "lines": [],
+  "duration": 3.0
+ },
+ "voice_only_version": true,
+ "cover": {
+  "title": "Plus One",
+  "part": 3,
+  "image": "s01.png",
+  "at": 0
+ }
+}
