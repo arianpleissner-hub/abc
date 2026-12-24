@@ -206,13 +206,6 @@
    "description": "Rejected everywhere – until a girl at the bakery said: you look real to me. Then both dads showed up. Who would you pick? Part 4 tomorrow.\n\nAnimated family drama – made with AI tools (visuals and voice). The story is fictional; there is no 9 euro note.\n\n#storytime #familydrama #euro #animation"
   },
   {
-   "story": "dead-air",
-   "part": 4,
-   "buffer_asset": "6b2641148802ed390b7e0150",
-   "title": "I signed off the cursed radio station | Dead Air (Final Part) #shorts",
-   "description": "I played his love song backwards and set him free. Somewhere, his wife was still listening. Then line 4 started blinking. Did she do the right thing? Final part – a new story starts tomorrow.\n\nAnimated mystery series – made with AI tools (visuals and voice). The story is fictional.\n\n#mystery #scarystories #lovestory #animation"
-  },
-  {
    "story": "seen",
    "part": 4,
    "buffer_asset": "6b26429471214e902cea2583",
@@ -329,6 +322,13 @@
    "date": "2026-12-23",
    "buffer_post": "6b2b7daa0b13a9773e271550",
    "note": "scheduled 18:00 Europe/Berlin"
+  },
+  {
+   "story": "dead-air",
+   "part": 4,
+   "date": "2026-12-24",
+   "buffer_post": "6b2ccf31b187c1e57ca7daf0",
+   "note": "scheduled 18:00 Europe/Berlin"
   }
  ],
  "log": [
@@ -395,7 +395,8 @@
   "2026-12-21 daily run: made Part 2 of plus-one (A), plain-hoodie (B) and crowned (C) – dialogue-only voice-over, 34 stills 1.5K (1 redo), 32 clips 1080p (192 s), ~2,524 credits; 1,129 left (enough for about 1 part tomorrow). 3 TikTok reminders (voice-only, cover as last frame) at 12:00 Europe/Berlin. Instagram still disconnected in Buffer: no Instagram posts. YouTube: Floor 4 P4 (finale) at 18:00 from the queue.",
   "2026-12-21 evening: user's wish: from 2026-12-22 only Plus One (photoreal, slot A) continues, one part per day. Plain Hoodie (B) and Crowned (C) are paused at Part 2, wet-paint and worth-a-million are not started. Credits ~1,129, enough for Plus One Part 3.",
   "2026-12-22 daily run: made Part 3 of plus-one only (11 stills 1.5K, 11 clips 1080p, 834 credits; 295 left – NOT enough for Part 4, ~840 needed; user must top up). TikTok reminder (voice-only, cover as last frame) at 12:00 Europe/Berlin. Instagram still disconnected: no post. YouTube: Dead Air P2 at 18:00; Plus One P3 added to the queue. At run time Buffer showed no app upload yet of the three Part 2 TikToks from 2026-12-21.",
-  "2026-12-23 daily run: Plus One Part 4 NOT made: OpenArt balance is 295, a part needs ~830-840. Nothing generated, 0 credits used, no TikTok reminder. next_part stays 4; make it on the first run with enough credits. Instagram still disconnected. YouTube: Dead Air P3 scheduled for 18:00 from the queue. Buffer shows no app upload (via network) of the TikToks for Plus One P2/P3, Plain Hoodie P2 and Crowned P2; their reminders were sent on 2026-12-21/22."
+  "2026-12-23 daily run: Plus One Part 4 NOT made: OpenArt balance is 295, a part needs ~830-840. Nothing generated, 0 credits used, no TikTok reminder. next_part stays 4; make it on the first run with enough credits. Instagram still disconnected. YouTube: Dead Air P3 scheduled for 18:00 from the queue. Buffer shows no app upload (via network) of the TikToks for Plus One P2/P3, Plain Hoodie P2 and Crowned P2; their reminders were sent on 2026-12-21/22.",
+  "2026-12-24 daily run: Plus One Part 4 NOT made: OpenArt balance still 295, a part needs ~830-840. Nothing generated, 0 credits used, no TikTok reminder. next_part stays 4. Instagram still disconnected. YouTube: Dead Air P4 (finale) scheduled for 18:00 from the queue; next in the queue is Seen P1. Buffer shows no app upload (via network) of any TikTok since 2026-12-21."
  ],
  "finished_slots_2026_12_19": [
   "D (spoiled, finished)",
