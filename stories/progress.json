@@ -143,13 +143,6 @@
  ],
  "youtube_queue": [
   {
-   "story": "seen",
-   "part": 3,
-   "buffer_asset": "6b24eef6c5158afeb4f2467d",
-   "title": "\"I'm his wife.\" – I had no idea | Seen (Part 3) #shorts",
-   "description": "Two years together. Then a stranger held out her hand: \"I'm Julia. His wife.\" Would you forgive him? Part 4 tomorrow.\n\nAnimated drama series – made with AI tools (visuals and voice). The story is fictional.\n\n#storytime #relationships #drama #lovestory"
-  },
-  {
    "story": "spoiled",
    "part": 1,
    "buffer_asset": "6b23ae3dcfdd108a861c9a29",
@@ -329,6 +322,13 @@
    "date": "2026-12-26",
    "buffer_post": "6b2f72293b7750b7eae44059",
    "note": "scheduled 18:00 Europe/Berlin"
+  },
+  {
+   "story": "seen",
+   "part": 3,
+   "date": "2026-12-27",
+   "buffer_post": "6b30c3a56a8dfd2bf796ce39",
+   "note": "scheduled 18:00 Europe/Berlin"
   }
  ],
  "log": [
@@ -398,7 +398,8 @@
   "2026-12-23 daily run: Plus One Part 4 NOT made: OpenArt balance is 295, a part needs ~830-840. Nothing generated, 0 credits used, no TikTok reminder. next_part stays 4; make it on the first run with enough credits. Instagram still disconnected. YouTube: Dead Air P3 scheduled for 18:00 from the queue. Buffer shows no app upload (via network) of the TikToks for Plus One P2/P3, Plain Hoodie P2 and Crowned P2; their reminders were sent on 2026-12-21/22.",
   "2026-12-24 daily run: Plus One Part 4 NOT made: OpenArt balance still 295, a part needs ~830-840. Nothing generated, 0 credits used, no TikTok reminder. next_part stays 4. Instagram still disconnected. YouTube: Dead Air P4 (finale) scheduled for 18:00 from the queue; next in the queue is Seen P1. Buffer shows no app upload (via network) of any TikTok since 2026-12-21.",
   "2026-12-25 daily run: Plus One Part 4 NOT made: OpenArt balance still 295, a part needs ~830-840. Nothing generated, 0 credits used, no TikTok reminder. next_part stays 4. Instagram still disconnected. YouTube: Seen P1 scheduled for 18:00 from the queue; next in the queue is Seen P2. Buffer shows no app upload (via network) of any TikTok since 2026-12-21.",
-  "2026-12-26 daily run: Plus One Part 4 NOT made: OpenArt balance still 295, a part needs ~830-840. Nothing generated, 0 credits used, no TikTok reminder. next_part stays 4. Instagram still disconnected. YouTube: Seen P2 scheduled for 18:00 from the queue; next in the queue is Seen P3. Buffer now shows the user's TikTok app upload of Plus One P3 (via network, 2026-12-22 12:09 Europe/Berlin), so Part 3 is live; the earlier notes that no upload was visible are outdated for it."
+  "2026-12-26 daily run: Plus One Part 4 NOT made: OpenArt balance still 295, a part needs ~830-840. Nothing generated, 0 credits used, no TikTok reminder. next_part stays 4. Instagram still disconnected. YouTube: Seen P2 scheduled for 18:00 from the queue; next in the queue is Seen P3. Buffer now shows the user's TikTok app upload of Plus One P3 (via network, 2026-12-22 12:09 Europe/Berlin), so Part 3 is live; the earlier notes that no upload was visible are outdated for it.",
+  "2026-12-27 daily run: Plus One Part 4 NOT made: OpenArt balance still 295, a part needs ~830-840. Nothing generated, 0 credits used, no TikTok reminder. next_part stays 4. Instagram still disconnected. YouTube: Seen P3 scheduled for 18:00 from the queue; next in the queue is Seen P4."
  ],
  "finished_slots_2026_12_19": [
   "D (spoiled, finished)",
