@@ -148,9 +148,9 @@
   "voice_only_mp4": 67.7
  },
  "known_issues": [],
- "buffer_asset": "6b26429471214e902cea2583",
+ "buffer_asset": "6b3215ea455aafac34178787",
  "tiktok_voice_only_asset": "6b26429416adc71f1b29e9a0",
  "tiktok_post": "6b264494a35e6e409daffd94 (reminder, 2026-12-19 12:00 Europe/Berlin)",
  "instagram_post": "none – Instagram channel disconnected in Buffer; user asked for TikTok only today",
- "youtube": "queued (no YouTube post on 2026-12-19, user asked for TikTok only)"
+ "youtube": "6b3215f571989f39880371c8 (2026-12-28 18:00 Europe/Berlin; rebuilt from the same clips because Buffer had deleted asset 6b26429471214e902cea2583)"
 }
